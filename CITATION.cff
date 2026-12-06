@@ -3,10 +3,14 @@ message: Please cite the accompanying manuscript when using the proof or its com
 type: software
 title: Proof programs and certificates for a 52-turn upper bound in OBTM
 authors:
-- name: 4×4×4 Cube Computation Project
+- given-names: mohang
+  family-names: Lv
+  affiliation: "Xi'an Jiaotong University"
 preferred-citation:
   type: unpublished
   title: A 52-turn upper bound for the 4×4×4 cube in the outer block turn metric
   authors:
-  - name: 4×4×4 Cube Computation Project
+  - given-names: mohang
+    family-names: Lv
+    affiliation: "Xi'an Jiaotong University"
   year: 2026
