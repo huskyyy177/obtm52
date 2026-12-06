@@ -1,0 +1,994 @@
+{
+  "all_obtm_words_through_three": 47989,
+  "shells": [
+    {
+      "depth": 1,
+      "raw": 3,
+      "proper_rotation_orbits": [
+        {
+          "coord": [
+            8,
+            341
+          ],
+          "outward": "Uw2",
+          "size": 2,
+          "shortest_unsplit": 1,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            43545600,
+            24191
+          ],
+          "outward": "Rw2",
+          "size": 1,
+          "shortest_unsplit": 1,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        }
+      ],
+      "raw_by_classification": {
+        "rigid": 3
+      }
+    },
+    {
+      "depth": 2,
+      "raw": 34,
+      "proper_rotation_orbits": [
+        {
+          "coord": [
+            3,
+            221
+          ],
+          "outward": "Uw2 F2",
+          "size": 4,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            11,
+            339
+          ],
+          "outward": "Uw2 R2",
+          "size": 4,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            5763,
+            7780
+          ],
+          "outward": "Uw2 Fw2",
+          "size": 2,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            403200,
+            21009
+          ],
+          "outward": "Fw2 D",
+          "size": 4,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            403200,
+            21671
+          ],
+          "outward": "Rw2 U",
+          "size": 4,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            587160,
+            25215
+          ],
+          "outward": "Fw2 D'",
+          "size": 4,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            587160,
+            25871
+          ],
+          "outward": "Rw2 U'",
+          "size": 4,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20139840,
+            24193
+          ],
+          "outward": "Rw2 B2",
+          "size": 4,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20145600,
+            24206
+          ],
+          "outward": "Rw2 Fw2",
+          "size": 2,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            43545611,
+            23858
+          ],
+          "outward": "Uw2 Rw2",
+          "size": 2,
+          "shortest_unsplit": 2,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        }
+      ],
+      "raw_by_classification": {
+        "rigid": 34
+      }
+    },
+    {
+      "depth": 3,
+      "raw": 356,
+      "proper_rotation_orbits": [
+        {
+          "coord": [
+            3,
+            216
+          ],
+          "outward": "Uw2 F2 Uw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            3,
+            219
+          ],
+          "outward": "Uw2 F2 R2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 2,
+          "classification": "multiple"
+        },
+        {
+          "coord": [
+            3,
+            23737
+          ],
+          "outward": "Rw2 F B",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            3,
+            23759
+          ],
+          "outward": "Rw2 F' B'",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            8,
+            355
+          ],
+          "outward": "Uw2 R2 L2",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 2,
+          "classification": "multiple"
+        },
+        {
+          "coord": [
+            8,
+            23857
+          ],
+          "outward": "Rw2 F' B",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            11,
+            2
+          ],
+          "outward": "Uw2 R2 Uw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            11,
+            219
+          ],
+          "outward": "Uw2 R2 F2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 2,
+          "classification": "multiple"
+        },
+        {
+          "coord": [
+            2583,
+            7778
+          ],
+          "outward": "Uw2 Fw2 R2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            2588,
+            12102
+          ],
+          "outward": "Fw2 R2 Uw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            5768,
+            7900
+          ],
+          "outward": "Uw2 F2 Fw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            8343,
+            11977
+          ],
+          "outward": "Uw2 Fw2 Uw2",
+          "size": 1,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            8343,
+            11980
+          ],
+          "outward": "Uw2 Fw2 U2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            21675,
+            25215
+          ],
+          "outward": "Fw2 D' B'",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            21675,
+            25487
+          ],
+          "outward": "Rw2 U' B'",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            22036,
+            25215
+          ],
+          "outward": "Fw2 D' B",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            22036,
+            25489
+          ],
+          "outward": "Rw2 U' B",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            52995,
+            21009
+          ],
+          "outward": "Fw2 D B'",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            52995,
+            21287
+          ],
+          "outward": "Rw2 U B'",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            55516,
+            21009
+          ],
+          "outward": "Fw2 D B",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            55516,
+            21289
+          ],
+          "outward": "Rw2 U B",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            183960,
+            21011
+          ],
+          "outward": "Fw2 R2 D",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            183960,
+            21673
+          ],
+          "outward": "Rw2 B2 U",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            183960,
+            25211
+          ],
+          "outward": "Fw2 L2 D'",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            183960,
+            25873
+          ],
+          "outward": "Rw2 B2 U'",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            403200,
+            21015
+          ],
+          "outward": "Fw2 U2 D'",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            403200,
+            21649
+          ],
+          "outward": "Rw2 U' D2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            403203,
+            21220
+          ],
+          "outward": "Uw2 Fw2 D",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            403208,
+            21350
+          ],
+          "outward": "Fw2 D' Uw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            403208,
+            21666
+          ],
+          "outward": "Rw2 U' Uw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            403211,
+            21338
+          ],
+          "outward": "Uw2 Rw2 U",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            423720,
+            21011
+          ],
+          "outward": "Fw2 D R2",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            423720,
+            21671
+          ],
+          "outward": "Rw2 U R2",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            587160,
+            25209
+          ],
+          "outward": "Fw2 U2 D",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            587160,
+            25849
+          ],
+          "outward": "Rw2 U D2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            587163,
+            25434
+          ],
+          "outward": "Uw2 Fw2 D'",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            587168,
+            25544
+          ],
+          "outward": "Fw2 D Uw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            587168,
+            25866
+          ],
+          "outward": "Rw2 U Uw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            587171,
+            25538
+          ],
+          "outward": "Uw2 Rw2 U'",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            630060,
+            25211
+          ],
+          "outward": "Fw2 D' L2",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            630060,
+            25871
+          ],
+          "outward": "Rw2 U' L2",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            5664960,
+            21009
+          ],
+          "outward": "Fw2 D B2",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            5664960,
+            21673
+          ],
+          "outward": "Rw2 U B2",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            5713200,
+            3360
+          ],
+          "outward": "Fw2 U Fw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            5713200,
+            4040
+          ],
+          "outward": "Rw2 U Bw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            7481880,
+            25215
+          ],
+          "outward": "Fw2 D' B2",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            7481880,
+            25873
+          ],
+          "outward": "Rw2 U' B2",
+          "size": 8,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            11115720,
+            5880
+          ],
+          "outward": "Fw2 U' Fw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            11115720,
+            6566
+          ],
+          "outward": "Rw2 U' Bw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20139840,
+            672
+          ],
+          "outward": "Rw2 F2 Lw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20139840,
+            677
+          ],
+          "outward": "Uw2 F B",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20139840,
+            691
+          ],
+          "outward": "Uw2 F' B'",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20139840,
+            23353
+          ],
+          "outward": "Rw2 F2 D2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 2,
+          "classification": "multiple"
+        },
+        {
+          "coord": [
+            20139848,
+            23236
+          ],
+          "outward": "Rw2 F2 Dw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20139851,
+            23738
+          ],
+          "outward": "Uw2 Rw2 F2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20142420,
+            685
+          ],
+          "outward": "Rw2 Fw2 Rw2",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20142420,
+            8242
+          ],
+          "outward": "Fw2 Rw2 B2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20142420,
+            24202
+          ],
+          "outward": "Rw2 Fw2 L2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20145611,
+            23743
+          ],
+          "outward": "Uw2 Rw2 Fw2",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20148180,
+            23360
+          ],
+          "outward": "Rw2 Fw2 D2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20148188,
+            23247
+          ],
+          "outward": "Rw2 Fw2 Uw2",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20361660,
+            9900
+          ],
+          "outward": "Fw2 Rw2 U",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20361660,
+            9920
+          ],
+          "outward": "Rw2 Fw2 D",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20545620,
+            10740
+          ],
+          "outward": "Fw2 Rw2 U'",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            20545620,
+            10766
+          ],
+          "outward": "Rw2 Fw2 D'",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            43545600,
+            653
+          ],
+          "outward": "Uw2 F' B",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            43545600,
+            24169
+          ],
+          "outward": "Rw2 U2 D2",
+          "size": 1,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 2,
+          "classification": "multiple"
+        },
+        {
+          "coord": [
+            43545603,
+            24074
+          ],
+          "outward": "Uw2 F2 Lw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            43545608,
+            23860
+          ],
+          "outward": "Uw2 R2 Rw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            43545608,
+            24172
+          ],
+          "outward": "Rw2 D2 Uw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            43548183,
+            8133
+          ],
+          "outward": "Uw2 Fw2 Rw2",
+          "size": 2,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            44781265,
+            96
+          ],
+          "outward": "Rw2 F' Rw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            44781265,
+            23618
+          ],
+          "outward": "Uw2 F' Lw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            45123988,
+            838
+          ],
+          "outward": "Rw2 F Rw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        },
+        {
+          "coord": [
+            45123988,
+            24338
+          ],
+          "outward": "Uw2 F Lw2",
+          "size": 4,
+          "shortest_unsplit": 3,
+          "distinct_unsplit_effects": 1,
+          "classification": "rigid"
+        }
+      ],
+      "raw_by_classification": {
+        "multiple": 15,
+        "rigid": 341
+      }
+    }
+  ],
+  "published_last_three": {
+    "depth15_effects1": 3,
+    "depth16_effects1": 20
+  }
+}

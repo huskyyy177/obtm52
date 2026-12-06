@@ -1,0 +1,14 @@
+{
+  "source_sha256": "ca043375c9dee63e14bad5a35fd08be8d9402ddd00878c4731757fc634753238",
+  "listed_rows": 1130279,
+  "different_source_rows_with_witness": 8942,
+  "physical_residuals_deduplicated": 142456,
+  "achieved_boundary_costs": {
+    "19": 17640,
+    "20": 124816
+  },
+  "literal_interior_eight_turn_patterns": 384,
+  "listed_words_with_interior_hit": 0,
+  "certificate_text_sha256": "6f1d2a669d27763a24386d1ebe652b30acc3bea495b6387a3d268d15e5d50704",
+  "global_certificate": false
+}

@@ -1,0 +1,107 @@
+{
+  "metric": "OBTM",
+  "normalized_phase2_moves": [
+    "U",
+    "U2",
+    "U'",
+    "R",
+    "R2",
+    "R'",
+    "F",
+    "F2",
+    "F'",
+    "D",
+    "D2",
+    "D'",
+    "L",
+    "L2",
+    "L'",
+    "B",
+    "B2",
+    "B'",
+    "Uw2",
+    "Rw",
+    "Rw2",
+    "Rw'",
+    "Fw2"
+  ],
+  "bfs_layers": [
+    6,
+    18,
+    270,
+    3654,
+    45646
+  ],
+  "good_masks_per_code": {
+    "0": 1194,
+    "18": 716,
+    "28": 912,
+    "46": 914,
+    "54": 912,
+    "56": 716
+  },
+  "good_masks_union": 2128,
+  "all_matchings": 316234143225,
+  "matchings_per_legal_mask": 239500800,
+  "masks_necessary_for_all_matchings": 1321,
+  "missed_matching": [
+    [
+      0,
+      20
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      6,
+      17
+    ],
+    [
+      7,
+      23
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      10,
+      22
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      14,
+      18
+    ],
+    [
+      19,
+      21
+    ]
+  ],
+  "physical_wing_parity_at_endpoint": 0,
+  "legal_cuts_checked": 1024,
+  "legal_hits_per_code": {
+    "0": 0,
+    "18": 0,
+    "28": 0,
+    "46": 0,
+    "54": 0,
+    "56": 0
+  }
+}

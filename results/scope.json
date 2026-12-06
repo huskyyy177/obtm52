@@ -1,0 +1,30 @@
+{
+  "without_spatial_lift": {
+    "distinct_partition_parity_keys": 3,
+    "distinct_split_triples": 9800,
+    "joint12_certified": 422,
+    "joint12_total": 268528,
+    "joint12_remaining": 268106,
+    "largest_joint_fiber": 420,
+    "next_candidate_without_symmetry_bonus": {
+      "row": 399,
+      "axis": 0,
+      "rank": 3,
+      "raw_joint_cases_if_certified": 70
+    }
+  },
+  "with_24_proper_rotations": {
+    "distinct_partition_parity_keys": 56,
+    "distinct_split_triples": 234368,
+    "joint12_certified": 10112,
+    "joint12_total": 268528,
+    "joint12_remaining": 258416,
+    "largest_joint_fiber": 420,
+    "next_candidate_without_symmetry_bonus": {
+      "row": 422,
+      "axis": 2,
+      "rank": 1,
+      "raw_joint_cases_if_certified": 70
+    }
+  }
+}

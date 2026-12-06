@@ -1,0 +1,71 @@
+{
+  "metric": "OBTM",
+  "stage_anchor": {
+    "coord": [
+      1040693,
+      19189
+    ],
+    "word": "U R2 L2 D F B2 Uw2 Fw2 D' Rw2 B' U' R2 Rw2 B' Uw2"
+  },
+  "all_fixed_frame_turns": 36,
+  "all_proper_frames": 24,
+  "distinct_after_conjugating_stage_alphabet": 3,
+  "max_arbitrary_prefix": 2,
+  "runs": {
+    "entry": {
+      "rewind": "",
+      "budget_to_reduction": 15,
+      "layers": [
+        {
+          "word_frame_pairs": 3,
+          "landed": 1,
+          "outside": 2,
+          "distinct_raw_landings": 1
+        },
+        {
+          "word_frame_pairs": 108,
+          "last_move_absorbed": 60,
+          "outside": 48,
+          "distinct_raw_landings": 0
+        },
+        {
+          "word_frame_pairs": 3888,
+          "last_move_absorbed": 2160,
+          "outside": 1672,
+          "landed": 56,
+          "distinct_raw_landings": 17
+        }
+      ],
+      "distinct_raw_landings_all_lengths": 17,
+      "hits": []
+    },
+    "common_predecessor": {
+      "rewind": "R'",
+      "budget_to_reduction": 16,
+      "layers": [
+        {
+          "word_frame_pairs": 3,
+          "outside": 3,
+          "distinct_raw_landings": 0
+        },
+        {
+          "word_frame_pairs": 108,
+          "last_move_absorbed": 60,
+          "outside": 46,
+          "landed": 2,
+          "distinct_raw_landings": 2
+        },
+        {
+          "word_frame_pairs": 3888,
+          "last_move_absorbed": 2160,
+          "outside": 1720,
+          "landed": 8,
+          "distinct_raw_landings": 8
+        }
+      ],
+      "distinct_raw_landings_all_lengths": 8,
+      "hits": []
+    }
+  },
+  "distinct_queries_both_runs": 24
+}

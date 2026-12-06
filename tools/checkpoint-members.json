@@ -1,0 +1,86 @@
+{
+  "phase1-distance.zip": {
+    "build/phase1-all-distances.nibble": {
+      "sha256": "c7dc31621c3b6b398bd223dd5cd768d11d510eafcab10375900309dbe4b771c2",
+      "bytes": 3451246063
+    }
+  },
+  "census-flags.zip": {
+    "build/coarse/wave-rescue/combined.u8": {
+      "sha256": "63790ea61bae33aca540cf07f5c3c674a7c34ceffb317b0ff3cbb9fe0b9ea5d4",
+      "bytes": 3451245855
+    }
+  },
+  "census-rows.zip": {
+    "build/coarse/distance.u8": {
+      "sha256": "33cd777309a9d2b93673f7fdb72b39ab596c76da9e00da4f02d81e990894aa35",
+      "bytes": 100270170
+    },
+    "build/coarse/wave-rescue/parts.txt": {
+      "sha256": "043c2ea7469627e36709e9dd769f0f4bedfb8a536688ee8b7ccc58547d950d32",
+      "bytes": 24814731
+    },
+    "build/coarse/wave-rescue/rows.txt": {
+      "sha256": "b51caadb41fc44d4ead9fdd357e1185142fc4ca474c10c17b9a129c46cf8d613",
+      "bytes": 29505039
+    },
+    "build/coarse/all-axis/root-ids.u64": {
+      "sha256": "1b8368e02b3d8ebd6a331ab4a447c9e9f7fce224a8706555e7e00daeebbef68a",
+      "bytes": 33682840
+    },
+    "build/coarse/all-axis/root-rows.u32": {
+      "sha256": "a7bf475e42c5e892bdc9b516c313b02437e2592bd5b29d4ebe18968939a133d4",
+      "bytes": 16860212
+    },
+    "build/coarse/all-axis/all-axis.sizes": {
+      "sha256": "9f1ffd686d490f5c447e7417d566f94b723d6fb398a08a55493bd81ab4a9bf0c",
+      "bytes": 33682840
+    },
+    "build/coarse/all-axis/all-centres.u64": {
+      "sha256": "3e81c984fcf67edcd81ed64300097cbf2c20841ce1f41d59876d5ee6767f484f",
+      "bytes": 818394344
+    },
+    "build/coarse/all-axis/layer-offsets.u64": {
+      "sha256": "2b9aeac3b1b0ad3f608a5592fcc022d4bd089a51db820748d395b4bade99706c",
+      "bytes": 80
+    },
+    "build/coarse/residual-dag/roots.u32": {
+      "sha256": "45b2d4cbcda1f5aef515bbd7e0e9cb02f8a4c2f9e33973b3f19a4033126c418b",
+      "bytes": 3786416
+    },
+    "build/coarse/residual-dag/11.nodes": {
+      "sha256": "1aa8874ca66294cc7136ef7957c51e3e0a64b2f9b3d87930bbf6c76fa42053f7",
+      "bytes": 15139472
+    },
+    "build/coarse/residual-dag/replay-certificate/11.sizes": {
+      "sha256": "781cef4661bc8700aad1199cd2b179d64ad8e44e571935a7554fe381f3ee988d",
+      "bytes": 3784868
+    }
+  },
+  "upstream-inputs.zip": {
+    "build/phase1-independent.cu": {
+      "sha256": "6e23e149778ef9b5556f376f11ef4dabbd3ab4d769297f36f00f3b9ea2015407",
+      "bytes": 93994
+    },
+    "build/P1_53_OBTM_v1.1.pdf": {
+      "sha256": "a5ebb8adab7e00823822e41fb44903530f8bdcf29afe05d272f58eb2b0baf0c7",
+      "bytes": 100134
+    },
+    "build/P1_53_OBTM_verification_1_main.zip": {
+      "sha256": "ac1e6db92c7c119808ca92e02ddedade1ea53a111e0246591ce4be776fa9e241",
+      "bytes": 1699796
+    },
+    "build/P1_53_OBTM_verification_2_bsets.zip": {
+      "sha256": "9d77d5da32d6387e14f0abb5c3e8d0cb91fbf5436c2f74ed5d0e903f27491809",
+      "bytes": 8323753
+    },
+    "build/P1_53_OBTM_verification_3_bv_out_a.zip": {
+      "sha256": "875a1a65f3f366d2549949f384e206eed1826d68ad0df584905cb00394951dd9",
+      "bytes": 8315748
+    },
+    "build/P1_53_OBTM_verification_4_bv_out_b.zip": {
+      "sha256": "037fc6653183b33a8ae388573e67a6596a50fb4d97b670f145cd95b332862cf5",
+      "bytes": 8215324
+    }
+  }
+}

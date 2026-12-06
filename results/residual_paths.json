@@ -1,0 +1,275 @@
+{
+  "metric": "OBTM",
+  "global_52": "open",
+  "global_51": "open",
+  "global_50": "open",
+  "global_49": "open",
+  "previous_fixed_axis_rows": 946604,
+  "distinct_root_vertices": 946217,
+  "spatially_labelled_edges": 58226702,
+  "all_axis_fixed_rows": 4215053,
+  "independently_sampled_edges": 2547,
+  "physical_wing_actions_checked": 1728,
+  "two_largest_orbits": [
+    {
+      "orbit": 205960,
+      "sets": [
+        201479,
+        2917480,
+        13658256
+      ],
+      "wing_sign": 1,
+      "orbit_size": 48,
+      "open_splits": [
+        33,
+        33,
+        34
+      ],
+      "axis": 0,
+      "least_uniform_entry_from_these_words": 14,
+      "designated_open_splits_without_entry13": 7,
+      "other_axes_open_splits_out_of_all_35_at_13": [
+        4,
+        14
+      ],
+      "layouts_in_prior_residue": 1777248
+    },
+    {
+      "orbit": 149392,
+      "sets": [
+        198438,
+        6821976,
+        9756801
+      ],
+      "wing_sign": 1,
+      "orbit_size": 48,
+      "open_splits": [
+        31,
+        30,
+        31
+      ],
+      "axis": 1,
+      "least_uniform_entry_from_these_words": 13,
+      "designated_open_splits_without_entry13": 0,
+      "other_axes_open_splits_out_of_all_35_at_13": null,
+      "layouts_in_prior_residue": 1383840
+    }
+  ],
+  "selected_families": {
+    "five": {
+      "complete": 476,
+      "zero": 304,
+      "finite_nonempty": 172
+    },
+    "entry13": {
+      "complete": 86,
+      "zero": 86,
+      "finite_nonempty": 0
+    },
+    "entry13-retry": {
+      "complete": 0,
+      "zero": 0,
+      "finite_nonempty": 0
+    },
+    "other13": {
+      "complete": 52,
+      "zero": 52,
+      "finite_nonempty": 0
+    },
+    "joint13": {
+      "complete": 23,
+      "zero": 0,
+      "finite_nonempty": 0
+    },
+    "entry14": {
+      "complete": 93,
+      "zero": 93,
+      "finite_nonempty": 0
+    },
+    "bottleneck14": {
+      "complete": 70,
+      "zero": 70,
+      "finite_nonempty": 0
+    },
+    "entry16": {
+      "complete": 4094,
+      "zero": 4094,
+      "finite_nonempty": 0
+    },
+    "priority16-retry": {
+      "complete": 2,
+      "zero": 2,
+      "finite_nonempty": 0
+    }
+  },
+  "joint_13_triples_checked": 273,
+  "joint_13_triples_closed": 273,
+  "restricted_12_turn_families": 24,
+  "third_shell_nonempty_small_lists": 20,
+  "fourth_shell_nonempty_small_lists": 419,
+  "third_shell_moment_seeds": 406,
+  "propagation_by_depth": [
+    [
+      3,
+      230,
+      0,
+      20,
+      1421
+    ],
+    [
+      4,
+      2518,
+      0,
+      419,
+      20110
+    ],
+    [
+      5,
+      35286,
+      1032,
+      4523,
+      230667
+    ],
+    [
+      6,
+      465560,
+      13743,
+      57112,
+      2970004
+    ],
+    [
+      7,
+      3448774,
+      176098,
+      365792,
+      19835527
+    ],
+    [
+      8,
+      8301797,
+      647153,
+      808900,
+      45820953
+    ],
+    [
+      9,
+      10428442,
+      1078781,
+      927074,
+      52889643
+    ],
+    [
+      10,
+      8101503,
+      1284881,
+      711654,
+      40452489
+    ],
+    [
+      11,
+      946217,
+      646911,
+      84908,
+      4765440
+    ]
+  ],
+  "designated_axis_52": {
+    "by_coarse_radius": {
+      "10": {
+        "layouts": 680742604,
+        "uncovered_layouts": 244047252,
+        "pairs": 60048160443019120,
+        "open_rows": 155481,
+        "unknown_rows": 108654,
+        "closed_rows": 378628,
+        "unknown_layouts": 181061540,
+        "finite_layouts": 62985712,
+        "finite_pairs": 3474857560
+      },
+      "11": {
+        "layouts": 1973845888,
+        "uncovered_layouts": 742690960,
+        "pairs": 58616749668442684576,
+        "open_rows": 141593,
+        "unknown_rows": 103886,
+        "closed_rows": 270902,
+        "unknown_layouts": 571894920,
+        "finite_layouts": 170796040,
+        "finite_pairs": 9309352936
+      }
+    },
+    "budget": 52,
+    "fraction": [
+      21389722237368406756726277,
+      21389751575767321199578125
+    ],
+    "visible_states_at_least": 7401186690008694543699175940688430441168896000,
+    "percent_lower_truncated_6": "99.999862"
+  },
+  "whole_cube": [
+    {
+      "budget": 49,
+      "added_uniform_layouts": {
+        "10": 16128,
+        "11": 3211120
+      },
+      "fraction": [
+        128738770660098097660592,
+        648174290174767309078125
+      ],
+      "visible_states_at_least": 1470007368758111441390238463765540428054528000,
+      "percent_lower_truncated_6": "19.861752"
+    },
+    {
+      "budget": 50,
+      "added_uniform_layouts": {
+        "10": 16128,
+        "11": 4158208
+      },
+      "fraction": [
+        3700650573327197855001101,
+        7129917191922440399859375
+      ],
+      "visible_states_at_least": 3841453217166977390040027973393538239954944000,
+      "percent_lower_truncated_6": "51.903135"
+    },
+    {
+      "budget": 51,
+      "added_uniform_layouts": {
+        "10": 16128,
+        "11": 4158208
+      },
+      "fraction": [
+        1332495596977125038043473,
+        1425983438384488079971875
+      ],
+      "visible_states_at_least": 6915972470843751313405979437555971061186560000,
+      "percent_lower_truncated_6": "93.443974"
+    },
+    {
+      "budget": 52,
+      "by_coarse_radius": {
+        "10": {
+          "layouts": 680742604,
+          "cap": 331645014,
+          "pairs": 7019146587576256,
+          "uncovered_layouts": 78077664,
+          "layouts_at_old_matching_cap": 21164632
+        },
+        "11": {
+          "layouts": 1973845888,
+          "cap": 102495664167,
+          "pairs": 6515258340757625840,
+          "uncovered_layouts": 260422200,
+          "layouts_at_old_matching_cap": 0
+        }
+      },
+      "fraction": [
+        2376638701625397502997453,
+        2376639063974146799953125
+      ],
+      "visible_states_at_least": 7401195713158632910729488433600039848247296000,
+      "percent_lower_truncated_6": "99.999984"
+    }
+  ]
+}

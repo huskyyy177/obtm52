@@ -1,0 +1,223 @@
+{
+  "metric": "OBTM",
+  "global_upper_bound": 52,
+  "reduction_upper_bound": 32,
+  "global_51": "open",
+  "global_50": "open",
+  "global_49": "open",
+  "prior_report_sha256": "3f733102660576cfeb8e021bad202b56360f30595b7fc8c14ed91ef1d9bf0522",
+  "kernel_example": {
+    "required_row": 3518962,
+    "word": [
+      11,
+      14,
+      20,
+      21,
+      11,
+      19,
+      17,
+      22,
+      18,
+      8,
+      14,
+      23,
+      6,
+      25,
+      2,
+      15
+    ],
+    "theorem": "CoarseFrontier.final_row_cut"
+  },
+  "residual_partition_orbits": 135570,
+  "residual_layouts": 338499864,
+  "rows_before_spatial_identification": 223691,
+  "distinct_required_rows": 223593,
+  "by_coarse_radius": {
+    "10": {
+      "partition_orbits": 78007,
+      "row_occurrences": 105218,
+      "layouts": 78077664
+    },
+    "11": {
+      "partition_orbits": 57563,
+      "row_occurrences": 118473,
+      "layouts": 260422200
+    }
+  },
+  "accepted_families": {
+    "short16": 20000,
+    "long16": 203593,
+    "far15": 17470,
+    "trial15": 384,
+    "trial14": 384
+  },
+  "distinct_far15": 17470,
+  "far_axis_raw_rows": 835104,
+  "layouts_with_any_far_axis": 1009442848,
+  "shorter_bounds": {
+    "three_far_previously_open_at_51": 260704,
+    "new_all_matching_layouts_from_pilots": {
+      "50": {
+        "10": 356400,
+        "11": 1025960
+      },
+      "51": {
+        "10": 356400,
+        "11": 1025960
+      }
+    },
+    "budgets": {
+      "49": {
+        "fraction": [
+          1096764866963124868410235181904154276782199,
+          4894971456061443035631014533398528000000000
+        ],
+        "percent_lower_truncated_6": "22.405950",
+        "visible_states_at_least": 1658308478848244801036275595039081266494684888,
+        "reduction_only_fraction": [
+          128738770660098097660592,
+          648174290174767309078125
+        ],
+        "outer_ball_lower_by_reduction": [
+          [
+            29,
+            20,
+            43252003274489856000
+          ],
+          [
+            30,
+            19,
+            3000177418803559797
+          ],
+          [
+            31,
+            18,
+            316722361757806716
+          ],
+          [
+            32,
+            17,
+            115148272965637470
+          ]
+        ]
+      },
+      "50": {
+        "fraction": [
+          587134061558399272030322973992700693490471,
+          1070775006013440664044284429180928000000000
+        ],
+        "percent_lower_truncated_6": "54.832626",
+        "visible_states_at_least": 4058270633491655768273592396237547193406135552,
+        "reduction_only_fraction": [
+          3700650640034025351590801,
+          7129917191922440399859375
+        ],
+        "outer_ball_lower_by_reduction": [
+          [
+            29,
+            21,
+            43252003274489856000
+          ],
+          [
+            30,
+            20,
+            43252003274489856000
+          ],
+          [
+            31,
+            19,
+            3000177418803559797
+          ],
+          [
+            32,
+            18,
+            316722361757806716
+          ]
+        ]
+      },
+      "51": {
+        "fraction": [
+          877478553261292562659422495836715611854387,
+          934494550702639124984102774557900800000000
+        ],
+        "percent_lower_truncated_6": "93.898734",
+        "visible_states_at_least": 6949630141829437096262626167026787645886745040,
+        "reduction_only_fraction": [
+          1332495608922529061192789,
+          1425983438384488079971875
+        ],
+        "outer_ball_lower_by_reduction": [
+          [
+            29,
+            22,
+            43252003274489856000
+          ],
+          [
+            30,
+            21,
+            43252003274489856000
+          ],
+          [
+            31,
+            20,
+            43252003274489856000
+          ],
+          [
+            32,
+            19,
+            3000177418803559797
+          ]
+        ]
+      }
+    }
+  },
+  "whole_cube_52": {
+    "fraction": [
+      1,
+      1
+    ],
+    "visible_positions": 7401196841564901869874093974498574336000000000
+  },
+  "downstream_external": {
+    "stage3": 16,
+    "3x3_HTM": 20
+  },
+  "trust": "Finite row exhaustion and signed matching checks in external C++ and Python. Lean checks the implication on physical words. No external peer review.",
+  "archive_format": "4OBTMW2",
+  "word_groups": {
+    "short16": {
+      "rows": 20000,
+      "words": 3290759,
+      "bytes": 32420039,
+      "sha256": "b0bc63aa83065fdbd7847fdbdcee1fe9f946d7d8eb92067d09a72d084c397514"
+    },
+    "long16": {
+      "rows": 203593,
+      "words": 209023339,
+      "bytes": 2086949258,
+      "sha256": "8a5503b616f7ff954ee498ad67a2a53f2df21bcc4cc8fa7bf5627fa297ae26ad"
+    },
+    "far15": {
+      "rows": 17470,
+      "words": 183399127,
+      "bytes": 1990177063,
+      "sha256": "a0dc7c8a8fcb1a12d0cf78c34ddcedc18e991f21ff088c684b753fe4b3d020b4"
+    },
+    "trial15": {
+      "rows": 384,
+      "words": 248726,
+      "bytes": 2475837,
+      "sha256": "b52821d2dc068a0b665634daf68804092cf233f6049817069be178b0cd499e63"
+    },
+    "trial14": {
+      "rows": 384,
+      "words": 6645325,
+      "bytes": 72209433,
+      "sha256": "0d22ade3e505c3c9a252f944a8591427dda1ba26bad0006ff9473fa8544adc6c"
+    }
+  },
+  "word_archive_sha256": "e6dfc9aced31828dedec9d28498e4a6f27e3c80c9967bb8741b4712be69728e7",
+  "suffix7_sha256": "40aff56eea4f23e1f1b8f26d6e1b55dc420e0e2401e20510213777afaeabd74f",
+  "suffix8_sha256": "cdbc57651d754bcc909c78da29b6f2e44b1bbb5f6f00d0c73428f57dde7ad588",
+  "physical_rows_sha256": "d68e4c2350def367cda2c03320b7ad6a0026fd7e964745f060251e5386d4ad3b"
+}

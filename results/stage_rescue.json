@@ -1,0 +1,19 @@
+{
+  "shell_depth": 4,
+  "entry_budget": 11,
+  "reduction_budget": 15,
+  "combined_reduction_budget": 26,
+  "layout_matching_triples": 9994,
+  "centre_matching_pairs": 1455,
+  "canonical_entry_triples": 9947,
+  "alternative_entry_triples": 47,
+  "covered_by_last_variant": {
+    "0": 9947,
+    "23": 42,
+    "31": 5
+  },
+  "checked_stage_words": 31842,
+  "all_layout_matching_triples_covered": true,
+  "all_48_colour_frames_and_both_parity_choices_on_fallbacks": true,
+  "certificate_sha256": "909a6b29a5306208540dd63beeb687f76834be7f59fcb94b776d1d607404345c"
+}

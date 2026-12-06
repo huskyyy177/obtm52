@@ -1,0 +1,83 @@
+{
+  "metric": "OBTM modulo proper rotations",
+  "whole_cube_positions": 7401196841564901869874093974498574336000000000,
+  "all_centre_parity_layouts": 135277939046250,
+  "source_table_sha256": "c7dc31621c3b6b398bd223dd5cd768d11d510eafcab10375900309dbe4b771c2",
+  "one_axis_layers": [
+    18,
+    69,
+    1065,
+    14568,
+    189681,
+    2537226,
+    33898614,
+    447656853,
+    5687780520,
+    59648805336,
+    224177549964,
+    41293642932,
+    835104
+  ],
+  "best_of_three_axes": [
+    {
+      "first_stage_at_most": 6,
+      "uniform_obtm_bound": 49,
+      "centre_parity_covered": 34689555153,
+      "centre_parity_remaining": 135243249491097,
+      "visible_states_covered": 1897901667070024729915803702003970867200000,
+      "visible_states_remaining_by_this_test": 7399298939897831845144178170796570365132800000,
+      "fraction_numerator": 116799849,
+      "fraction_denominator": 455481276250
+    },
+    {
+      "first_stage_at_most": 7,
+      "uniform_obtm_bound": 50,
+      "centre_parity_covered": 450639700688,
+      "centre_parity_remaining": 134827299345562,
+      "visible_states_covered": 24654967047328286914743873818969977651200000,
+      "visible_states_remaining_by_this_test": 7376541874517573582959350100679604358348800000,
+      "fraction_numerator": 225319850344,
+      "fraction_denominator": 67638969523125
+    },
+    {
+      "first_stage_at_most": 8,
+      "uniform_obtm_bound": 51,
+      "centre_parity_covered": 5494608612600,
+      "centre_parity_remaining": 129783330433650,
+      "visible_states_covered": 300615755946037504042546114395887370240000000,
+      "visible_states_remaining_by_this_test": 7100581085618864365831547860102686965760000000,
+      "fraction_numerator": 36630724084,
+      "fraction_denominator": 901852926975
+    },
+    {
+      "first_stage_at_most": 9,
+      "uniform_obtm_bound": 52,
+      "centre_parity_covered": 49303955780838,
+      "centre_parity_remaining": 85973983265412,
+      "visible_states_covered": 2697470735986270231439422159211956745011200000,
+      "visible_states_remaining_by_this_test": 4703726105578631638434671815286617590988800000,
+      "fraction_numerator": 249009877681,
+      "fraction_denominator": 683221914375
+    },
+    {
+      "first_stage_at_most": 10,
+      "uniform_obtm_bound": 53,
+      "centre_parity_covered": 131876707948530,
+      "centre_parity_remaining": 3401231097720,
+      "visible_states_covered": 7215111948230807226454119428694025961472000000,
+      "visible_states_remaining_by_this_test": 186084893334094643419974545804548374528000000,
+      "fraction_numerator": 4395890264951,
+      "fraction_denominator": 4509264634875
+    },
+    {
+      "first_stage_at_most": 11,
+      "uniform_obtm_bound": 54,
+      "centre_parity_covered": 135277938777722,
+      "centre_parity_remaining": 268528,
+      "visible_states_covered": 7401196826873455507786476901422095715532800000,
+      "visible_states_remaining_by_this_test": 14691446362087617073076478620467200000,
+      "fraction_numerator": 5202997645297,
+      "fraction_denominator": 5202997655625
+    }
+  ]
+}

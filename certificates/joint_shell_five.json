@@ -1,0 +1,7939 @@
+[
+  {
+    "outward": "Uw2 F2 Uw2",
+    "routes": [
+      {
+        "word": "U Uw2 F2 Uw2",
+        "outer": "U2 F2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' Uw2 F2 Uw2",
+        "outer": "U2 F2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D Uw2 F2 Uw2",
+        "outer": "U2 F2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 Uw2 F2 Uw2",
+        "outer": "U2 F2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F2 Uw2",
+        "outer": "U2 F2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U F2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "U D Uw2 F2 Uw2",
+        "outer": "U2 F2 U D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U D2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U D' Uw2 F2 Uw2",
+        "outer": "U2 F2 U D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U L2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U F2 U2 L2",
+        "frame": []
+      },
+      {
+        "word": "U Uw2 F2 U Uw2",
+        "outer": "U2 F2 U F2 U'",
+        "frame": []
+      },
+      {
+        "word": "U Uw2 F2 U2 Uw2",
+        "outer": "U2 F2 U F2",
+        "frame": []
+      },
+      {
+        "word": "U Uw2 F2 U' Uw2",
+        "outer": "U2 F2 U F2 U",
+        "frame": []
+      },
+      {
+        "word": "U Uw2 F2 D Uw2",
+        "outer": "D2 B2 U B2 D'",
+        "frame": []
+      },
+      {
+        "word": "U Uw2 F2 D2 Uw2",
+        "outer": "D2 B2 U B2",
+        "frame": []
+      },
+      {
+        "word": "U Uw2 F2 D' Uw2",
+        "outer": "D2 B2 U B2 D",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U2 F2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "U2 D Uw2 F2 Uw2",
+        "outer": "U2 F2 U2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 D2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 D' Uw2 F2 Uw2",
+        "outer": "U2 F2 U2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 L2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U2 F2 U2 L2",
+        "frame": []
+      },
+      {
+        "word": "U2 Uw2 F2 U Uw2",
+        "outer": "U2 F2 U2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "U2 Uw2 F2 U2 Uw2",
+        "outer": "U2 F2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 Uw2 F2 U' Uw2",
+        "outer": "U2 F2 U2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "U2 Uw2 F2 D Uw2",
+        "outer": "D2 B2 U2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "U2 Uw2 F2 D2 Uw2",
+        "outer": "D2 B2 U2 B2",
+        "frame": []
+      },
+      {
+        "word": "U2 Uw2 F2 D' Uw2",
+        "outer": "D2 B2 U2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "U' R2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U' F2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "U' D Uw2 F2 Uw2",
+        "outer": "U2 F2 U' D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' D2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U' D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' D' Uw2 F2 Uw2",
+        "outer": "U2 F2 U' D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' L2 Uw2 F2 Uw2",
+        "outer": "U2 F2 U' F2 U2 L2",
+        "frame": []
+      },
+      {
+        "word": "U' Uw2 F2 U Uw2",
+        "outer": "U2 F2 U' F2 U'",
+        "frame": []
+      },
+      {
+        "word": "U' Uw2 F2 U2 Uw2",
+        "outer": "U2 F2 U' F2",
+        "frame": []
+      },
+      {
+        "word": "U' Uw2 F2 U' Uw2",
+        "outer": "U2 F2 U' F2 U",
+        "frame": []
+      },
+      {
+        "word": "U' Uw2 F2 D Uw2",
+        "outer": "D2 B2 U' B2 D'",
+        "frame": []
+      },
+      {
+        "word": "U' Uw2 F2 D2 Uw2",
+        "outer": "D2 B2 U' B2",
+        "frame": []
+      },
+      {
+        "word": "U' Uw2 F2 D' Uw2",
+        "outer": "D2 B2 U' B2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 U Uw2 F2 Uw2",
+        "outer": "R2 U2 F2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 Uw2 F2 Uw2",
+        "outer": "R2 U2 F2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' Uw2 F2 Uw2",
+        "outer": "R2 U2 F2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D Uw2 F2 Uw2",
+        "outer": "R2 U2 F2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 Uw2 F2 Uw2",
+        "outer": "R2 U2 F2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D' Uw2 F2 Uw2",
+        "outer": "R2 U2 F2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 Uw2 F2 Uw2",
+        "outer": "U2 F2 D F2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "D L2 Uw2 F2 Uw2",
+        "outer": "U2 F2 D F2 U2 L2",
+        "frame": []
+      },
+      {
+        "word": "D Uw2 F2 U Uw2",
+        "outer": "U2 F2 D F2 U'",
+        "frame": []
+      },
+      {
+        "word": "D Uw2 F2 U2 Uw2",
+        "outer": "U2 F2 D F2",
+        "frame": []
+      },
+      {
+        "word": "D Uw2 F2 U' Uw2",
+        "outer": "U2 F2 D F2 U",
+        "frame": []
+      },
+      {
+        "word": "D Uw2 F2 D Uw2",
+        "outer": "D2 B2 D B2 D'",
+        "frame": []
+      },
+      {
+        "word": "D Uw2 F2 D2 Uw2",
+        "outer": "D2 B2 D B2",
+        "frame": []
+      },
+      {
+        "word": "D Uw2 F2 D' Uw2",
+        "outer": "D2 B2 D B2 D",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 Uw2 F2 Uw2",
+        "outer": "U2 F2 D2 F2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "D2 L2 Uw2 F2 Uw2",
+        "outer": "U2 F2 D2 F2 U2 L2",
+        "frame": []
+      },
+      {
+        "word": "D2 Uw2 F2 U Uw2",
+        "outer": "U2 F2 D2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "D2 Uw2 F2 U2 Uw2",
+        "outer": "U2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D2 Uw2 F2 U' Uw2",
+        "outer": "U2 F2 D2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "D2 Uw2 F2 D Uw2",
+        "outer": "D2 B2 D2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "D2 Uw2 F2 D2 Uw2",
+        "outer": "D2 B2 D2 B2",
+        "frame": []
+      },
+      {
+        "word": "D2 Uw2 F2 D' Uw2",
+        "outer": "D2 B2 D2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "D' R2 Uw2 F2 Uw2",
+        "outer": "U2 F2 D' F2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 Uw2 F2 Uw2",
+        "outer": "U2 F2 D' F2 U2 L2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F2 U Uw2",
+        "outer": "U2 F2 D' F2 U'",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F2 U2 Uw2",
+        "outer": "U2 F2 D' F2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F2 U' Uw2",
+        "outer": "U2 F2 D' F2 U",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F2 D Uw2",
+        "outer": "D2 B2 D' B2 D'",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F2 D2 Uw2",
+        "outer": "D2 B2 D' B2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F2 D' Uw2",
+        "outer": "D2 B2 D' B2 D",
+        "frame": []
+      },
+      {
+        "word": "L2 U Uw2 F2 Uw2",
+        "outer": "L2 U2 F2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 Uw2 F2 Uw2",
+        "outer": "L2 U2 F2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U' Uw2 F2 Uw2",
+        "outer": "L2 U2 F2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 D Uw2 F2 Uw2",
+        "outer": "L2 U2 F2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 D2 Uw2 F2 Uw2",
+        "outer": "L2 U2 F2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 D' Uw2 F2 Uw2",
+        "outer": "L2 U2 F2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 R2 L2 B2 Uw2",
+        "outer": "F2 R2 L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Uw2 B2 R2 L2 Uw2",
+        "outer": "F2 R2 F2 R2 L2 F2 R2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "outward": "Uw2 F2 R2",
+    "routes": [
+      {
+        "word": "L2 B2 Uw2",
+        "outer": "F2 R2 L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U R2 F2 Uw2",
+        "outer": "U2 F2 R2 U R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U L2 B2 Uw2",
+        "outer": "U2 F2 R2 U L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 R2 F2 Uw2",
+        "outer": "U2 F2 R2 U2 R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 L2 B2 Uw2",
+        "outer": "U2 F2 R2 U2 L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' R2 F2 Uw2",
+        "outer": "U2 F2 R2 U' R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' L2 B2 Uw2",
+        "outer": "U2 F2 R2 U' L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "R2 U F2 Uw2",
+        "outer": "U2 F2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 F2 Uw2",
+        "outer": "U2 F2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' F2 Uw2",
+        "outer": "U2 F2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D F2 Uw2",
+        "outer": "U2 F2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 F2 Uw2",
+        "outer": "U2 F2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D' F2 Uw2",
+        "outer": "U2 F2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 F2 Uw2",
+        "outer": "U2 F2 R2 D R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D L2 B2 Uw2",
+        "outer": "U2 F2 R2 D L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 R2 F2 Uw2",
+        "outer": "U2 F2 R2 D2 R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 L2 B2 Uw2",
+        "outer": "U2 F2 R2 D2 L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' R2 F2 Uw2",
+        "outer": "U2 F2 R2 D' R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 B2 Uw2",
+        "outer": "U2 F2 R2 D' L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U B2 Uw2",
+        "outer": "U2 F2 R2 L2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 B2 Uw2",
+        "outer": "U2 F2 R2 L2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' B2 Uw2",
+        "outer": "U2 F2 R2 L2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D B2 Uw2",
+        "outer": "U2 F2 R2 L2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D2 B2 Uw2",
+        "outer": "U2 F2 U2 F2 U2 R2 L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D' B2 Uw2",
+        "outer": "U2 F2 R2 L2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U Uw2",
+        "outer": "F2 R2 L2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U2 Uw2",
+        "outer": "F2 R2 L2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U' Uw2",
+        "outer": "F2 R2 L2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 D Uw2",
+        "outer": "F2 R2 L2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 D' Uw2",
+        "outer": "F2 R2 L2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U R2 U F2 Uw2",
+        "outer": "U2 F2 R2 U R2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 U2 F2 Uw2",
+        "outer": "U2 F2 R2 U R2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 U' F2 Uw2",
+        "outer": "U2 F2 R2 U R2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 F2 U Uw2",
+        "outer": "U2 F2 R2 U R2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "U R2 F2 U2 Uw2",
+        "outer": "U2 F2 R2 U R2 F2",
+        "frame": []
+      },
+      {
+        "word": "U R2 F2 U' Uw2",
+        "outer": "U2 F2 R2 U R2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "U R2 F2 D Uw2",
+        "outer": "D2 B2 L2 U L2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "U R2 F2 D2 Uw2",
+        "outer": "D2 B2 L2 U L2 B2",
+        "frame": []
+      },
+      {
+        "word": "U R2 F2 D' Uw2",
+        "outer": "D2 B2 L2 U L2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "U R2 D F2 Uw2",
+        "outer": "U2 F2 R2 U R2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 D2 F2 Uw2",
+        "outer": "U2 F2 R2 U R2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 D' F2 Uw2",
+        "outer": "U2 F2 R2 U R2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U D R2 F2 Uw2",
+        "outer": "U2 F2 R2 U D R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U D L2 B2 Uw2",
+        "outer": "U2 F2 R2 U D L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U D2 R2 F2 Uw2",
+        "outer": "U2 F2 R2 U D2 R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U D2 L2 B2 Uw2",
+        "outer": "U2 F2 R2 U D2 L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U D' R2 F2 Uw2",
+        "outer": "U2 F2 R2 U D' R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U D' L2 B2 Uw2",
+        "outer": "U2 F2 R2 U D' L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 U B2 Uw2",
+        "outer": "U2 F2 R2 U L2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 U2 B2 Uw2",
+        "outer": "U2 F2 R2 U L2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 U' B2 Uw2",
+        "outer": "U2 F2 R2 U L2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 D B2 Uw2",
+        "outer": "U2 F2 R2 U L2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 D2 B2 Uw2",
+        "outer": "U2 F2 R2 U L2 D2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 D' B2 Uw2",
+        "outer": "U2 F2 R2 U L2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 B2 U Uw2",
+        "outer": "D2 B2 L2 U R2 F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 B2 U2 Uw2",
+        "outer": "D2 B2 L2 U R2 F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 B2 U' Uw2",
+        "outer": "D2 B2 L2 U R2 F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 B2 D Uw2",
+        "outer": "U2 F2 R2 U L2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 U L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U L2 B2 D' Uw2",
+        "outer": "U2 F2 R2 U L2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 R2 U F2 Uw2",
+        "outer": "U2 F2 R2 U2 R2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 U2 F2 Uw2",
+        "outer": "U2 F2 R2 U2 R2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 U' F2 Uw2",
+        "outer": "U2 F2 R2 U2 R2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 F2 U Uw2",
+        "outer": "U2 F2 R2 U2 R2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 F2 U2 Uw2",
+        "outer": "U2 F2 R2 U2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 F2 U' Uw2",
+        "outer": "U2 F2 R2 U2 R2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 F2 D Uw2",
+        "outer": "D2 F2 R2 D2 R2 F2 D'",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 F2 D2 Uw2",
+        "outer": "D2 F2 R2 D2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 F2 D' Uw2",
+        "outer": "D2 F2 R2 D2 R2 F2 D",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 D F2 Uw2",
+        "outer": "U2 F2 R2 U2 R2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 D2 F2 Uw2",
+        "outer": "U2 F2 R2 U2 R2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 D' F2 Uw2",
+        "outer": "U2 F2 R2 U2 R2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 D R2 F2 Uw2",
+        "outer": "U2 F2 R2 U2 D R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 D L2 B2 Uw2",
+        "outer": "U2 F2 R2 U2 D L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 D2 R2 F2 Uw2",
+        "outer": "U2 F2 R2 U2 D2 R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 D2 L2 B2 Uw2",
+        "outer": "U2 R2 U2 D2 L2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 D' R2 F2 Uw2",
+        "outer": "U2 F2 R2 U2 D' R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 D' L2 B2 Uw2",
+        "outer": "U2 F2 R2 U2 D' L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 U B2 Uw2",
+        "outer": "U2 F2 R2 U2 L2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 U2 B2 Uw2",
+        "outer": "U2 F2 R2 U2 L2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 U' B2 Uw2",
+        "outer": "U2 F2 R2 U2 L2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 D B2 Uw2",
+        "outer": "U2 F2 R2 U2 L2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 D2 B2 Uw2",
+        "outer": "U2 F2 R2 U2 L2 D2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 D' B2 Uw2",
+        "outer": "U2 F2 R2 U2 L2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 B2 U Uw2",
+        "outer": "D2 F2 R2 D2 L2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 B2 U2 Uw2",
+        "outer": "D2 F2 R2 D2 L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 B2 U' Uw2",
+        "outer": "D2 F2 R2 D2 L2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 B2 D Uw2",
+        "outer": "U2 F2 R2 U2 L2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 U2 L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 B2 D' Uw2",
+        "outer": "U2 F2 R2 U2 L2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' R2 U F2 Uw2",
+        "outer": "U2 F2 R2 U' R2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 U2 F2 Uw2",
+        "outer": "U D R2 B2 D B2 D2 R2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 U' F2 Uw2",
+        "outer": "U2 F2 R2 U' R2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 F2 U Uw2",
+        "outer": "U2 F2 R2 U' R2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "U' R2 F2 U2 Uw2",
+        "outer": "U2 F2 R2 U' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 F2 U' Uw2",
+        "outer": "U2 F2 R2 U' R2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "U' R2 F2 D Uw2",
+        "outer": "D2 B2 L2 U' L2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "U' R2 F2 D2 Uw2",
+        "outer": "D2 B2 L2 U' L2 B2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 F2 D' Uw2",
+        "outer": "D2 B2 L2 U' L2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "U' R2 D F2 Uw2",
+        "outer": "U2 F2 R2 U' R2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 D2 F2 Uw2",
+        "outer": "U2 F2 R2 U' R2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 D' F2 Uw2",
+        "outer": "U2 F2 R2 U' R2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' D R2 F2 Uw2",
+        "outer": "U2 F2 R2 U' D R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' D L2 B2 Uw2",
+        "outer": "U2 F2 R2 U' D L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' D2 R2 F2 Uw2",
+        "outer": "U2 F2 R2 U' D2 R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' D2 L2 B2 Uw2",
+        "outer": "U2 F2 R2 U' D2 L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' D' R2 F2 Uw2",
+        "outer": "U2 F2 R2 U' D' R2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' D' L2 B2 Uw2",
+        "outer": "U2 F2 R2 U' D' L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 U B2 Uw2",
+        "outer": "U2 F2 R2 U' L2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 U2 B2 Uw2",
+        "outer": "U2 F2 R2 U' L2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 U' B2 Uw2",
+        "outer": "U2 F2 R2 U' L2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 D B2 Uw2",
+        "outer": "U2 F2 R2 U' L2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 D2 B2 Uw2",
+        "outer": "U D R2 B2 D B2 D2 L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 D' B2 Uw2",
+        "outer": "U2 F2 R2 U' L2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 B2 U Uw2",
+        "outer": "D2 B2 L2 U' R2 F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 B2 U2 Uw2",
+        "outer": "D2 B2 L2 U' R2 F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 B2 U' Uw2",
+        "outer": "D2 B2 L2 U' R2 F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 B2 D Uw2",
+        "outer": "U2 F2 R2 U' L2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 U' L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 B2 D' Uw2",
+        "outer": "U2 F2 R2 U' L2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "R2 U F2 U Uw2",
+        "outer": "U2 F2 U F2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 U F2 U2 Uw2",
+        "outer": "U2 F2 U F2",
+        "frame": []
+      },
+      {
+        "word": "R2 U F2 U' Uw2",
+        "outer": "U2 F2 U F2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 U F2 D Uw2",
+        "outer": "D2 B2 U B2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 U F2 D2 Uw2",
+        "outer": "D2 B2 U B2",
+        "frame": []
+      },
+      {
+        "word": "R2 U F2 D' Uw2",
+        "outer": "D2 B2 U B2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 U D F2 Uw2",
+        "outer": "U2 F2 U D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U D2 F2 Uw2",
+        "outer": "U2 F2 U D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U D' F2 Uw2",
+        "outer": "U2 F2 U D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 F2 U Uw2",
+        "outer": "U2 F2 U2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 F2 U2 Uw2",
+        "outer": "U2 F2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 F2 U' Uw2",
+        "outer": "U2 F2 U2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 F2 D Uw2",
+        "outer": "D2 B2 U2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 F2 D2 Uw2",
+        "outer": "D2 B2 U2 B2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 F2 D' Uw2",
+        "outer": "D2 B2 U2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 D F2 Uw2",
+        "outer": "U2 F2 U2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 D2 F2 Uw2",
+        "outer": "U2 F2 U2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 D' F2 Uw2",
+        "outer": "U2 F2 U2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' F2 U Uw2",
+        "outer": "U2 F2 U' F2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 U' F2 U2 Uw2",
+        "outer": "U2 F2 U' F2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' F2 U' Uw2",
+        "outer": "U2 F2 U' F2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 U' F2 D Uw2",
+        "outer": "D2 B2 U' B2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 U' F2 D2 Uw2",
+        "outer": "D2 B2 U' B2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' F2 D' Uw2",
+        "outer": "D2 B2 U' B2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 U' D F2 Uw2",
+        "outer": "U2 F2 U' D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' D2 F2 Uw2",
+        "outer": "U2 F2 U' D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' D' F2 Uw2",
+        "outer": "U2 F2 U' D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D F2 U Uw2",
+        "outer": "U2 F2 D F2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 D F2 U2 Uw2",
+        "outer": "U2 F2 D F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D F2 U' Uw2",
+        "outer": "U2 F2 D F2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 D F2 D Uw2",
+        "outer": "D2 B2 D B2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 D F2 D2 Uw2",
+        "outer": "D2 B2 D B2",
+        "frame": []
+      },
+      {
+        "word": "R2 D F2 D' Uw2",
+        "outer": "D2 B2 D B2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 F2 U Uw2",
+        "outer": "U2 F2 D2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 F2 U2 Uw2",
+        "outer": "U2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 F2 U' Uw2",
+        "outer": "U2 F2 D2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 F2 D Uw2",
+        "outer": "D2 B2 D2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 F2 D2 Uw2",
+        "outer": "D2 B2 D2 B2",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 F2 D' Uw2",
+        "outer": "D2 B2 D2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 D' F2 U Uw2",
+        "outer": "U2 F2 D' F2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 D' F2 U2 Uw2",
+        "outer": "U2 F2 D' F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D' F2 U' Uw2",
+        "outer": "U2 F2 D' F2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 D' F2 D Uw2",
+        "outer": "D2 B2 D' B2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 D' F2 D2 Uw2",
+        "outer": "D2 B2 D' B2",
+        "frame": []
+      },
+      {
+        "word": "R2 D' F2 D' Uw2",
+        "outer": "D2 B2 D' B2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 B2 R2 L2 Uw2",
+        "outer": "F2 R2 F2 R2 L2 F2 R2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 R2 B2 Uw2",
+        "outer": "F2 R2 F2 B2 R2 B2",
+        "frame": []
+      },
+      {
+        "word": "F2 B2 L2 F2 Uw2",
+        "outer": "R2 F2 B2 L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D R2 U F2 Uw2",
+        "outer": "U2 F2 R2 D R2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 U2 F2 Uw2",
+        "outer": "U2 F2 R2 D R2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 U' F2 Uw2",
+        "outer": "U2 F2 R2 D R2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 F2 U Uw2",
+        "outer": "U2 F2 R2 D R2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "D R2 F2 U2 Uw2",
+        "outer": "U2 F2 R2 D R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D R2 F2 U' Uw2",
+        "outer": "U2 F2 R2 D R2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "D R2 F2 D Uw2",
+        "outer": "D2 B2 L2 D L2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "D R2 F2 D2 Uw2",
+        "outer": "D2 B2 L2 D L2 B2",
+        "frame": []
+      },
+      {
+        "word": "D R2 F2 D' Uw2",
+        "outer": "D2 B2 L2 D L2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "D R2 D F2 Uw2",
+        "outer": "U2 F2 R2 D R2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 D2 F2 Uw2",
+        "outer": "U2 F2 R2 D R2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 D' F2 Uw2",
+        "outer": "U2 F2 R2 D R2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D L2 U B2 Uw2",
+        "outer": "U2 F2 R2 D L2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 U2 B2 Uw2",
+        "outer": "U2 F2 R2 D L2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 U' B2 Uw2",
+        "outer": "U2 F2 R2 D L2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 D B2 Uw2",
+        "outer": "U2 F2 R2 D L2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 D2 B2 Uw2",
+        "outer": "U2 F2 R2 D L2 D2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 D' B2 Uw2",
+        "outer": "U2 F2 R2 D L2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 B2 U Uw2",
+        "outer": "D2 B2 L2 D R2 F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 B2 U2 Uw2",
+        "outer": "D2 B2 L2 D R2 F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 B2 U' Uw2",
+        "outer": "D2 B2 L2 D R2 F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 B2 D Uw2",
+        "outer": "U2 F2 R2 D L2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 D L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 B2 D' Uw2",
+        "outer": "U2 F2 R2 D L2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 R2 U F2 Uw2",
+        "outer": "U2 F2 R2 D2 R2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 U2 F2 Uw2",
+        "outer": "U2 F2 R2 D2 R2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 U' F2 Uw2",
+        "outer": "U2 F2 R2 D2 R2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 F2 U Uw2",
+        "outer": "U2 F2 R2 D2 R2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 F2 U2 Uw2",
+        "outer": "U2 F2 R2 D2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 F2 U' Uw2",
+        "outer": "U2 F2 R2 D2 R2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 F2 D Uw2",
+        "outer": "D2 F2 R2 U2 R2 F2 D'",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 F2 D2 Uw2",
+        "outer": "D2 F2 R2 U2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 F2 D' Uw2",
+        "outer": "D2 F2 R2 U2 R2 F2 D",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 D F2 Uw2",
+        "outer": "U2 F2 R2 D2 R2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 D2 F2 Uw2",
+        "outer": "U2 F2 R2 D2 R2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 D' F2 Uw2",
+        "outer": "U2 F2 R2 D2 R2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 L2 U B2 Uw2",
+        "outer": "U2 F2 R2 D2 L2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 U2 B2 Uw2",
+        "outer": "U2 F2 R2 D2 L2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 U' B2 Uw2",
+        "outer": "U2 F2 R2 D2 L2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 D B2 Uw2",
+        "outer": "U2 F2 R2 D2 L2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 D2 B2 Uw2",
+        "outer": "U2 F2 R2 D2 L2 D2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 D' B2 Uw2",
+        "outer": "U2 F2 R2 D2 L2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 B2 U Uw2",
+        "outer": "D2 F2 R2 U2 L2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 B2 U2 Uw2",
+        "outer": "D2 F2 R2 U2 L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 B2 U' Uw2",
+        "outer": "D2 F2 R2 U2 L2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 B2 D Uw2",
+        "outer": "U2 F2 R2 D2 L2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 D2 L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 B2 D' Uw2",
+        "outer": "U2 F2 R2 D2 L2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' R2 U F2 Uw2",
+        "outer": "U2 F2 R2 D' R2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 U2 F2 Uw2",
+        "outer": "U D R2 B2 U B2 D2 R2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 U' F2 Uw2",
+        "outer": "U2 F2 R2 D' R2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 F2 U Uw2",
+        "outer": "U2 F2 R2 D' R2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "D' R2 F2 U2 Uw2",
+        "outer": "U2 F2 R2 D' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 F2 U' Uw2",
+        "outer": "U2 F2 R2 D' R2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "D' R2 F2 D Uw2",
+        "outer": "D2 B2 L2 D' L2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "D' R2 F2 D2 Uw2",
+        "outer": "D2 B2 L2 D' L2 B2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 F2 D' Uw2",
+        "outer": "D2 B2 L2 D' L2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "D' R2 D F2 Uw2",
+        "outer": "U2 F2 R2 D' R2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 D2 F2 Uw2",
+        "outer": "U2 F2 R2 D' R2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 D' F2 Uw2",
+        "outer": "U2 F2 R2 D' R2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 U B2 Uw2",
+        "outer": "U2 F2 R2 D' L2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 U2 B2 Uw2",
+        "outer": "U2 F2 R2 D' L2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 U' B2 Uw2",
+        "outer": "U2 F2 R2 D' L2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 D B2 Uw2",
+        "outer": "U2 F2 R2 D' L2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 D2 B2 Uw2",
+        "outer": "U D R2 B2 U B2 D2 L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 D' B2 Uw2",
+        "outer": "U2 F2 R2 D' L2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 B2 U Uw2",
+        "outer": "D2 B2 L2 D' R2 F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 B2 U2 Uw2",
+        "outer": "D2 B2 L2 D' R2 F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 B2 U' Uw2",
+        "outer": "D2 B2 L2 D' R2 F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 B2 D Uw2",
+        "outer": "U2 F2 R2 D' L2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 D' L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 B2 D' Uw2",
+        "outer": "U2 F2 R2 D' L2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U D B2 Uw2",
+        "outer": "U2 F2 R2 L2 U D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U D2 B2 Uw2",
+        "outer": "U2 F2 R2 L2 U D2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U D' B2 Uw2",
+        "outer": "U D R2 U' D L2 U' D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U B2 U Uw2",
+        "outer": "D2 B2 R2 L2 U F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U B2 U2 Uw2",
+        "outer": "D2 B2 R2 L2 U F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U B2 U' Uw2",
+        "outer": "D2 B2 R2 L2 U F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U B2 D Uw2",
+        "outer": "U2 F2 R2 L2 U B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U B2 D2 Uw2",
+        "outer": "U2 F2 R2 L2 U B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U B2 D' Uw2",
+        "outer": "U2 F2 R2 L2 U B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 D B2 Uw2",
+        "outer": "U2 F2 R2 L2 U2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 D2 B2 Uw2",
+        "outer": "U2 F2 U2 D2 R2 L2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 D' B2 Uw2",
+        "outer": "U2 F2 R2 L2 U2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 B2 U Uw2",
+        "outer": "D2 B2 R2 L2 U2 F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 B2 U2 Uw2",
+        "outer": "D2 B2 R2 L2 U2 F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 B2 U' Uw2",
+        "outer": "D2 B2 R2 L2 U2 F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 B2 D Uw2",
+        "outer": "U2 F2 R2 L2 U2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 L2 U2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U2 B2 D' Uw2",
+        "outer": "U2 F2 R2 L2 U2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' D B2 Uw2",
+        "outer": "U D R2 U D' L2 U' D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' D2 B2 Uw2",
+        "outer": "U2 F2 R2 L2 U' D2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' D' B2 Uw2",
+        "outer": "U2 F2 R2 L2 U' D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' B2 U Uw2",
+        "outer": "D2 B2 R2 L2 U' F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' B2 U2 Uw2",
+        "outer": "D2 B2 R2 L2 U' F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' B2 U' Uw2",
+        "outer": "D2 B2 R2 L2 U' F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' B2 D Uw2",
+        "outer": "U2 F2 R2 L2 U' B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' B2 D2 Uw2",
+        "outer": "U2 F2 R2 L2 U' B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U' B2 D' Uw2",
+        "outer": "U2 F2 R2 L2 U' B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 F2 R2 L2 Uw2",
+        "outer": "F2 B2 R2 F2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "L2 D B2 U Uw2",
+        "outer": "D2 B2 R2 L2 D F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D B2 U2 Uw2",
+        "outer": "D2 B2 R2 L2 D F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D B2 U' Uw2",
+        "outer": "D2 B2 R2 L2 D F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D B2 D Uw2",
+        "outer": "U2 F2 R2 L2 D B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D B2 D2 Uw2",
+        "outer": "U2 F2 R2 L2 D B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D B2 D' Uw2",
+        "outer": "U2 F2 R2 L2 D B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D2 B2 U Uw2",
+        "outer": "D2 B2 R2 L2 D2 F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D2 B2 U2 Uw2",
+        "outer": "D2 B2 R2 L2 D2 F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D2 B2 U' Uw2",
+        "outer": "D2 B2 R2 L2 D2 F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D2 B2 D Uw2",
+        "outer": "U2 F2 R2 L2 D2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D2 B2 D2 Uw2",
+        "outer": "U2 F2 R2 L2 D2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D2 B2 D' Uw2",
+        "outer": "U2 F2 R2 L2 D2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D' B2 U Uw2",
+        "outer": "D2 B2 R2 L2 D' F2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D' B2 U2 Uw2",
+        "outer": "D2 B2 R2 L2 D' F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D' B2 U' Uw2",
+        "outer": "D2 B2 R2 L2 D' F2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D' B2 D Uw2",
+        "outer": "U2 F2 R2 L2 D' B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D' B2 D2 Uw2",
+        "outer": "U2 F2 R2 L2 D' B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 D' B2 D' Uw2",
+        "outer": "U2 F2 R2 L2 D' B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U D Uw2",
+        "outer": "F2 R2 L2 B2 U D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U D2 Uw2",
+        "outer": "U2 F2 R2 L2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U D' Uw2",
+        "outer": "F2 R2 L2 B2 U D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U2 D Uw2",
+        "outer": "F2 R2 L2 B2 U2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U2 D2 Uw2",
+        "outer": "U2 F2 R2 L2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U2 D' Uw2",
+        "outer": "F2 R2 L2 B2 U2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U' D Uw2",
+        "outer": "F2 R2 L2 B2 U' D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U' D2 Uw2",
+        "outer": "U2 F2 R2 L2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 B2 U' D' Uw2",
+        "outer": "F2 R2 L2 B2 U' D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Fw2 Uw2 R2 U2 Fw2",
+        "outer": "U D R2 B2 U2 B2 U' D'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 Uw2 L2 D2 Fw2",
+        "outer": "U2 F2 R2 F2 U2 L2 D2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "outward": "Rw2 F B",
+    "routes": [
+      {
+        "word": "R2 F' B' Rw2",
+        "outer": "U2 B2 R2 F2 D2 B2 L2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "L2 F' B' Rw2",
+        "outer": "U2 F2 R2 F2 U2 B2 L2 D2 B2",
+        "frame": []
+      },
+      {
+        "word": "U2 D2 F B Rw2",
+        "outer": "U D F2 B2 U' D' R2 F2 B2 L2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "R2 F' B' R Rw2",
+        "outer": "R' U2 B2 R2 F2 D2 B2 L2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 F' B' R2 Rw2",
+        "outer": "U2 B2 R2 F2 D2 B2 L2 D2 F2 R2",
+        "frame": []
+      },
+      {
+        "word": "R2 F' B' R' Rw2",
+        "outer": "R U2 B2 R2 F2 D2 B2 L2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 F' B' L Rw2",
+        "outer": "U2 B2 R2 F2 D2 B2 L2 D2 F2 L",
+        "frame": []
+      },
+      {
+        "word": "R2 F' B' L2 Rw2",
+        "outer": "U2 B2 R2 F2 D2 B2 L2 D2 F2 L2",
+        "frame": []
+      },
+      {
+        "word": "R2 F' B' L' Rw2",
+        "outer": "U2 B2 R2 F2 D2 B2 L2 D2 F2 L'",
+        "frame": []
+      },
+      {
+        "word": "R2 L2 F' B' Rw2",
+        "outer": "F2 U2 F2 R2 F2 B2 L2 B2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "F B U2 D2 Rw2",
+        "outer": "U2 F2 U2 F2 B2 U2 F2 D2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "F B' R F2 Rw2",
+        "outer": "R2 F2 R F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B' R2 F2 Rw2",
+        "outer": "R2 F2 R2 F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B' R' F2 Rw2",
+        "outer": "R2 F2 R' F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B' L F2 Rw2",
+        "outer": "R2 F2 L F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B' L2 F2 Rw2",
+        "outer": "R2 F2 L2 F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B' L' F2 Rw2",
+        "outer": "R2 F2 L' F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B R B2 Rw2",
+        "outer": "R2 B2 R B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B R2 B2 Rw2",
+        "outer": "R2 B2 R2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B R' B2 Rw2",
+        "outer": "R2 B2 R' B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B L B2 Rw2",
+        "outer": "R2 B2 L B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B L2 B2 Rw2",
+        "outer": "R2 B2 L2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B L' B2 Rw2",
+        "outer": "R2 B2 L' B2 R2",
+        "frame": []
+      },
+      {
+        "word": "L2 F' B' R Rw2",
+        "outer": "U2 F2 R2 F2 U2 B2 L2 D2 B2 R",
+        "frame": []
+      },
+      {
+        "word": "L2 F' B' R2 Rw2",
+        "outer": "U2 F2 R2 F2 U2 B2 L2 D2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "L2 F' B' R' Rw2",
+        "outer": "U2 F2 R2 F2 U2 B2 L2 D2 B2 R'",
+        "frame": []
+      },
+      {
+        "word": "L2 F' B' L Rw2",
+        "outer": "U2 F2 R2 F2 U2 B2 L2 D2 B2 L",
+        "frame": []
+      },
+      {
+        "word": "L2 F' B' L2 Rw2",
+        "outer": "U2 F2 R2 F2 U2 B2 L2 D2 B2 L2",
+        "frame": []
+      },
+      {
+        "word": "L2 F' B' L' Rw2",
+        "outer": "U2 F2 R2 F2 U2 B2 L2 D2 B2 L'",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Uw2 R2 L2",
+    "routes": [
+      {
+        "word": "F2 B2 Uw2",
+        "outer": "F2 R2 F2 R2 L2 F2 R2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U R2 L2 Uw2",
+        "outer": "U2 R2 L2 U R2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U F2 B2 Uw2",
+        "outer": "U D F2 B2 D F2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 R2 L2 Uw2",
+        "outer": "R2 L2 U2 R2 L2",
+        "frame": []
+      },
+      {
+        "word": "U2 F2 B2 Uw2",
+        "outer": "U D' R2 L2 U' D' R2 L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' R2 L2 Uw2",
+        "outer": "U2 R2 L2 U' R2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' F2 B2 Uw2",
+        "outer": "U D F2 B2 D' F2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "R2 U L2 Uw2",
+        "outer": "U2 L2 U L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 L2 Uw2",
+        "outer": "U2 L2 U2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' L2 Uw2",
+        "outer": "U2 L2 U' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D L2 Uw2",
+        "outer": "U2 L2 D L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 L2 Uw2",
+        "outer": "U2 L2 D2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 D' L2 Uw2",
+        "outer": "U2 L2 D' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "F2 U B2 Uw2",
+        "outer": "U D F2 B2 U D' F2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 D2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' B2 Uw2",
+        "outer": "U D F2 B2 U D' F2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D B2 Uw2",
+        "outer": "U D F2 B2 U D' F2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D2 B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D' B2 Uw2",
+        "outer": "U D F2 B2 U D' F2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U Uw2",
+        "outer": "U2 F2 B2 U D' F2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U2 Uw2",
+        "outer": "U D F2 B2 U' D F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U' Uw2",
+        "outer": "U2 F2 B2 U' D F2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 D Uw2",
+        "outer": "U2 F2 B2 U D' F2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 D2 Uw2",
+        "outer": "U D F2 B2 U D' F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 D' Uw2",
+        "outer": "U2 F2 B2 U' D F2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D R2 L2 Uw2",
+        "outer": "U2 R2 L2 D R2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D F2 B2 Uw2",
+        "outer": "U D F2 B2 U F2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 R2 L2 Uw2",
+        "outer": "R2 L2 D2 R2 L2",
+        "frame": []
+      },
+      {
+        "word": "D2 F2 B2 Uw2",
+        "outer": "U D' R2 L2 U D R2 L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' R2 L2 Uw2",
+        "outer": "U2 R2 L2 D' R2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 B2 Uw2",
+        "outer": "U D F2 B2 U' F2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U R2 Uw2",
+        "outer": "U2 R2 U R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 R2 Uw2",
+        "outer": "U2 R2 U2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U' R2 Uw2",
+        "outer": "U2 R2 U' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 D R2 Uw2",
+        "outer": "U2 R2 D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 D2 R2 Uw2",
+        "outer": "U2 R2 D2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 D' R2 Uw2",
+        "outer": "U2 R2 D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "B2 U F2 Uw2",
+        "outer": "U D F2 B2 U D' B2 U F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 F2 Uw2",
+        "outer": "U2 F2 U2 F2 R2 U2 D2 R2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' F2 Uw2",
+        "outer": "U D F2 B2 U D' B2 U' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D F2 Uw2",
+        "outer": "U D F2 B2 U D' B2 D F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D2 F2 Uw2",
+        "outer": "U2 F2 D2 F2 R2 U2 D2 R2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D' F2 Uw2",
+        "outer": "U D F2 B2 U D' B2 D' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U R2 U L2 Uw2",
+        "outer": "U2 R2 L2 U R2 U L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 U2 L2 Uw2",
+        "outer": "R2 U2 L2 U2 L2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "U R2 U' L2 Uw2",
+        "outer": "U2 R2 L2 U R2 U' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 D L2 Uw2",
+        "outer": "U2 R2 L2 U R2 D L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 D2 L2 Uw2",
+        "outer": "U2 R2 L2 U R2 D2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 D' L2 Uw2",
+        "outer": "U2 R2 L2 U R2 D' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U R2 L2 U Uw2",
+        "outer": "U2 R2 L2 U R2 L2 U'",
+        "frame": []
+      },
+      {
+        "word": "U R2 L2 U2 Uw2",
+        "outer": "U2 R2 L2 U R2 L2",
+        "frame": []
+      },
+      {
+        "word": "U R2 L2 U' Uw2",
+        "outer": "U2 R2 L2 U R2 L2 U",
+        "frame": []
+      },
+      {
+        "word": "U R2 L2 D Uw2",
+        "outer": "D2 R2 L2 U R2 L2 D'",
+        "frame": []
+      },
+      {
+        "word": "U R2 L2 D2 Uw2",
+        "outer": "D2 R2 L2 U R2 L2",
+        "frame": []
+      },
+      {
+        "word": "U R2 L2 D' Uw2",
+        "outer": "D2 R2 L2 U R2 L2 D",
+        "frame": []
+      },
+      {
+        "word": "U F2 U B2 Uw2",
+        "outer": "U D F2 B2 D B2 U F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 U2 B2 Uw2",
+        "outer": "U D F2 B2 D B2 U2 F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 U' B2 Uw2",
+        "outer": "U D F2 B2 D B2 U' F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 D B2 Uw2",
+        "outer": "U D F2 B2 D B2 D F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 D2 B2 Uw2",
+        "outer": "R2 U2 R2 U D F2 D' F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 D' B2 Uw2",
+        "outer": "U D F2 B2 D B2 D' F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 B2 U Uw2",
+        "outer": "D2 R2 L2 D R2 L2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 B2 U2 Uw2",
+        "outer": "U D F2 B2 D F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 B2 U' Uw2",
+        "outer": "U2 R2 L2 D R2 L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 B2 D Uw2",
+        "outer": "D2 R2 L2 D R2 L2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 B2 D2 Uw2",
+        "outer": "U' D' F2 B2 D F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U F2 B2 D' Uw2",
+        "outer": "U2 R2 L2 D R2 L2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U D R2 L2 Uw2",
+        "outer": "F2 B2 U D F2 B2",
+        "frame": []
+      },
+      {
+        "word": "U D F2 B2 Uw2",
+        "outer": "U D' F2 B2 U2 F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U D2 R2 L2 Uw2",
+        "outer": "U2 R2 L2 U' R2 L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U D2 F2 B2 Uw2",
+        "outer": "U D F2 B2 D' F2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U D' R2 L2 Uw2",
+        "outer": "U2 F2 B2 U D' F2 B2 U2",
+        "frame": []
+      },
+      {
+        "word": "U L2 U R2 Uw2",
+        "outer": "U2 R2 L2 U L2 U R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U L2 U2 R2 Uw2",
+        "outer": "R2 D2 R2 D2 L2 U' L2",
+        "frame": []
+      },
+      {
+        "word": "U L2 U' R2 Uw2",
+        "outer": "U2 R2 L2 U L2 U' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U L2 D R2 Uw2",
+        "outer": "U2 R2 L2 U L2 D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U L2 D2 R2 Uw2",
+        "outer": "U2 R2 L2 U L2 D2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U L2 D' R2 Uw2",
+        "outer": "U2 R2 L2 U L2 D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U B2 U F2 Uw2",
+        "outer": "U D F2 B2 D F2 U B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U B2 U2 F2 Uw2",
+        "outer": "U D F2 B2 D F2 U2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U B2 U' F2 Uw2",
+        "outer": "U D F2 B2 D F2 U' B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U B2 D F2 Uw2",
+        "outer": "U D F2 B2 D F2 D B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U B2 D2 F2 Uw2",
+        "outer": "L2 U2 L2 U D B2 D' B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U B2 D' F2 Uw2",
+        "outer": "U D F2 B2 D F2 D' B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 R2 U L2 Uw2",
+        "outer": "L2 D2 R2 L2 U' R2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 U2 L2 Uw2",
+        "outer": "L2 D2 L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 U' L2 Uw2",
+        "outer": "L2 D2 R2 L2 U R2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 D L2 Uw2",
+        "outer": "L2 U2 R2 L2 D' R2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 D2 L2 Uw2",
+        "outer": "L2 U2 L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 D' L2 Uw2",
+        "outer": "L2 U2 R2 L2 D R2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 L2 U Uw2",
+        "outer": "R2 L2 U2 R2 L2 U",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 L2 U2 Uw2",
+        "outer": "U2 R2 L2 U2 R2 L2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 L2 U' Uw2",
+        "outer": "R2 L2 U2 R2 L2 U'",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 L2 D Uw2",
+        "outer": "R2 L2 U2 R2 L2 D",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 L2 D2 Uw2",
+        "outer": "U2 R2 L2 D2 R2 L2",
+        "frame": []
+      },
+      {
+        "word": "U2 R2 L2 D' Uw2",
+        "outer": "R2 L2 U2 R2 L2 D'",
+        "frame": []
+      },
+      {
+        "word": "U2 F2 U B2 Uw2",
+        "outer": "F2 U D F2 B2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 U2 B2 Uw2",
+        "outer": "F2 U2 R2 U2 D2 R2 F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 U' B2 Uw2",
+        "outer": "F2 U' D' F2 B2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 D B2 Uw2",
+        "outer": "F2 U D F2 B2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 D2 B2 Uw2",
+        "outer": "F2 D2 R2 U2 D2 R2 F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 D' B2 Uw2",
+        "outer": "F2 U' D' F2 B2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 B2 U Uw2",
+        "outer": "F2 B2 U D F2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 B2 U2 Uw2",
+        "outer": "U D F2 B2 U D F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 B2 U' Uw2",
+        "outer": "F2 B2 U' D' F2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 B2 D Uw2",
+        "outer": "F2 B2 U' D' F2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 B2 D2 Uw2",
+        "outer": "U D F2 B2 U' D' F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 F2 B2 D' Uw2",
+        "outer": "F2 B2 U D F2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 D R2 L2 Uw2",
+        "outer": "U2 R2 L2 D' R2 L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 D F2 B2 Uw2",
+        "outer": "U D F2 B2 U' F2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 D2 F2 B2 Uw2",
+        "outer": "U D F2 B2 U D' F2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 D' R2 L2 Uw2",
+        "outer": "U2 R2 L2 D R2 L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 D' F2 B2 Uw2",
+        "outer": "U D F2 B2 U F2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 L2 U R2 Uw2",
+        "outer": "R2 D2 R2 L2 U' L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 L2 U2 R2 Uw2",
+        "outer": "R2 D2 R2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 L2 U' R2 Uw2",
+        "outer": "R2 D2 R2 L2 U L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 L2 D R2 Uw2",
+        "outer": "R2 U2 R2 L2 D' L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 L2 D2 R2 Uw2",
+        "outer": "R2 U2 R2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 L2 D' R2 Uw2",
+        "outer": "R2 U2 R2 L2 D L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U2 B2 U F2 Uw2",
+        "outer": "B2 U D F2 B2 D' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 B2 U2 F2 Uw2",
+        "outer": "B2 U2 R2 U2 D2 R2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 B2 U' F2 Uw2",
+        "outer": "B2 U' D' F2 B2 D F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 B2 D F2 Uw2",
+        "outer": "B2 U D F2 B2 U' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 B2 D2 F2 Uw2",
+        "outer": "B2 D2 R2 U2 D2 R2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U2 B2 D' F2 Uw2",
+        "outer": "B2 U' D' F2 B2 U F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' R2 U L2 Uw2",
+        "outer": "U2 R2 L2 U' R2 U L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 U2 L2 Uw2",
+        "outer": "R2 U2 L2 U2 L2 U R2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 U' L2 Uw2",
+        "outer": "U2 R2 L2 U' R2 U' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 D L2 Uw2",
+        "outer": "U2 R2 L2 U' R2 D L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 D2 L2 Uw2",
+        "outer": "U2 R2 L2 U' R2 D2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 D' L2 Uw2",
+        "outer": "U2 R2 L2 U' R2 D' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 L2 U Uw2",
+        "outer": "U2 R2 L2 U' R2 L2 U'",
+        "frame": []
+      },
+      {
+        "word": "U' R2 L2 U2 Uw2",
+        "outer": "U2 R2 L2 U' R2 L2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 L2 U' Uw2",
+        "outer": "U2 R2 L2 U' R2 L2 U",
+        "frame": []
+      },
+      {
+        "word": "U' R2 L2 D Uw2",
+        "outer": "D2 R2 L2 U' R2 L2 D'",
+        "frame": []
+      },
+      {
+        "word": "U' R2 L2 D2 Uw2",
+        "outer": "D2 R2 L2 U' R2 L2",
+        "frame": []
+      },
+      {
+        "word": "U' R2 L2 D' Uw2",
+        "outer": "D2 R2 L2 U' R2 L2 D",
+        "frame": []
+      },
+      {
+        "word": "U' F2 U B2 Uw2",
+        "outer": "U D F2 B2 D' F2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 U2 B2 Uw2",
+        "outer": "U D F2 B2 D' F2 U2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 U' B2 Uw2",
+        "outer": "U D F2 B2 D' F2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 D B2 Uw2",
+        "outer": "U D F2 B2 D' F2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 D2 B2 Uw2",
+        "outer": "L2 U2 L2 U' D' F2 D F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 D' B2 Uw2",
+        "outer": "U D F2 B2 D' F2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 B2 U Uw2",
+        "outer": "U2 R2 L2 D' R2 L2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 B2 U2 Uw2",
+        "outer": "U' D' F2 B2 D' F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 B2 U' Uw2",
+        "outer": "D2 R2 L2 D' R2 L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 B2 D Uw2",
+        "outer": "U2 R2 L2 D' R2 L2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 B2 D2 Uw2",
+        "outer": "U D F2 B2 D' F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' F2 B2 D' Uw2",
+        "outer": "D2 R2 L2 D' R2 L2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' D R2 L2 Uw2",
+        "outer": "U2 F2 B2 U D' F2 B2 D2",
+        "frame": []
+      },
+      {
+        "word": "U' D2 R2 L2 Uw2",
+        "outer": "U2 R2 L2 U R2 L2 D2",
+        "frame": []
+      },
+      {
+        "word": "U' D2 F2 B2 Uw2",
+        "outer": "U D F2 B2 D F2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' D' R2 L2 Uw2",
+        "outer": "F2 B2 U' D' F2 B2",
+        "frame": []
+      },
+      {
+        "word": "U' D' F2 B2 Uw2",
+        "outer": "U D' F2 B2 D2 F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' L2 U R2 Uw2",
+        "outer": "U2 R2 L2 U' L2 U R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' L2 U2 R2 Uw2",
+        "outer": "R2 D2 R2 D2 L2 U L2",
+        "frame": []
+      },
+      {
+        "word": "U' L2 U' R2 Uw2",
+        "outer": "U2 R2 L2 U' L2 U' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' L2 D R2 Uw2",
+        "outer": "U2 R2 L2 U' L2 D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' L2 D2 R2 Uw2",
+        "outer": "U2 R2 L2 U' L2 D2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' L2 D' R2 Uw2",
+        "outer": "U2 R2 L2 U' L2 D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "U' B2 U F2 Uw2",
+        "outer": "U D F2 B2 D' B2 U F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' B2 U2 F2 Uw2",
+        "outer": "U D F2 B2 D' B2 U2 F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' B2 U' F2 Uw2",
+        "outer": "U D F2 B2 D' B2 U' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' B2 D F2 Uw2",
+        "outer": "U D F2 B2 D' B2 D F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' B2 D2 F2 Uw2",
+        "outer": "R2 U2 R2 U' D' B2 D B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "U' B2 D' F2 Uw2",
+        "outer": "U D F2 B2 D' B2 D' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "R2 U D L2 Uw2",
+        "outer": "U2 D2 F2 U' D' F2",
+        "frame": []
+      },
+      {
+        "word": "R2 U D2 L2 Uw2",
+        "outer": "U2 L2 U D2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U D' L2 Uw2",
+        "outer": "U2 L2 U D' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U L2 U Uw2",
+        "outer": "U2 L2 U L2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 U L2 U2 Uw2",
+        "outer": "U2 L2 U L2",
+        "frame": []
+      },
+      {
+        "word": "R2 U L2 U' Uw2",
+        "outer": "U2 L2 U L2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 U L2 D Uw2",
+        "outer": "D2 R2 U R2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 U L2 D2 Uw2",
+        "outer": "D2 R2 U R2",
+        "frame": []
+      },
+      {
+        "word": "R2 U L2 D' Uw2",
+        "outer": "D2 R2 U R2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 D L2 Uw2",
+        "outer": "U2 L2 U2 D L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 D2 L2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 D' L2 Uw2",
+        "outer": "U2 L2 U2 D' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 L2 U Uw2",
+        "outer": "U2 L2 U2 L2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 L2 U2 Uw2",
+        "outer": "U2 L2 U2 L2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 L2 U' Uw2",
+        "outer": "U2 L2 U2 L2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 L2 D Uw2",
+        "outer": "D2 R2 U2 R2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 L2 D2 Uw2",
+        "outer": "D2 R2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "R2 U2 L2 D' Uw2",
+        "outer": "D2 R2 U2 R2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 U' D L2 Uw2",
+        "outer": "U2 L2 U' D L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' D2 L2 Uw2",
+        "outer": "U2 L2 U' D2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' D' L2 Uw2",
+        "outer": "U2 D2 B2 U D B2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' L2 U Uw2",
+        "outer": "U2 L2 U' L2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 U' L2 U2 Uw2",
+        "outer": "U2 L2 U' L2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' L2 U' Uw2",
+        "outer": "U2 L2 U' L2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 U' L2 D Uw2",
+        "outer": "D2 R2 U' R2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 U' L2 D2 Uw2",
+        "outer": "D2 R2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "R2 U' L2 D' Uw2",
+        "outer": "D2 R2 U' R2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 F2 B2 R2 Uw2",
+        "outer": "R2 F2 B2 L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "R2 D L2 U Uw2",
+        "outer": "U2 L2 D L2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 D L2 U2 Uw2",
+        "outer": "U2 L2 D L2",
+        "frame": []
+      },
+      {
+        "word": "R2 D L2 U' Uw2",
+        "outer": "U2 L2 D L2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 D L2 D Uw2",
+        "outer": "D2 R2 D R2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 D L2 D2 Uw2",
+        "outer": "D2 R2 D R2",
+        "frame": []
+      },
+      {
+        "word": "R2 D L2 D' Uw2",
+        "outer": "D2 R2 D R2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 L2 U Uw2",
+        "outer": "U2 L2 D2 L2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 L2 U2 Uw2",
+        "outer": "U2 L2 D2 L2",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 L2 U' Uw2",
+        "outer": "U2 L2 D2 L2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 L2 D Uw2",
+        "outer": "D2 R2 D2 R2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 L2 D2 Uw2",
+        "outer": "D2 R2 D2 R2",
+        "frame": []
+      },
+      {
+        "word": "R2 D2 L2 D' Uw2",
+        "outer": "D2 R2 D2 R2 D",
+        "frame": []
+      },
+      {
+        "word": "R2 D' L2 U Uw2",
+        "outer": "U2 L2 D' L2 U'",
+        "frame": []
+      },
+      {
+        "word": "R2 D' L2 U2 Uw2",
+        "outer": "U2 L2 D' L2",
+        "frame": []
+      },
+      {
+        "word": "R2 D' L2 U' Uw2",
+        "outer": "U2 L2 D' L2 U",
+        "frame": []
+      },
+      {
+        "word": "R2 D' L2 D Uw2",
+        "outer": "D2 R2 D' R2 D'",
+        "frame": []
+      },
+      {
+        "word": "R2 D' L2 D2 Uw2",
+        "outer": "D2 R2 D' R2",
+        "frame": []
+      },
+      {
+        "word": "R2 D' L2 D' Uw2",
+        "outer": "D2 R2 D' R2 D",
+        "frame": []
+      },
+      {
+        "word": "F2 U D B2 Uw2",
+        "outer": "U2 R2 L2 U2 R2 U' D' L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U D2 B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U D' B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 U' D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U B2 U Uw2",
+        "outer": "U2 R2 L2 U D' L2 U R2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U B2 U2 Uw2",
+        "outer": "U D F2 B2 U' D B2 U F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U B2 U' Uw2",
+        "outer": "U2 R2 L2 U' D R2 U L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U B2 D Uw2",
+        "outer": "U2 R2 L2 U D' L2 U R2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U B2 D2 Uw2",
+        "outer": "U D F2 B2 U D' F2 U B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U B2 D' Uw2",
+        "outer": "U2 R2 L2 U' D R2 U L2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 D B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 D2 B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 D' B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 B2 U Uw2",
+        "outer": "U2 R2 L2 U D' L2 U2 R2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 B2 U2 Uw2",
+        "outer": "D2 F2 U2 F2 R2 U2 D2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 B2 U' Uw2",
+        "outer": "U2 R2 L2 U' D R2 U2 L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 B2 D Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 D2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 B2 D2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 D2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U2 B2 D' Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 D2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' D B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 U D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' D2 B2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' D' B2 Uw2",
+        "outer": "U2 R2 L2 U2 L2 U D R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' B2 U Uw2",
+        "outer": "U2 R2 L2 U D' L2 U' R2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' B2 U2 Uw2",
+        "outer": "U D F2 B2 U' D B2 U' F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' B2 U' Uw2",
+        "outer": "U2 R2 L2 U' D R2 U' L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' B2 D Uw2",
+        "outer": "U2 R2 L2 U D' L2 U' R2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' B2 D2 Uw2",
+        "outer": "U D F2 B2 U D' F2 U' B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 U' B2 D' Uw2",
+        "outer": "U2 R2 L2 U' D R2 U' L2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 R2 L2 F2 Uw2",
+        "outer": "F2 B2 R2 F2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F2 D B2 U Uw2",
+        "outer": "U2 R2 L2 U D' L2 D R2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D B2 U2 Uw2",
+        "outer": "U D F2 B2 U' D B2 D F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D B2 U' Uw2",
+        "outer": "U2 R2 L2 U' D R2 D L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D B2 D Uw2",
+        "outer": "U2 R2 L2 U D' L2 D R2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D B2 D2 Uw2",
+        "outer": "U D F2 B2 U D' F2 D B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D B2 D' Uw2",
+        "outer": "U2 R2 L2 U' D R2 D L2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D2 B2 U Uw2",
+        "outer": "U2 R2 L2 U D' L2 D2 R2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D2 B2 U2 Uw2",
+        "outer": "D2 F2 D2 F2 R2 U2 D2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D2 B2 U' Uw2",
+        "outer": "U2 R2 L2 U' D R2 D2 L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D2 B2 D Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 U2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D2 B2 D2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 U2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D2 B2 D' Uw2",
+        "outer": "U2 R2 U2 D2 R2 B2 U2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D' B2 U Uw2",
+        "outer": "U2 R2 L2 U D' L2 D' R2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D' B2 U2 Uw2",
+        "outer": "U D F2 B2 U' D B2 D' F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D' B2 U' Uw2",
+        "outer": "U2 R2 L2 U' D R2 D' L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D' B2 D Uw2",
+        "outer": "U2 R2 L2 U D' L2 D' R2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D' B2 D2 Uw2",
+        "outer": "U D F2 B2 U D' F2 D' B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 D' B2 D' Uw2",
+        "outer": "U2 R2 L2 U' D R2 D' L2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U D Uw2",
+        "outer": "U2 F2 B2 U D' F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U D2 Uw2",
+        "outer": "U2 F2 B2 U D' F2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U2 D Uw2",
+        "outer": "U2 F2 B2 U D' F2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U2 D' Uw2",
+        "outer": "U2 F2 B2 U' D F2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U' D2 Uw2",
+        "outer": "U2 F2 B2 U' D F2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "F2 B2 U' D' Uw2",
+        "outer": "U2 F2 B2 U' D F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D R2 U L2 Uw2",
+        "outer": "U2 R2 L2 D R2 U L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 U2 L2 Uw2",
+        "outer": "U2 R2 L2 D R2 U2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 U' L2 Uw2",
+        "outer": "U2 R2 L2 D R2 U' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 D L2 Uw2",
+        "outer": "U2 R2 L2 D R2 D L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 D2 L2 Uw2",
+        "outer": "R2 U2 R2 U2 L2 D' L2",
+        "frame": []
+      },
+      {
+        "word": "D R2 D' L2 Uw2",
+        "outer": "U2 R2 L2 D R2 D' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D R2 L2 U Uw2",
+        "outer": "U2 R2 L2 D R2 L2 U'",
+        "frame": []
+      },
+      {
+        "word": "D R2 L2 U2 Uw2",
+        "outer": "U2 R2 L2 D R2 L2",
+        "frame": []
+      },
+      {
+        "word": "D R2 L2 D2 Uw2",
+        "outer": "D2 R2 L2 D R2 L2",
+        "frame": []
+      },
+      {
+        "word": "D R2 L2 D' Uw2",
+        "outer": "D2 R2 L2 D R2 L2 D",
+        "frame": []
+      },
+      {
+        "word": "D F2 U B2 Uw2",
+        "outer": "U D F2 B2 U F2 U B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 U2 B2 Uw2",
+        "outer": "R2 D2 R2 U D B2 U' B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 U' B2 Uw2",
+        "outer": "U D F2 B2 U F2 U' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 D B2 Uw2",
+        "outer": "U D F2 B2 U F2 D B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 D2 B2 Uw2",
+        "outer": "U D F2 B2 U F2 D2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 D' B2 Uw2",
+        "outer": "U D F2 B2 U F2 D' B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 B2 U Uw2",
+        "outer": "U2 R2 L2 U R2 L2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 B2 U2 Uw2",
+        "outer": "U' D' F2 B2 U F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 B2 D2 Uw2",
+        "outer": "U D F2 B2 U F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D F2 B2 D' Uw2",
+        "outer": "D2 R2 L2 U R2 L2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D L2 U R2 Uw2",
+        "outer": "U2 R2 L2 D L2 U R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D L2 U2 R2 Uw2",
+        "outer": "U2 R2 L2 D L2 U2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D L2 U' R2 Uw2",
+        "outer": "U2 R2 L2 D L2 U' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D L2 D R2 Uw2",
+        "outer": "U2 R2 L2 D L2 D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D L2 D2 R2 Uw2",
+        "outer": "R2 D2 L2 D2 L2 D' R2",
+        "frame": []
+      },
+      {
+        "word": "D L2 D' R2 Uw2",
+        "outer": "U2 R2 L2 D L2 D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D B2 U F2 Uw2",
+        "outer": "U D F2 B2 U B2 U F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D B2 U2 F2 Uw2",
+        "outer": "L2 D2 L2 U D F2 U' F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D B2 U' F2 Uw2",
+        "outer": "U D F2 B2 U B2 U' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D B2 D F2 Uw2",
+        "outer": "U D F2 B2 U B2 D F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D B2 D2 F2 Uw2",
+        "outer": "U D F2 B2 U B2 D2 F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D B2 D' F2 Uw2",
+        "outer": "U D F2 B2 U B2 D' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 R2 U L2 Uw2",
+        "outer": "R2 D2 R2 L2 U' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 U2 L2 Uw2",
+        "outer": "R2 D2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 U' L2 Uw2",
+        "outer": "R2 D2 R2 L2 U L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 D L2 Uw2",
+        "outer": "R2 U2 R2 L2 D' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 D2 L2 Uw2",
+        "outer": "R2 U2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 D' L2 Uw2",
+        "outer": "R2 U2 R2 L2 D L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 L2 U Uw2",
+        "outer": "R2 L2 D2 R2 L2 U",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 L2 U' Uw2",
+        "outer": "R2 L2 D2 R2 L2 U'",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 L2 D Uw2",
+        "outer": "R2 L2 D2 R2 L2 D",
+        "frame": []
+      },
+      {
+        "word": "D2 R2 L2 D' Uw2",
+        "outer": "R2 L2 D2 R2 L2 D'",
+        "frame": []
+      },
+      {
+        "word": "D2 F2 U B2 Uw2",
+        "outer": "B2 U D F2 B2 D' F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 U2 B2 Uw2",
+        "outer": "B2 U2 R2 U2 D2 R2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 U' B2 Uw2",
+        "outer": "B2 U' D' F2 B2 D F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 D B2 Uw2",
+        "outer": "B2 U D F2 B2 U' F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 D2 B2 Uw2",
+        "outer": "B2 D2 R2 U2 D2 R2 B2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 D' B2 Uw2",
+        "outer": "B2 U' D' F2 B2 U F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 B2 U Uw2",
+        "outer": "F2 B2 U' D' F2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 B2 U' Uw2",
+        "outer": "F2 B2 U D F2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 B2 D Uw2",
+        "outer": "F2 B2 U D F2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 F2 B2 D' Uw2",
+        "outer": "F2 B2 U' D' F2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 L2 U R2 Uw2",
+        "outer": "L2 D2 R2 L2 U' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 L2 U2 R2 Uw2",
+        "outer": "L2 D2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 L2 U' R2 Uw2",
+        "outer": "L2 D2 R2 L2 U R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 L2 D R2 Uw2",
+        "outer": "L2 U2 R2 L2 D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 L2 D2 R2 Uw2",
+        "outer": "L2 U2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 L2 D' R2 Uw2",
+        "outer": "L2 U2 R2 L2 D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D2 B2 U F2 Uw2",
+        "outer": "F2 U D F2 B2 D' B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 B2 U2 F2 Uw2",
+        "outer": "F2 U2 R2 U2 D2 R2 F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 B2 U' F2 Uw2",
+        "outer": "F2 U' D' F2 B2 D B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 B2 D F2 Uw2",
+        "outer": "F2 U D F2 B2 U' B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 B2 D2 F2 Uw2",
+        "outer": "F2 D2 R2 U2 D2 R2 F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D2 B2 D' F2 Uw2",
+        "outer": "F2 U' D' F2 B2 U B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' R2 U L2 Uw2",
+        "outer": "U2 R2 L2 D' R2 U L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 U2 L2 Uw2",
+        "outer": "U2 R2 L2 D' R2 U2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 U' L2 Uw2",
+        "outer": "U2 R2 L2 D' R2 U' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 D L2 Uw2",
+        "outer": "U2 R2 L2 D' R2 D L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 D2 L2 Uw2",
+        "outer": "R2 U2 R2 U2 L2 D L2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 D' L2 Uw2",
+        "outer": "U2 R2 L2 D' R2 D' L2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 L2 U2 Uw2",
+        "outer": "U2 R2 L2 D' R2 L2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 L2 U' Uw2",
+        "outer": "U2 R2 L2 D' R2 L2 U",
+        "frame": []
+      },
+      {
+        "word": "D' R2 L2 D Uw2",
+        "outer": "D2 R2 L2 D' R2 L2 D'",
+        "frame": []
+      },
+      {
+        "word": "D' R2 L2 D2 Uw2",
+        "outer": "D2 R2 L2 D' R2 L2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 U B2 Uw2",
+        "outer": "U D F2 B2 U' B2 U F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 U2 B2 Uw2",
+        "outer": "L2 D2 L2 U' D' B2 U B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 U' B2 Uw2",
+        "outer": "U D F2 B2 U' B2 U' F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 D B2 Uw2",
+        "outer": "U D F2 B2 U' B2 D F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 D2 B2 Uw2",
+        "outer": "U D F2 B2 U' B2 D2 F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 D' B2 Uw2",
+        "outer": "U D F2 B2 U' B2 D' F2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 B2 U2 Uw2",
+        "outer": "U D F2 B2 U' F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 B2 U' Uw2",
+        "outer": "U2 R2 L2 U' R2 L2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 B2 D Uw2",
+        "outer": "D2 R2 L2 U' R2 L2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' F2 B2 D2 Uw2",
+        "outer": "U' D' F2 B2 U' F2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' L2 U R2 Uw2",
+        "outer": "U2 R2 L2 D' L2 U R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 U2 R2 Uw2",
+        "outer": "U2 R2 L2 D' L2 U2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 U' R2 Uw2",
+        "outer": "U2 R2 L2 D' L2 U' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 D R2 Uw2",
+        "outer": "U2 R2 L2 D' L2 D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 D2 R2 Uw2",
+        "outer": "R2 D2 L2 D2 L2 D R2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 D' R2 Uw2",
+        "outer": "U2 R2 L2 D' L2 D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "D' B2 U F2 Uw2",
+        "outer": "U D F2 B2 U' F2 U B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' B2 U2 F2 Uw2",
+        "outer": "R2 D2 R2 U' D' F2 U F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' B2 U' F2 Uw2",
+        "outer": "U D F2 B2 U' F2 U' B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' B2 D F2 Uw2",
+        "outer": "U D F2 B2 U' F2 D B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' B2 D2 F2 Uw2",
+        "outer": "U D F2 B2 U' F2 D2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "D' B2 D' F2 Uw2",
+        "outer": "U D F2 B2 U' F2 D' B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "L2 U R2 U Uw2",
+        "outer": "U2 R2 U R2 U'",
+        "frame": []
+      },
+      {
+        "word": "L2 U R2 U2 Uw2",
+        "outer": "U2 R2 U R2",
+        "frame": []
+      },
+      {
+        "word": "L2 U R2 U' Uw2",
+        "outer": "U2 R2 U R2 U",
+        "frame": []
+      },
+      {
+        "word": "L2 U R2 D Uw2",
+        "outer": "D2 L2 U L2 D'",
+        "frame": []
+      },
+      {
+        "word": "L2 U R2 D2 Uw2",
+        "outer": "D2 L2 U L2",
+        "frame": []
+      },
+      {
+        "word": "L2 U R2 D' Uw2",
+        "outer": "D2 L2 U L2 D",
+        "frame": []
+      },
+      {
+        "word": "L2 U D R2 Uw2",
+        "outer": "U2 R2 U D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U D2 R2 Uw2",
+        "outer": "U2 R2 U D2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U D' R2 Uw2",
+        "outer": "U2 R2 U D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 R2 U Uw2",
+        "outer": "U2 R2 U2 R2 U'",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 R2 U2 Uw2",
+        "outer": "U2 R2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 R2 U' Uw2",
+        "outer": "U2 R2 U2 R2 U",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 R2 D Uw2",
+        "outer": "D2 L2 U2 L2 D'",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 R2 D2 Uw2",
+        "outer": "D2 L2 U2 L2",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 R2 D' Uw2",
+        "outer": "D2 L2 U2 L2 D",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 D R2 Uw2",
+        "outer": "U2 R2 U2 D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U2 D' R2 Uw2",
+        "outer": "U2 R2 U2 D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U' R2 U Uw2",
+        "outer": "U2 R2 U' R2 U'",
+        "frame": []
+      },
+      {
+        "word": "L2 U' R2 U2 Uw2",
+        "outer": "U2 R2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "L2 U' R2 U' Uw2",
+        "outer": "U2 R2 U' R2 U",
+        "frame": []
+      },
+      {
+        "word": "L2 U' R2 D Uw2",
+        "outer": "D2 L2 U' L2 D'",
+        "frame": []
+      },
+      {
+        "word": "L2 U' R2 D2 Uw2",
+        "outer": "D2 L2 U' L2",
+        "frame": []
+      },
+      {
+        "word": "L2 U' R2 D' Uw2",
+        "outer": "D2 L2 U' L2 D",
+        "frame": []
+      },
+      {
+        "word": "L2 U' D R2 Uw2",
+        "outer": "U2 R2 U' D R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U' D2 R2 Uw2",
+        "outer": "U2 R2 U' D2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 U' D' R2 Uw2",
+        "outer": "U2 R2 U' D' R2 U2",
+        "frame": []
+      },
+      {
+        "word": "L2 D R2 U Uw2",
+        "outer": "U2 R2 D R2 U'",
+        "frame": []
+      },
+      {
+        "word": "L2 D R2 U2 Uw2",
+        "outer": "U2 R2 D R2",
+        "frame": []
+      },
+      {
+        "word": "L2 D R2 U' Uw2",
+        "outer": "U2 R2 D R2 U",
+        "frame": []
+      },
+      {
+        "word": "L2 D R2 D Uw2",
+        "outer": "D2 L2 D L2 D'",
+        "frame": []
+      },
+      {
+        "word": "L2 D R2 D2 Uw2",
+        "outer": "D2 L2 D L2",
+        "frame": []
+      },
+      {
+        "word": "L2 D R2 D' Uw2",
+        "outer": "D2 L2 D L2 D",
+        "frame": []
+      },
+      {
+        "word": "L2 D2 R2 U Uw2",
+        "outer": "U2 R2 D2 R2 U'",
+        "frame": []
+      },
+      {
+        "word": "L2 D2 R2 U2 Uw2",
+        "outer": "U2 R2 D2 R2",
+        "frame": []
+      },
+      {
+        "word": "L2 D2 R2 U' Uw2",
+        "outer": "U2 R2 D2 R2 U",
+        "frame": []
+      },
+      {
+        "word": "L2 D2 R2 D Uw2",
+        "outer": "D2 L2 D2 L2 D'",
+        "frame": []
+      },
+      {
+        "word": "L2 D2 R2 D2 Uw2",
+        "outer": "D2 L2 D2 L2",
+        "frame": []
+      },
+      {
+        "word": "L2 D2 R2 D' Uw2",
+        "outer": "D2 L2 D2 L2 D",
+        "frame": []
+      },
+      {
+        "word": "L2 D' R2 U Uw2",
+        "outer": "U2 R2 D' R2 U'",
+        "frame": []
+      },
+      {
+        "word": "L2 D' R2 U2 Uw2",
+        "outer": "U2 R2 D' R2",
+        "frame": []
+      },
+      {
+        "word": "L2 D' R2 U' Uw2",
+        "outer": "U2 R2 D' R2 U",
+        "frame": []
+      },
+      {
+        "word": "L2 D' R2 D Uw2",
+        "outer": "D2 L2 D' L2 D'",
+        "frame": []
+      },
+      {
+        "word": "L2 D' R2 D2 Uw2",
+        "outer": "D2 L2 D' L2",
+        "frame": []
+      },
+      {
+        "word": "L2 D' R2 D' Uw2",
+        "outer": "D2 L2 D' L2 D",
+        "frame": []
+      },
+      {
+        "word": "B2 U F2 U Uw2",
+        "outer": "U2 R2 L2 U D' R2 U L2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U F2 U2 Uw2",
+        "outer": "U D F2 B2 U' D F2 U B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U F2 U' Uw2",
+        "outer": "U2 R2 L2 U' D L2 U R2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U F2 D Uw2",
+        "outer": "U2 R2 L2 U D' R2 U L2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U F2 D2 Uw2",
+        "outer": "U D F2 B2 U D' B2 U F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U F2 D' Uw2",
+        "outer": "U2 R2 L2 U' D L2 U R2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U D F2 Uw2",
+        "outer": "U2 R2 L2 U2 L2 U' D' R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U D2 F2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 F2 U' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U D' F2 Uw2",
+        "outer": "U2 F2 U' D R2 F2 B2 L2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 F2 U Uw2",
+        "outer": "U2 F2 D2 B2 U D' F2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 F2 U2 Uw2",
+        "outer": "D2 R2 U2 D2 R2 B2 D2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 F2 U' Uw2",
+        "outer": "U2 F2 D2 B2 U' D F2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 F2 D Uw2",
+        "outer": "U2 F2 U2 F2 R2 U2 D2 R2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 F2 D2 Uw2",
+        "outer": "U2 F2 U2 F2 R2 U2 D2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 F2 D' Uw2",
+        "outer": "U2 F2 U2 F2 R2 U2 D2 R2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 D F2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 F2 D' F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U2 D' F2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 F2 D F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' F2 U Uw2",
+        "outer": "U2 R2 L2 U D' R2 U' L2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' F2 U2 Uw2",
+        "outer": "U D F2 B2 U' D F2 U' B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' F2 U' Uw2",
+        "outer": "U2 R2 L2 U' D L2 U' R2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' F2 D Uw2",
+        "outer": "U2 R2 L2 U D' R2 U' L2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' F2 D2 Uw2",
+        "outer": "U D F2 B2 U D' B2 U' F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' F2 D' Uw2",
+        "outer": "U2 R2 L2 U' D L2 U' R2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' D F2 Uw2",
+        "outer": "U2 F2 U D' R2 F2 B2 L2 B2 U2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' D2 F2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 F2 U F2 D2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 U' D' F2 Uw2",
+        "outer": "U2 R2 L2 U2 R2 U D L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D F2 U Uw2",
+        "outer": "U2 R2 L2 U D' R2 D L2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D F2 U2 Uw2",
+        "outer": "U D F2 B2 U' D F2 D B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D F2 U' Uw2",
+        "outer": "U2 R2 L2 U' D L2 D R2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D F2 D Uw2",
+        "outer": "U2 R2 L2 U D' R2 D L2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D F2 D2 Uw2",
+        "outer": "U D F2 B2 U D' B2 D F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D F2 D' Uw2",
+        "outer": "U2 R2 L2 U' D L2 D R2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D2 F2 U Uw2",
+        "outer": "U2 F2 U2 B2 U D' F2 B2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D2 F2 U2 Uw2",
+        "outer": "D2 R2 U2 D2 R2 B2 U2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D2 F2 U' Uw2",
+        "outer": "U2 F2 U2 B2 U' D F2 B2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D2 F2 D Uw2",
+        "outer": "U2 F2 U2 B2 U D' F2 B2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D2 F2 D2 Uw2",
+        "outer": "U2 F2 D2 F2 R2 U2 D2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D2 F2 D' Uw2",
+        "outer": "U2 F2 U2 B2 U' D F2 B2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D' F2 U Uw2",
+        "outer": "U2 R2 L2 U D' R2 D' L2 D'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D' F2 U2 Uw2",
+        "outer": "U D F2 B2 U' D F2 D' B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D' F2 U' Uw2",
+        "outer": "U2 R2 L2 U' D L2 D' R2 D",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D' F2 D Uw2",
+        "outer": "U2 R2 L2 U D' R2 D' L2 U'",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D' F2 D2 Uw2",
+        "outer": "U D F2 B2 U D' B2 D' F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 D' F2 D' Uw2",
+        "outer": "U2 R2 L2 U' D L2 D' R2 U",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Uw2 Rw2 F2 B2 Rw2",
+        "outer": "R2 F2 R2 L2 F2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "outward": "Rw2 F' B",
+    "routes": [
+      {
+        "word": "U2 D2 F' B Rw2",
+        "outer": "U D F2 B2 U' D' F2 R2 L2 B2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "R2 L2 F B' Rw2",
+        "outer": "U2 R2 F2 U2 D2 F2 R2 U2",
+        "frame": []
+      },
+      {
+        "word": "F B R B2 Rw2",
+        "outer": "R2 B2 R B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B R2 B2 Rw2",
+        "outer": "R2 B2 R2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B R' B2 Rw2",
+        "outer": "R2 B2 R' B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B L B2 Rw2",
+        "outer": "R2 B2 L B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B L2 B2 Rw2",
+        "outer": "R2 B2 L2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F B L' B2 Rw2",
+        "outer": "R2 B2 L' B2 R2",
+        "frame": []
+      },
+      {
+        "word": "F2 R2 F' B' Rw2",
+        "outer": "U2 B2 R2 F2 D2 B2 L2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "F2 L2 F' B' Rw2",
+        "outer": "U2 F2 R2 F2 U2 B2 L2 D2 B2",
+        "frame": []
+      },
+      {
+        "word": "F' B U2 D2 Rw2",
+        "outer": "U2 F2 U2 F2 B2 U2 F2 D2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "F' B' R F2 Rw2",
+        "outer": "R2 F2 R F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B' R2 F2 Rw2",
+        "outer": "R2 F2 R2 F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B' R' F2 Rw2",
+        "outer": "R2 F2 R' F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B' L F2 Rw2",
+        "outer": "R2 F2 L F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B' L2 F2 Rw2",
+        "outer": "R2 F2 L2 F2 R2",
+        "frame": []
+      },
+      {
+        "word": "F' B' L' F2 Rw2",
+        "outer": "R2 F2 L' F2 R2",
+        "frame": []
+      },
+      {
+        "word": "B2 R2 F B Rw2",
+        "outer": "U2 F2 R2 F2 U2 F2 R2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "B2 L2 F B Rw2",
+        "outer": "U2 B2 R2 F2 D2 F2 R2 U2 B2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Uw2 Fw2 R2",
+    "routes": [
+      {
+        "word": "U2 D2 L2 Fw2 Uw2",
+        "outer": "U2 R2 U2 D2 L2 D2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "L2 U2 D2 Fw2 Uw2",
+        "outer": "R2 U2 R2 L2 U2 R2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "L2 F2 B2 Fw2 Uw2",
+        "outer": "F2 R2 F2 B2 R2 F2",
+        "frame": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "outward": "Fw2 R2 Uw2",
+    "routes": [
+      {
+        "word": "Uw2 F R2 Fw2",
+        "outer": "F2 R2 F R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 R2 Fw2",
+        "outer": "F2 R2 F2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' R2 Fw2",
+        "outer": "F2 R2 F' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B R2 Fw2",
+        "outer": "F2 R2 B R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B2 R2 Fw2",
+        "outer": "F2 R2 B2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B' R2 Fw2",
+        "outer": "F2 R2 B' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 D2 Uw2 L2 Fw2",
+        "outer": "R2 U2 D2 L2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "F2 B2 Uw2 L2 Fw2",
+        "outer": "F2 R2 F2 B2 R2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Uw2 F R2 F Fw2",
+        "outer": "F2 R2 F R2 F'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F R2 F2 Fw2",
+        "outer": "F2 R2 F R2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F R2 F' Fw2",
+        "outer": "F2 R2 F R2 F",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F R2 B Fw2",
+        "outer": "B2 L2 F L2 B'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F R2 B2 Fw2",
+        "outer": "B2 L2 F L2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F R2 B' Fw2",
+        "outer": "B2 L2 F L2 B",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F B R2 Fw2",
+        "outer": "F2 R2 F B R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F B2 R2 Fw2",
+        "outer": "F2 R2 F B2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F B' R2 Fw2",
+        "outer": "F2 R2 F B' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 R2 F Fw2",
+        "outer": "F2 R2 F2 R2 F'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 R2 F2 Fw2",
+        "outer": "F2 R2 F2 R2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 R2 F' Fw2",
+        "outer": "F2 R2 F2 R2 F",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 R2 B Fw2",
+        "outer": "B2 L2 F2 L2 B'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 R2 B2 Fw2",
+        "outer": "B2 L2 F2 L2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 R2 B' Fw2",
+        "outer": "B2 L2 F2 L2 B",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 B R2 Fw2",
+        "outer": "F2 R2 F2 B R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 B2 R2 Fw2",
+        "outer": "F2 R2 F2 B2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F2 B' R2 Fw2",
+        "outer": "F2 R2 F2 B' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' R2 F Fw2",
+        "outer": "F2 R2 F' R2 F'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' R2 F2 Fw2",
+        "outer": "F2 R2 F' R2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' R2 F' Fw2",
+        "outer": "F2 R2 F' R2 F",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' R2 B Fw2",
+        "outer": "B2 L2 F' L2 B'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' R2 B2 Fw2",
+        "outer": "B2 L2 F' L2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' R2 B' Fw2",
+        "outer": "B2 L2 F' L2 B",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' B R2 Fw2",
+        "outer": "F2 R2 F' B R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' B2 R2 Fw2",
+        "outer": "F2 R2 F' B2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 F' B' R2 Fw2",
+        "outer": "F2 R2 F' B' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 L2 U2 D2 Fw2",
+        "outer": "U2 R2 U2 R2 L2 U2 R2 D2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "Uw2 B R2 F Fw2",
+        "outer": "F2 R2 B R2 F'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B R2 F2 Fw2",
+        "outer": "F2 R2 B R2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B R2 F' Fw2",
+        "outer": "F2 R2 B R2 F",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B R2 B Fw2",
+        "outer": "B2 L2 B L2 B'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B R2 B2 Fw2",
+        "outer": "B2 L2 B L2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B R2 B' Fw2",
+        "outer": "B2 L2 B L2 B",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B2 R2 F Fw2",
+        "outer": "F2 R2 B2 R2 F'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B2 R2 F2 Fw2",
+        "outer": "F2 R2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B2 R2 F' Fw2",
+        "outer": "F2 R2 B2 R2 F",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B2 R2 B Fw2",
+        "outer": "B2 L2 B2 L2 B'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B2 R2 B2 Fw2",
+        "outer": "B2 L2 B2 L2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B2 R2 B' Fw2",
+        "outer": "B2 L2 B2 L2 B",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B' R2 F Fw2",
+        "outer": "F2 R2 B' R2 F'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B' R2 F2 Fw2",
+        "outer": "F2 R2 B' R2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B' R2 F' Fw2",
+        "outer": "F2 R2 B' R2 F",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B' R2 B Fw2",
+        "outer": "B2 L2 B' L2 B'",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B' R2 B2 Fw2",
+        "outer": "B2 L2 B' L2",
+        "frame": []
+      },
+      {
+        "word": "Uw2 B' R2 B' Fw2",
+        "outer": "B2 L2 B' L2 B",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Uw2 F2 Fw2",
+    "routes": [
+      {
+        "word": "Fw2 U F2 Uw2",
+        "outer": "U2 F2 U F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 F2 Uw2",
+        "outer": "U2 F2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' F2 Uw2",
+        "outer": "U2 F2 U' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D F2 Uw2",
+        "outer": "U2 F2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D2 F2 Uw2",
+        "outer": "U2 F2 D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D' F2 Uw2",
+        "outer": "U2 F2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 F2 U2 Fw2 Uw2",
+        "outer": "F2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "U2 B2 D2 Fw2 Uw2",
+        "outer": "B2 D2 B2 U2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "R L' D2 Uw2 Fw2",
+        "outer": "U2 R2 F2 B2 R' L' B2 U2 D2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "R2 L2 B2 Fw2 Uw2",
+        "outer": "F2 R2 L2 B2 R2 L2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "R' L U2 Uw2 Fw2",
+        "outer": "U2 R L U2 D2 L2 B2 U2 D2",
+        "frame": []
+      },
+      {
+        "word": "D2 F2 D2 Fw2 Uw2",
+        "outer": "B2 D2 B2 D2",
+        "frame": []
+      },
+      {
+        "word": "D2 B2 U2 Fw2 Uw2",
+        "outer": "F2 U2 F2 D2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "B2 U2 D2 Fw2 Uw2",
+        "outer": "U2 F2 U2 D2 F2 U2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "B2 R2 L2 Fw2 Uw2",
+        "outer": "F2 R2 F2 B2 R2 F2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "B2 Fw2 R2 L2 Uw2",
+        "outer": "F2 R2 F2 R2 L2 F2 R2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Fw2 U F2 U Uw2",
+        "outer": "U2 F2 U F2 U'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U F2 U2 Uw2",
+        "outer": "U2 F2 U F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U F2 U' Uw2",
+        "outer": "U2 F2 U F2 U",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U F2 D Uw2",
+        "outer": "D2 B2 U B2 D'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U F2 D2 Uw2",
+        "outer": "D2 B2 U B2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U F2 D' Uw2",
+        "outer": "D2 B2 U B2 D",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U D F2 Uw2",
+        "outer": "U2 F2 U D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U D2 F2 Uw2",
+        "outer": "U2 F2 U D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U D' F2 Uw2",
+        "outer": "U2 F2 U D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 F2 U Uw2",
+        "outer": "U2 F2 U2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 F2 U2 Uw2",
+        "outer": "U2 F2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 F2 U' Uw2",
+        "outer": "U2 F2 U2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 F2 D Uw2",
+        "outer": "D2 B2 U2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 F2 D2 Uw2",
+        "outer": "D2 B2 U2 B2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 F2 D' Uw2",
+        "outer": "D2 B2 U2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 D F2 Uw2",
+        "outer": "U2 F2 U2 D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U2 D' F2 Uw2",
+        "outer": "U2 F2 U2 D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' F2 U Uw2",
+        "outer": "U2 F2 U' F2 U'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' F2 U2 Uw2",
+        "outer": "U2 F2 U' F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' F2 U' Uw2",
+        "outer": "U2 F2 U' F2 U",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' F2 D Uw2",
+        "outer": "D2 B2 U' B2 D'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' F2 D2 Uw2",
+        "outer": "D2 B2 U' B2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' F2 D' Uw2",
+        "outer": "D2 B2 U' B2 D",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' D F2 Uw2",
+        "outer": "U2 F2 U' D F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' D2 F2 Uw2",
+        "outer": "U2 F2 U' D2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U' D' F2 Uw2",
+        "outer": "U2 F2 U' D' F2 U2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 R2 L2 B2 Uw2",
+        "outer": "F2 R2 L2 B2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Fw2 D F2 U Uw2",
+        "outer": "U2 F2 D F2 U'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D F2 U2 Uw2",
+        "outer": "U2 F2 D F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D F2 U' Uw2",
+        "outer": "U2 F2 D F2 U",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D F2 D Uw2",
+        "outer": "D2 B2 D B2 D'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D F2 D2 Uw2",
+        "outer": "D2 B2 D B2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D F2 D' Uw2",
+        "outer": "D2 B2 D B2 D",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D2 F2 U Uw2",
+        "outer": "U2 F2 D2 F2 U'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D2 F2 U2 Uw2",
+        "outer": "U2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D2 F2 U' Uw2",
+        "outer": "U2 F2 D2 F2 U",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D2 F2 D Uw2",
+        "outer": "D2 B2 D2 B2 D'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D2 F2 D2 Uw2",
+        "outer": "D2 B2 D2 B2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D2 F2 D' Uw2",
+        "outer": "D2 B2 D2 B2 D",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D' F2 U Uw2",
+        "outer": "U2 F2 D' F2 U'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D' F2 U2 Uw2",
+        "outer": "U2 F2 D' F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D' F2 U' Uw2",
+        "outer": "U2 F2 D' F2 U",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D' F2 D Uw2",
+        "outer": "D2 B2 D' B2 D'",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D' F2 D2 Uw2",
+        "outer": "D2 B2 D' B2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 D' F2 D' Uw2",
+        "outer": "D2 B2 D' B2 D",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Uw2 Fw2 Uw2",
+    "routes": []
+  },
+  {
+    "outward": "Uw2 Fw2 U2",
+    "routes": [
+      {
+        "word": "F2 U2 F2 Fw2 Uw2",
+        "outer": "U2 F2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "F2 D2 B2 Fw2 Uw2",
+        "outer": "D2 B2 U2 B2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "F2 B2 D2 Fw2 Uw2",
+        "outer": "U2 F2 B2 D2 F2 B2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D2 R2 L2 Fw2 Uw2",
+        "outer": "R2 U2 R2 L2 U2 R2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D2 F2 B2 Fw2 Uw2",
+        "outer": "U2 F2 U2 D2 F2 U2",
+        "frame": [
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D2 Fw2 R2 L2 Uw2",
+        "outer": "U2 R2 U2 D2 R2 D2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "B2 U2 B2 Fw2 Uw2",
+        "outer": "D2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B2 D2 F2 Fw2 Uw2",
+        "outer": "U2 B2 D2 B2",
+        "frame": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "outward": "Fw2 D' B'",
+    "routes": [
+      {
+        "word": "U2 B U2 D Fw2",
+        "outer": "F2 D' F' L2 F U2 F2 R2 B2 U2 F2 L2 B2 D' F2",
+        "frame": []
+      },
+      {
+        "word": "R2 B R2 D Fw2",
+        "outer": "F2 D' F' U2 F F2 R2 F2 U2 F2 R2 F2 U2 R2 D F2",
+        "frame": []
+      },
+      {
+        "word": "R' B R D Fw2",
+        "outer": "D' B' R' B R D",
+        "frame": []
+      },
+      {
+        "word": "L' D F L Fw2",
+        "outer": "R F D R' B B2 D'",
+        "frame": []
+      },
+      {
+        "word": "B D' F D2 Fw2",
+        "outer": "F2 D2 F D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B D' F2 D2 Fw2",
+        "outer": "F2 D2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B D' F' D2 Fw2",
+        "outer": "F2 D2 F' D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B D' B D2 Fw2",
+        "outer": "F2 D2 B D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B D' B2 D2 Fw2",
+        "outer": "F2 D2 B2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B D' B' D2 Fw2",
+        "outer": "F2 D2 B' D2 F2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Rw2 U' B'",
+    "routes": [
+      {
+        "word": "U2 B U' Rw2",
+        "outer": "R2 U' F' L2 F U2 F2 R2 B2 D2 B2 R2 F2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "U2 B U' R Rw2",
+        "outer": "U' B' U2 B U U2 R F2 L2 B2 L B2 L F2",
+        "frame": []
+      },
+      {
+        "word": "U2 B U' R2 Rw2",
+        "outer": "R2 U' F2 R2 B2 D2 B2 R2 F2 U2 F' L2 F U'",
+        "frame": []
+      },
+      {
+        "word": "U2 B U' R' Rw2",
+        "outer": "U' B' U2 B U U2 R' F2 L' B2 L' B2 L2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 B U' L Rw2",
+        "outer": "U' B' U2 B U U2 L D2 L2 U2 L U2 L D2",
+        "frame": []
+      },
+      {
+        "word": "U2 B U' L2 Rw2",
+        "outer": "L2 D' F' D2 F D'",
+        "frame": []
+      },
+      {
+        "word": "U2 B U' L' Rw2",
+        "outer": "U' B' U2 B U U2 L' U2 L' D2 L' D2 L2 U2",
+        "frame": []
+      },
+      {
+        "word": "R2 B R2 U Rw2",
+        "outer": "R2 U' F' U2 F F2 U2 R2 B2 L2 D2 F2 D L2 F2 B2",
+        "frame": []
+      },
+      {
+        "word": "R' B R U Rw2",
+        "outer": "D' F' R' F R D",
+        "frame": []
+      },
+      {
+        "word": "B U' R U2 Rw2",
+        "outer": "R2 U2 R U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B U' R2 U2 Rw2",
+        "outer": "R2 U2 R2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B U' R' U2 Rw2",
+        "outer": "R2 U2 R' U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B U' L U2 Rw2",
+        "outer": "R2 U2 L U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B U' L2 U2 Rw2",
+        "outer": "R2 U2 L2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B U' L' U2 Rw2",
+        "outer": "R2 U2 L' U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B2 U2 B' U' Rw2",
+        "outer": "R2 U' F R2 F U2 F2 R2 F2 U2 F2 R2 U' R2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Fw2 D' B",
+    "routes": [
+      {
+        "word": "U2 B' U2 D Fw2",
+        "outer": "F2 D' F R2 F U2 F2 R2 F2 U2 F2 R2 U2 D F2",
+        "frame": []
+      },
+      {
+        "word": "L B' L' D Fw2",
+        "outer": "F2 D' B L B' L L2 D F2",
+        "frame": []
+      },
+      {
+        "word": "L2 B' L2 D Fw2",
+        "outer": "F2 D' F U2 F U F2 L2 D' B2 D' B2 D' F2 U'",
+        "frame": []
+      },
+      {
+        "word": "B' D' F D2 Fw2",
+        "outer": "F2 D2 F D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B' D' F2 D2 Fw2",
+        "outer": "F2 D2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B' D' F' D2 Fw2",
+        "outer": "F2 D2 F' D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B' D' B D2 Fw2",
+        "outer": "F2 D2 B D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B' D' B2 D2 Fw2",
+        "outer": "F2 D2 B2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "B' D' B' D2 Fw2",
+        "outer": "F2 D2 B' D2 F2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Rw2 U' B",
+    "routes": [
+      {
+        "word": "U2 B' U' Rw2",
+        "outer": "R2 U' F R2 F U2 F2 R2 F2 U2 F2 R2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "U2 B' U' R Rw2",
+        "outer": "F U' F2 U F U2 R B2 R' U2 F2 L2 D2 R F2 L2",
+        "frame": []
+      },
+      {
+        "word": "U2 B' U' R2 Rw2",
+        "outer": "R2 U' R2 F2 U2 F2 R2 F2 U2 F' R2 F' U'",
+        "frame": []
+      },
+      {
+        "word": "U2 B' U' R' Rw2",
+        "outer": "F U' F2 U F U2 R B2 L' B2 U2 R2 B2 L B2",
+        "frame": []
+      },
+      {
+        "word": "U2 B' U' L Rw2",
+        "outer": "F U' F2 U F R' F2 R F2 R2 U2 B2 R' B2 L U2 R'",
+        "frame": []
+      },
+      {
+        "word": "U2 B' U' L2 Rw2",
+        "outer": "L2 D' F2 F' D2 F' D'",
+        "frame": []
+      },
+      {
+        "word": "U2 B' U' L' Rw2",
+        "outer": "F U' F2 U F U2 R B2 R' U2 L2 D2 L2 F2 L' D2",
+        "frame": []
+      },
+      {
+        "word": "L B' L' U Rw2",
+        "outer": "R2 U' B L B' L L2 U R2",
+        "frame": []
+      },
+      {
+        "word": "L2 B' L2 U Rw2",
+        "outer": "R2 U' F U2 F U2 L2 B2 R2 D2 F2 D L2 F2 B2",
+        "frame": []
+      },
+      {
+        "word": "B2 U2 B U' Rw2",
+        "outer": "R2 U' F' L2 F U2 F2 R2 B2 D2 B2 R2 F2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "B' U' R U2 Rw2",
+        "outer": "R2 U2 R U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B' U' R2 U2 Rw2",
+        "outer": "R2 U2 R2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B' U' R' U2 Rw2",
+        "outer": "R2 U2 R' U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B' U' L U2 Rw2",
+        "outer": "R2 U2 L U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B' U' L2 U2 Rw2",
+        "outer": "R2 U2 L2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "B' U' L' U2 Rw2",
+        "outer": "R2 U2 L' U2 R2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Fw2 R2 D",
+    "routes": [
+      {
+        "word": "U2 D L2 Fw2",
+        "outer": "R2 U2 D2 L2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' F R2 Fw2",
+        "outer": "F2 R2 F R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 R2 Fw2",
+        "outer": "F2 R2 F2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F' R2 Fw2",
+        "outer": "F2 R2 F' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' B R2 Fw2",
+        "outer": "F2 R2 B R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' B2 R2 Fw2",
+        "outer": "F2 R2 B2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' B' R2 Fw2",
+        "outer": "F2 R2 B' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 D F L2 Fw2",
+        "outer": "F2 R2 U2 D2 F L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D F2 L2 Fw2",
+        "outer": "F2 R2 U2 D2 F2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D F' L2 Fw2",
+        "outer": "F2 R2 U2 D2 F' L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D L2 F Fw2",
+        "outer": "R2 U2 D2 L2 F",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D L2 F2 Fw2",
+        "outer": "R2 U2 D2 L2 F2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D L2 F' Fw2",
+        "outer": "R2 U2 D2 L2 F'",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D L2 B Fw2",
+        "outer": "R2 U2 D2 L2 B",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D L2 B2 Fw2",
+        "outer": "F2 R2 U2 D2 L2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D L2 B' Fw2",
+        "outer": "R2 U2 D2 L2 B'",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D B L2 Fw2",
+        "outer": "F2 R2 U2 D2 B L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D B2 L2 Fw2",
+        "outer": "F2 R2 U2 D2 B2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U2 D B' L2 Fw2",
+        "outer": "F2 R2 U2 D2 B' L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D F U2 L2 Fw2",
+        "outer": "F2 R2 D2 F U2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D F D2 R2 Fw2",
+        "outer": "F2 R2 D2 F D2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F2 U2 L2 Fw2",
+        "outer": "F2 R2 D2 F2 U2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D F2 D2 R2 Fw2",
+        "outer": "F2 R2 D2 F2 D2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F' U2 L2 Fw2",
+        "outer": "F2 R2 D2 F' U2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D F' D2 R2 Fw2",
+        "outer": "F2 R2 D2 F' D2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D B U2 L2 Fw2",
+        "outer": "F2 R2 D2 B U2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D B D2 R2 Fw2",
+        "outer": "F2 R2 D2 B D2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D B2 U2 L2 Fw2",
+        "outer": "U R2 D2 L2 U2 L2 U'",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D B2 D2 R2 Fw2",
+        "outer": "U R2 D2 L2 D2 R2 U'",
+        "frame": []
+      },
+      {
+        "word": "D B' U2 L2 Fw2",
+        "outer": "F2 R2 D2 B' U2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D B' D2 R2 Fw2",
+        "outer": "F2 R2 D2 B' D2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F R2 F Fw2",
+        "outer": "F2 R2 F R2 F'",
+        "frame": []
+      },
+      {
+        "word": "D' F R2 F2 Fw2",
+        "outer": "F2 R2 F R2",
+        "frame": []
+      },
+      {
+        "word": "D' F R2 F' Fw2",
+        "outer": "F2 R2 F R2 F",
+        "frame": []
+      },
+      {
+        "word": "D' F R2 B Fw2",
+        "outer": "B2 L2 F L2 B'",
+        "frame": []
+      },
+      {
+        "word": "D' F R2 B2 Fw2",
+        "outer": "B2 L2 F L2",
+        "frame": []
+      },
+      {
+        "word": "D' F R2 B' Fw2",
+        "outer": "B2 L2 F L2 B",
+        "frame": []
+      },
+      {
+        "word": "D' F B R2 Fw2",
+        "outer": "F2 R2 F B R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F B2 R2 Fw2",
+        "outer": "F2 R2 F B2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F B' R2 Fw2",
+        "outer": "F2 R2 F B' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 R2 F Fw2",
+        "outer": "F2 R2 F2 R2 F'",
+        "frame": []
+      },
+      {
+        "word": "D' F2 R2 F2 Fw2",
+        "outer": "F2 R2 F2 R2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 R2 F' Fw2",
+        "outer": "F2 R2 F2 R2 F",
+        "frame": []
+      },
+      {
+        "word": "D' F2 R2 B Fw2",
+        "outer": "B2 L2 F2 L2 B'",
+        "frame": []
+      },
+      {
+        "word": "D' F2 R2 B2 Fw2",
+        "outer": "B2 L2 F2 L2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 R2 B' Fw2",
+        "outer": "B2 L2 F2 L2 B",
+        "frame": []
+      },
+      {
+        "word": "D' F2 B R2 Fw2",
+        "outer": "F2 R2 F2 B R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 B2 R2 Fw2",
+        "outer": "F2 R2 F2 B2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 B' R2 Fw2",
+        "outer": "F2 R2 F2 B' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F' R2 F Fw2",
+        "outer": "F2 R2 F' R2 F'",
+        "frame": []
+      },
+      {
+        "word": "D' F' R2 F2 Fw2",
+        "outer": "F2 R2 F' R2",
+        "frame": []
+      },
+      {
+        "word": "D' F' R2 F' Fw2",
+        "outer": "F2 R2 F' R2 F",
+        "frame": []
+      },
+      {
+        "word": "D' F' R2 B Fw2",
+        "outer": "B2 L2 F' L2 B'",
+        "frame": []
+      },
+      {
+        "word": "D' F' R2 B2 Fw2",
+        "outer": "B2 L2 F' L2",
+        "frame": []
+      },
+      {
+        "word": "D' F' R2 B' Fw2",
+        "outer": "B2 L2 F' L2 B",
+        "frame": []
+      },
+      {
+        "word": "D' F' B R2 Fw2",
+        "outer": "F2 R2 F' B R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F' B2 R2 Fw2",
+        "outer": "F2 R2 F' B2 R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F' B' R2 Fw2",
+        "outer": "F2 R2 F' B' R2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' L2 U2 D2 Fw2",
+        "outer": "U2 R2 U2 R2 L2 U2 R2 D2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' B R2 F Fw2",
+        "outer": "F2 R2 B R2 F'",
+        "frame": []
+      },
+      {
+        "word": "D' B R2 F2 Fw2",
+        "outer": "F2 R2 B R2",
+        "frame": []
+      },
+      {
+        "word": "D' B R2 F' Fw2",
+        "outer": "F2 R2 B R2 F",
+        "frame": []
+      },
+      {
+        "word": "D' B R2 B Fw2",
+        "outer": "B2 L2 B L2 B'",
+        "frame": []
+      },
+      {
+        "word": "D' B R2 B2 Fw2",
+        "outer": "B2 L2 B L2",
+        "frame": []
+      },
+      {
+        "word": "D' B R2 B' Fw2",
+        "outer": "B2 L2 B L2 B",
+        "frame": []
+      },
+      {
+        "word": "D' B2 R2 F Fw2",
+        "outer": "F2 R2 B2 R2 F'",
+        "frame": []
+      },
+      {
+        "word": "D' B2 R2 F2 Fw2",
+        "outer": "F2 R2 B2 R2",
+        "frame": []
+      },
+      {
+        "word": "D' B2 R2 F' Fw2",
+        "outer": "F2 R2 B2 R2 F",
+        "frame": []
+      },
+      {
+        "word": "D' B2 R2 B Fw2",
+        "outer": "B2 L2 B2 L2 B'",
+        "frame": []
+      },
+      {
+        "word": "D' B2 R2 B2 Fw2",
+        "outer": "B2 L2 B2 L2",
+        "frame": []
+      },
+      {
+        "word": "D' B2 R2 B' Fw2",
+        "outer": "B2 L2 B2 L2 B",
+        "frame": []
+      },
+      {
+        "word": "D' B' R2 F Fw2",
+        "outer": "F2 R2 B' R2 F'",
+        "frame": []
+      },
+      {
+        "word": "D' B' R2 F2 Fw2",
+        "outer": "F2 R2 B' R2",
+        "frame": []
+      },
+      {
+        "word": "D' B' R2 F' Fw2",
+        "outer": "F2 R2 B' R2 F",
+        "frame": []
+      },
+      {
+        "word": "D' B' R2 B Fw2",
+        "outer": "B2 L2 B' L2 B'",
+        "frame": []
+      },
+      {
+        "word": "D' B' R2 B2 Fw2",
+        "outer": "B2 L2 B' L2",
+        "frame": []
+      },
+      {
+        "word": "D' B' R2 B' Fw2",
+        "outer": "B2 L2 B' L2 B",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Fw2 U2 D'",
+    "routes": [
+      {
+        "word": "D F U2 Fw2",
+        "outer": "F2 U2 F U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F2 U2 Fw2",
+        "outer": "F2 U2 F2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F' U2 Fw2",
+        "outer": "F2 U2 F' U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D B U2 Fw2",
+        "outer": "F2 U2 B U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D B2 U2 Fw2",
+        "outer": "F2 U2 B2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D B' U2 Fw2",
+        "outer": "F2 U2 B' U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' R2 L2 Fw2",
+        "outer": "U2 R2 U2 R2 L2 U2 R2 D2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "U F2 U D Fw2",
+        "outer": "U' D' F2 U D",
+        "frame": []
+      },
+      {
+        "word": "U B2 U D Fw2",
+        "outer": "U' D' B2 U D",
+        "frame": []
+      },
+      {
+        "word": "U2 D' F D2 Fw2",
+        "outer": "F2 D2 F D2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 D' F2 D2 Fw2",
+        "outer": "F2 D2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 D' F' D2 Fw2",
+        "outer": "F2 D2 F' D2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 D' B D2 Fw2",
+        "outer": "F2 D2 B D2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 D' B2 D2 Fw2",
+        "outer": "F2 D2 B2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "U2 D' B' D2 Fw2",
+        "outer": "F2 D2 B' D2 F2",
+        "frame": []
+      },
+      {
+        "word": "F U2 F' D Fw2",
+        "outer": "R' B' L2 B R R2 U2 B' L2 F R2 D2 F2 R2 F R2 B",
+        "frame": []
+      },
+      {
+        "word": "F' U2 F D Fw2",
+        "outer": "L' F R2 F' L D2 B U2 F L2 B' U2 F2 D2 F",
+        "frame": []
+      },
+      {
+        "word": "D R2 L2 D2 Fw2",
+        "outer": "U2 R2 L2 D2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D F U2 F Fw2",
+        "outer": "F2 U2 F U2 F'",
+        "frame": []
+      },
+      {
+        "word": "D F U2 F2 Fw2",
+        "outer": "F2 U2 F U2",
+        "frame": []
+      },
+      {
+        "word": "D F U2 F' Fw2",
+        "outer": "F2 U2 F U2 F",
+        "frame": []
+      },
+      {
+        "word": "D F U2 B Fw2",
+        "outer": "B2 D2 F D2 B'",
+        "frame": []
+      },
+      {
+        "word": "D F U2 B2 Fw2",
+        "outer": "B2 D2 F D2",
+        "frame": []
+      },
+      {
+        "word": "D F U2 B' Fw2",
+        "outer": "B2 D2 F D2 B",
+        "frame": []
+      },
+      {
+        "word": "D F B U2 Fw2",
+        "outer": "F2 U2 F B U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F B2 U2 Fw2",
+        "outer": "F2 U2 F B2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F B' U2 Fw2",
+        "outer": "F2 U2 F B' U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F2 U2 F Fw2",
+        "outer": "F2 U2 F2 U2 F'",
+        "frame": []
+      },
+      {
+        "word": "D F2 U2 F2 Fw2",
+        "outer": "F2 U2 F2 U2",
+        "frame": []
+      },
+      {
+        "word": "D F2 U2 F' Fw2",
+        "outer": "F2 U2 F2 U2 F",
+        "frame": []
+      },
+      {
+        "word": "D F2 U2 B Fw2",
+        "outer": "B2 D2 F2 D2 B'",
+        "frame": []
+      },
+      {
+        "word": "D F2 U2 B2 Fw2",
+        "outer": "B2 D2 F2 D2",
+        "frame": []
+      },
+      {
+        "word": "D F2 U2 B' Fw2",
+        "outer": "B2 D2 F2 D2 B",
+        "frame": []
+      },
+      {
+        "word": "D F2 B U2 Fw2",
+        "outer": "F2 U2 F2 B U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F2 B2 U2 Fw2",
+        "outer": "F2 U2 F2 B2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F2 B' U2 Fw2",
+        "outer": "F2 U2 F2 B' U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F' U2 F Fw2",
+        "outer": "F2 U2 F' U2 F'",
+        "frame": []
+      },
+      {
+        "word": "D F' U2 F2 Fw2",
+        "outer": "F2 U2 F' U2",
+        "frame": []
+      },
+      {
+        "word": "D F' U2 F' Fw2",
+        "outer": "F2 U2 F' U2 F",
+        "frame": []
+      },
+      {
+        "word": "D F' U2 B Fw2",
+        "outer": "B2 D2 F' D2 B'",
+        "frame": []
+      },
+      {
+        "word": "D F' U2 B2 Fw2",
+        "outer": "B2 D2 F' D2",
+        "frame": []
+      },
+      {
+        "word": "D F' U2 B' Fw2",
+        "outer": "B2 D2 F' D2 B",
+        "frame": []
+      },
+      {
+        "word": "D F' B U2 Fw2",
+        "outer": "F2 U2 F' B U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F' B2 U2 Fw2",
+        "outer": "F2 U2 F' B2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D F' B' U2 Fw2",
+        "outer": "F2 U2 F' B' U2 F2",
+        "frame": []
+      },
+      {
+        "word": "D B U2 F Fw2",
+        "outer": "F2 U2 B U2 F'",
+        "frame": []
+      },
+      {
+        "word": "D B U2 F2 Fw2",
+        "outer": "F2 U2 B U2",
+        "frame": []
+      },
+      {
+        "word": "D B U2 F' Fw2",
+        "outer": "F2 U2 B U2 F",
+        "frame": []
+      },
+      {
+        "word": "D B U2 B Fw2",
+        "outer": "B2 D2 B D2 B'",
+        "frame": []
+      },
+      {
+        "word": "D B U2 B2 Fw2",
+        "outer": "B2 D2 B D2",
+        "frame": []
+      },
+      {
+        "word": "D B U2 B' Fw2",
+        "outer": "B2 D2 B D2 B",
+        "frame": []
+      },
+      {
+        "word": "D B2 U2 F Fw2",
+        "outer": "F2 U2 B2 U2 F'",
+        "frame": []
+      },
+      {
+        "word": "D B2 U2 F2 Fw2",
+        "outer": "F2 U2 B2 U2",
+        "frame": []
+      },
+      {
+        "word": "D B2 U2 F' Fw2",
+        "outer": "F2 U2 B2 U2 F",
+        "frame": []
+      },
+      {
+        "word": "D B2 U2 B Fw2",
+        "outer": "B2 D2 B2 D2 B'",
+        "frame": []
+      },
+      {
+        "word": "D B2 U2 B2 Fw2",
+        "outer": "B2 D2 B2 D2",
+        "frame": []
+      },
+      {
+        "word": "D B2 U2 B' Fw2",
+        "outer": "B2 D2 B2 D2 B",
+        "frame": []
+      },
+      {
+        "word": "D B' U2 F Fw2",
+        "outer": "F2 U2 B' U2 F'",
+        "frame": []
+      },
+      {
+        "word": "D B' U2 F2 Fw2",
+        "outer": "F2 U2 B' U2",
+        "frame": []
+      },
+      {
+        "word": "D B' U2 F' Fw2",
+        "outer": "F2 U2 B' U2 F",
+        "frame": []
+      },
+      {
+        "word": "D B' U2 B Fw2",
+        "outer": "B2 D2 B' D2 B'",
+        "frame": []
+      },
+      {
+        "word": "D B' U2 B2 Fw2",
+        "outer": "B2 D2 B' D2",
+        "frame": []
+      },
+      {
+        "word": "D B' U2 B' Fw2",
+        "outer": "B2 D2 B' D2 B",
+        "frame": []
+      },
+      {
+        "word": "D' R2 F L2 Fw2",
+        "outer": "F B R2 L2 F B' R2 F L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 F2 L2 Fw2",
+        "outer": "F2 U2 F2 B2 U2 L2 B2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 F' L2 Fw2",
+        "outer": "F B R2 L2 F B' R2 F' L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 L2 F Fw2",
+        "outer": "F2 R2 L2 F B' R2 L2 B'",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 L2 F2 Fw2",
+        "outer": "U2 R2 U2 R2 L2 U2 R2 D2 F2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 L2 F' Fw2",
+        "outer": "F2 R2 L2 F' B R2 L2 B",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 L2 B Fw2",
+        "outer": "F2 R2 L2 F B' R2 L2 F'",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 L2 B2 Fw2",
+        "outer": "U2 R2 U2 R2 L2 U2 R2 D2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 L2 B' Fw2",
+        "outer": "F2 R2 L2 F' B R2 L2 F",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 B L2 Fw2",
+        "outer": "F B R2 L2 F B' R2 B L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 B2 L2 Fw2",
+        "outer": "F2 U2 F2 B2 U2 L2 F2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' R2 B' L2 Fw2",
+        "outer": "F B R2 L2 F B' R2 B' L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' F U2 D2 Fw2",
+        "outer": "F2 U2 D2 F U2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F R2 L2 Fw2",
+        "outer": "F B R2 L2 B R2 L2 F2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' F2 U2 D2 Fw2",
+        "outer": "U2 D2 F2 U2 D2",
+        "frame": []
+      },
+      {
+        "word": "D' F2 R2 L2 Fw2",
+        "outer": "U2 R2 U2 D2 R2 U2 F2 R2 L2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' F' U2 D2 Fw2",
+        "outer": "F2 U2 D2 F' U2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' F' R2 L2 Fw2",
+        "outer": "F B R2 L2 B' R2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' L2 F R2 Fw2",
+        "outer": "F B R2 L2 F B' L2 F R2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' L2 F2 R2 Fw2",
+        "outer": "F2 U2 F2 B2 U2 R2 B2 R2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' L2 F' R2 Fw2",
+        "outer": "F B R2 L2 F B' L2 F' R2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' L2 B R2 Fw2",
+        "outer": "F B R2 L2 F B' L2 B R2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' L2 B2 R2 Fw2",
+        "outer": "F2 U2 F2 B2 U2 R2 F2 R2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' L2 B' R2 Fw2",
+        "outer": "F B R2 L2 F B' L2 B' R2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' B U2 D2 Fw2",
+        "outer": "F2 U2 D2 B U2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' B R2 L2 Fw2",
+        "outer": "F B R2 L2 F R2 L2 B2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' B2 U2 D2 Fw2",
+        "outer": "U2 D2 B2 U2 D2",
+        "frame": []
+      },
+      {
+        "word": "D' B2 R2 L2 Fw2",
+        "outer": "U2 R2 U2 D2 R2 U2 B2 R2 L2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "D' B' U2 D2 Fw2",
+        "outer": "F2 U2 D2 B' U2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' B' R2 L2 Fw2",
+        "outer": "F B R2 L2 F' R2 L2 F2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "B U2 B' D Fw2",
+        "outer": "R' F' L2 F R R2 D2 F' L2 B R2 U2 B2 R2 B R2 F",
+        "frame": []
+      },
+      {
+        "word": "B' U2 B D Fw2",
+        "outer": "L' B R2 B' L U2 F D2 B L2 F' D2 B2 U2 B",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Uw2 Fw2 D",
+    "routes": []
+  },
+  {
+    "outward": "Fw2 D' Uw2",
+    "routes": [
+      {
+        "word": "D' Uw2 F D2 Fw2",
+        "outer": "F2 D2 F D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F2 D2 Fw2",
+        "outer": "F2 D2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 F' D2 Fw2",
+        "outer": "F2 D2 F' D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 B D2 Fw2",
+        "outer": "F2 D2 B D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 B2 D2 Fw2",
+        "outer": "F2 D2 B2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "D' Uw2 B' D2 Fw2",
+        "outer": "F2 D2 B' D2 F2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Fw2 D R2",
+    "routes": [
+      {
+        "word": "U2 D2 L2 D' Fw2",
+        "outer": "R2 U2 D2 L2",
+        "frame": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "word": "R D2 R D Fw2",
+        "outer": "F2 D R' D2 R D F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D F D2 Fw2",
+        "outer": "F2 D2 F D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D F2 D2 Fw2",
+        "outer": "F2 D2 F2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D F' D2 Fw2",
+        "outer": "F2 D2 F' D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D B D2 Fw2",
+        "outer": "F2 D2 B D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D B2 D2 Fw2",
+        "outer": "F2 D2 B2 D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R2 D B' D2 Fw2",
+        "outer": "F2 D2 B' D2 F2",
+        "frame": []
+      },
+      {
+        "word": "R' D2 R' D Fw2",
+        "outer": "F2 D R D2 R R2 D F2",
+        "frame": []
+      },
+      {
+        "word": "F R2 F' D' Fw2",
+        "outer": "U L2 F L2 F F2 L2 U' B2 U L2 U' B2",
+        "frame": []
+      },
+      {
+        "word": "F2 R2 F2 D' Fw2",
+        "outer": "F2 D R2 F2 R2 F2 D' F2",
+        "frame": []
+      },
+      {
+        "word": "B2 R2 B2 D' Fw2",
+        "outer": "F2 D R2 B2 R2 B2 D' F2",
+        "frame": []
+      },
+      {
+        "word": "B' R2 B D' Fw2",
+        "outer": "U' F2 D' B2 D' B2 D' R2 F2 U F2 F' U2 F D' F2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Rw2 U R2",
+    "routes": [
+      {
+        "word": "R2 U R U2 Rw2",
+        "outer": "R2 U2 R U2 R2",
+        "frame": []
+      },
+      {
+        "word": "R2 U R2 U2 Rw2",
+        "outer": "R2 U2 R2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "R2 U R' U2 Rw2",
+        "outer": "R2 U2 R' U2 R2",
+        "frame": []
+      },
+      {
+        "word": "R2 U L U2 Rw2",
+        "outer": "R2 U2 L U2 R2",
+        "frame": []
+      },
+      {
+        "word": "R2 U L2 U2 Rw2",
+        "outer": "R2 U2 L2 U2 R2",
+        "frame": []
+      },
+      {
+        "word": "R2 U L' U2 Rw2",
+        "outer": "R2 U2 L' U2 R2",
+        "frame": []
+      },
+      {
+        "word": "F R2 F' U' Rw2",
+        "outer": "D R2 F D2 F L2 U B2 D L2 F2 R2 U2 R2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "F2 R2 F2 U' Rw2",
+        "outer": "R2 U R2 F2 R2 F2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "B2 R2 B2 U' Rw2",
+        "outer": "R2 U R2 B2 R2 B2 U' R2",
+        "frame": []
+      },
+      {
+        "word": "B' R2 B U' Rw2",
+        "outer": "B2 F2 L2 D F2 D2 L2 B2 R2 U2 F2 F' U2 F U' R2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Fw2 U Fw2",
+    "routes": [
+      {
+        "word": "Fw2 U F U2 Fw2",
+        "outer": "F2 U2 F U2 F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U F2 U2 Fw2",
+        "outer": "F2 U2 F2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U F' U2 Fw2",
+        "outer": "F2 U2 F' U2 F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U B U2 Fw2",
+        "outer": "F2 U2 B U2 F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U B2 U2 Fw2",
+        "outer": "F2 U2 B2 U2 F2",
+        "frame": []
+      },
+      {
+        "word": "Fw2 U B' U2 Fw2",
+        "outer": "F2 U2 B' U2 F2",
+        "frame": []
+      }
+    ]
+  },
+  {
+    "outward": "Rw2 U Bw2",
+    "routes": [
+      {
+        "word": "Fw2 D R D2 Rw2",
+        "outer": "R2 U2 L U2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Fw2 D R2 D2 Rw2",
+        "outer": "R2 U2 L2 U2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Fw2 D R' D2 Rw2",
+        "outer": "R2 U2 L' U2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Fw2 D L D2 Rw2",
+        "outer": "R2 U2 R U2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Fw2 D L2 D2 Rw2",
+        "outer": "R2 U2 R2 U2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": "Fw2 D L' D2 Rw2",
+        "outer": "R2 U2 R' U2 R2",
+        "frame": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "outward": "Uw2 Rw2 Fw2",
+    "routes": []
+  },
+  {
+    "outward": "Fw2 Rw2 U",
+    "routes": []
+  }
+]

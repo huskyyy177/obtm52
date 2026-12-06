@@ -1,0 +1,32 @@
+[
+  {
+    "source_member": "data/res_y0_xLp_L4.jsonl",
+    "e": 3543833,
+    "c": 18814,
+    "cell": 52627459414,
+    "final": "L'",
+    "source_row": 74,
+    "word": "U D B Fw2 Rw2 F L2 D Rw2 F D' Rw2 U' Fw2",
+    "frame": "id"
+  },
+  {
+    "source_member": "data/res_y0_xR_L4.jsonl",
+    "e": 2300750,
+    "c": 11232,
+    "cell": 20229739632,
+    "final": "R",
+    "source_row": 8,
+    "word": "U L2 Fw2 D B Fw2 U Uw2 L2 Rw2 B' Fw2 Uw2 F Rw2",
+    "frame": "id"
+  },
+  {
+    "source_member": "data/res_y0_zFw_L4.jsonl",
+    "e": 4883409,
+    "c": 24880,
+    "cell": 71744080480,
+    "final": "Fw",
+    "source_row": 44,
+    "word": "Uw2 F' Uw2 Fw U' F' Rw2 U' Fw2 R2 B' Uw2 R2 U Rw2",
+    "frame": "id"
+  }
+]

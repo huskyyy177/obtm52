@@ -1,0 +1,71 @@
+{
+  "schema": "independent-enhanced-phase1-distance-check-v1",
+  "status": "PASS",
+  "scope": "exhaustive verification of both packed enhanced phase-1 quotient distance tables",
+  "independence": {
+    "checker_translation_unit": "research/phase1/independent_phase1_distance_checker_v1.cu",
+    "production_phase1_sources_in_compilation_dependencies": false,
+    "dependency_manifest": "research/logs/independent_phase1_checker_dependencies_v1.log",
+    "semantic_source": "pinned TPR Java move cycles and clean-room combinadic/orbit implementation",
+    "pinned_tpr_commit": "e432528210ddcc4fb75586a14163b172795caa9f",
+    "pinned_tpr_source_sha_count": 7
+  },
+  "index": {
+    "raw_states": 331292911950,
+    "dense_states": 6902491710,
+    "center_orbits": 3451245855,
+    "a_blocks": 15582,
+    "a_orbit_weight_histogram": {"3": 1, "6": 6, "12": 28, "24": 465, "48": 15082},
+    "nontrivial_a_blocks": 500,
+    "stabilizer_actions": 1106,
+    "transitions": 560952,
+    "logical_sha256": "f7cb62e04346625cbcc3cc3595b7703059c6cf16594a0ed4c582e04efffe99ea",
+    "logical_sha_reproduced_with_threads": [1, 32],
+    "random_literal_48_image_move_replays": 36000,
+    "all_targets_dense": [0, 8, 14, 18],
+    "code46_targets_dense": [18]
+  },
+  "tables": [
+    {
+      "target_kind": 0,
+      "path": "research/phase1/all_distances.nibble",
+      "sha256": "c7dc31621c3b6b398bd223dd5cd768d11d510eafcab10375900309dbe4b771c2",
+      "payload_crc64_xz": "feb5436b3469ed14",
+      "histogram": [4, 9, 41, 406, 4421, 54523, 712560, 9349475, 118573717, 1242871835, 4670577531, 860329718, 17470],
+      "raw_orbit_weighted_histogram": [18, 69, 1065, 14568, 189681, 2537226, 33898614, 447656853, 5687780520, 59648805336, 224177549964, 41293642932, 835104]
+    },
+    {
+      "target_kind": 46,
+      "path": "research/phase1/code46_distances.nibble",
+      "sha256": "5c8fca87edc20a8eed31b9f83cfec31bcf42acaf910d3dbd6294e0b1d692c5cc",
+      "payload_crc64_xz": "d43a4502a58a6abd",
+      "histogram": [1, 4, 16, 134, 1414, 16992, 222152, 2938329, 38406320, 460654897, 3346308887, 3041180146, 12762418],
+      "raw_orbit_weighted_histogram": [3, 24, 315, 4350, 57942, 776517, 10511502, 140474229, 1841549334, 22105778442, 160612125504, 145969282596, 612351192]
+    }
+  ],
+  "exhaustive_gpu_check_per_table": {
+    "dense_states": 6902491710,
+    "directed_edges": 248489701560,
+    "distance_range_failures": 0,
+    "zero_set_failures": 0,
+    "child_identifier_failures": 0,
+    "lipschitz_failures": 0,
+    "predecessor_failures": 0
+  },
+  "runtime": {
+    "utc_date": "2026-07-20",
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "gpu_uuid": "GPU-926323f3-507b-23bf-60c2-5e276862fdc2",
+    "driver": "570.124.06",
+    "cuda_compiler": "11.5.119",
+    "host_compiler": "g++ 10.5.0",
+    "cpu": "Intel Xeon Gold 6348, 32 vCPU",
+    "kernel_seconds_fused_two_tables": 19.394990,
+    "whole_run_wall_seconds": 54.33,
+    "peak_host_rss_kib": 6961968,
+    "index_storage_bytes": 72838874,
+    "scratch_tree_bytes_after_run": 21440573217,
+    "disk_limit_bytes": 42949672960
+  },
+  "primary_log": "research/logs/independent_phase1_checker_exhaustive_v1.log"
+}

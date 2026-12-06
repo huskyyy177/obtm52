@@ -1,0 +1,20 @@
+[
+  {
+    "outward": "Uw2 F2 R2",
+    "radius_budget": 22,
+    "bitmap_holes": 12,
+    "physical_tails": 12,
+    "open": 0,
+    "covered": 19508428800,
+    "complete": true
+  },
+  {
+    "outward": "Uw2 R2 L2",
+    "radius_budget": 22,
+    "bitmap_holes": 4,
+    "physical_tails": 4,
+    "open": 0,
+    "covered": 19508428800,
+    "complete": true
+  }
+]

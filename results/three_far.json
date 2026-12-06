@@ -1,0 +1,52 @@
+{
+  "metric": "OBTM",
+  "fixed_axis_distance_condition": [
+    12,
+    12,
+    12
+  ],
+  "full_centre_and_wing_sign_layouts": 268528,
+  "row_id_triples": 5599,
+  "certified_rows_at_14": 555,
+  "entry_bound": 14,
+  "reduction_bound": 30,
+  "whole_cube_bound_on_branch": 50,
+  "certified_rows_at_13": 8,
+  "layouts_covered_at_49": 3984,
+  "phase3_bound": 16,
+  "outer_bound": 20,
+  "global_51": "open",
+  "global_50": "open",
+  "word_groups": {
+    "joint14": {
+      "rows": 555,
+      "words": 27080720,
+      "bytes": 300529475,
+      "sha256": "522f0a103596ee54eda385bb09740cd53296e15599f99f702f4990fa53158b8c"
+    },
+    "probe13": {
+      "rows": 7,
+      "words": 307417,
+      "bytes": 3373851,
+      "sha256": "30b707176d7fb19b60292726ed7a7ddf6aec116c2008bba3be7b9500011f1f40"
+    },
+    "retry13": {
+      "rows": 1,
+      "words": 51103,
+      "bytes": 560539,
+      "sha256": "b0c3494985216fdd1294b679ae2819087db5ced5e015fdb96be34c25d4e8212e"
+    }
+  },
+  "packed_words_sha256": "8ce4dc3e9fe712840d6821b911dcfbd34ea87145f19ce6faebae5a5cc75c7fef",
+  "trials_13": {
+    "probe13": [
+      15,
+      7
+    ],
+    "retry13": [
+      8,
+      1
+    ]
+  },
+  "suffix7_sha256": "40aff56eea4f23e1f1b8f26d6e1b55dc420e0e2401e20510213777afaeabd74f"
+}

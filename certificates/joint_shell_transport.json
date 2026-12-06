@@ -1,0 +1,1076 @@
+[
+  {
+    "depth": 1,
+    "coord": [
+      8,
+      341
+    ],
+    "representative": 0,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 1,
+    "coord": [
+      43545600,
+      24191
+    ],
+    "representative": 0,
+    "symmetry": 5,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 2,
+    "coord": [
+      3,
+      221
+    ],
+    "representative": 0,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 2,
+    "coord": [
+      11,
+      339
+    ],
+    "representative": 0,
+    "symmetry": 7,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 2,
+    "coord": [
+      5763,
+      7780
+    ],
+    "representative": 1,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 2,
+    "coord": [
+      403200,
+      21009
+    ],
+    "representative": 2,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 2,
+    "coord": [
+      403200,
+      21671
+    ],
+    "representative": 2,
+    "symmetry": 10,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 2,
+    "coord": [
+      587160,
+      25215
+    ],
+    "representative": 2,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 2,
+    "coord": [
+      587160,
+      25871
+    ],
+    "representative": 2,
+    "symmetry": 34,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 2,
+    "coord": [
+      20139840,
+      24193
+    ],
+    "representative": 0,
+    "symmetry": 9,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 2,
+    "coord": [
+      20145600,
+      24206
+    ],
+    "representative": 1,
+    "symmetry": 9,
+    "outer": "",
+    "frame": [
+      0,
+      0
+    ]
+  },
+  {
+    "depth": 2,
+    "coord": [
+      43545611,
+      23858
+    ],
+    "representative": 1,
+    "symmetry": 1,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      3,
+      216
+    ],
+    "representative": 0,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      3,
+      219
+    ],
+    "representative": 1,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      3,
+      23737
+    ],
+    "representative": 2,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      3,
+      23759
+    ],
+    "representative": 2,
+    "symmetry": 24,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      8,
+      355
+    ],
+    "representative": 3,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      8,
+      23857
+    ],
+    "representative": 4,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      11,
+      2
+    ],
+    "representative": 0,
+    "symmetry": 7,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      11,
+      219
+    ],
+    "representative": 1,
+    "symmetry": 10,
+    "outer": "R2 F2 B2 L2",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      2583,
+      7778
+    ],
+    "representative": 5,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      2588,
+      12102
+    ],
+    "representative": 6,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      5768,
+      7900
+    ],
+    "representative": 7,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      8343,
+      11977
+    ],
+    "representative": 8,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      8343,
+      11980
+    ],
+    "representative": 9,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      21675,
+      25215
+    ],
+    "representative": 10,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      21675,
+      25487
+    ],
+    "representative": 11,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      22036,
+      25215
+    ],
+    "representative": 12,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      22036,
+      25489
+    ],
+    "representative": 13,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      52995,
+      21009
+    ],
+    "representative": 12,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      52995,
+      21287
+    ],
+    "representative": 13,
+    "symmetry": 24,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      55516,
+      21009
+    ],
+    "representative": 10,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      55516,
+      21289
+    ],
+    "representative": 11,
+    "symmetry": 24,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      183960,
+      21011
+    ],
+    "representative": 14,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      183960,
+      21673
+    ],
+    "representative": 14,
+    "symmetry": 10,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      183960,
+      25211
+    ],
+    "representative": 14,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      183960,
+      25873
+    ],
+    "representative": 14,
+    "symmetry": 34,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      403200,
+      21015
+    ],
+    "representative": 15,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      403200,
+      21649
+    ],
+    "representative": 15,
+    "symmetry": 10,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      403203,
+      21220
+    ],
+    "representative": 16,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      403208,
+      21350
+    ],
+    "representative": 17,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      403208,
+      21666
+    ],
+    "representative": 17,
+    "symmetry": 10,
+    "outer": "",
+    "frame": [
+      0,
+      0
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      403211,
+      21338
+    ],
+    "representative": 16,
+    "symmetry": 10,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      423720,
+      21011
+    ],
+    "representative": 18,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      423720,
+      21671
+    ],
+    "representative": 19,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      587160,
+      25209
+    ],
+    "representative": 15,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      587160,
+      25849
+    ],
+    "representative": 15,
+    "symmetry": 34,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      587163,
+      25434
+    ],
+    "representative": 16,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      587168,
+      25544
+    ],
+    "representative": 17,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      587168,
+      25866
+    ],
+    "representative": 17,
+    "symmetry": 34,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      587171,
+      25538
+    ],
+    "representative": 16,
+    "symmetry": 34,
+    "outer": "",
+    "frame": [
+      0,
+      0
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      630060,
+      25211
+    ],
+    "representative": 18,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      630060,
+      25871
+    ],
+    "representative": 19,
+    "symmetry": 24,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      5664960,
+      21009
+    ],
+    "representative": 19,
+    "symmetry": 10,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      5664960,
+      21673
+    ],
+    "representative": 18,
+    "symmetry": 10,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      5713200,
+      3360
+    ],
+    "representative": 20,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      5713200,
+      4040
+    ],
+    "representative": 21,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      7481880,
+      25215
+    ],
+    "representative": 19,
+    "symmetry": 34,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      7481880,
+      25873
+    ],
+    "representative": 18,
+    "symmetry": 34,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      11115720,
+      5880
+    ],
+    "representative": 20,
+    "symmetry": 24,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      11115720,
+      6566
+    ],
+    "representative": 21,
+    "symmetry": 24,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20139840,
+      672
+    ],
+    "representative": 0,
+    "symmetry": 9,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20139840,
+      677
+    ],
+    "representative": 2,
+    "symmetry": 9,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20139840,
+      691
+    ],
+    "representative": 2,
+    "symmetry": 33,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20139840,
+      23353
+    ],
+    "representative": 1,
+    "symmetry": 9,
+    "outer": "F2 U2 D2 B2",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20139848,
+      23236
+    ],
+    "representative": 6,
+    "symmetry": 7,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20139851,
+      23738
+    ],
+    "representative": 5,
+    "symmetry": 1,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20142420,
+      685
+    ],
+    "representative": 8,
+    "symmetry": 4,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20142420,
+      8242
+    ],
+    "representative": 9,
+    "symmetry": 4,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20142420,
+      24202
+    ],
+    "representative": 9,
+    "symmetry": 22,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20145611,
+      23743
+    ],
+    "representative": 22,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20148180,
+      23360
+    ],
+    "representative": 5,
+    "symmetry": 21,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20148188,
+      23247
+    ],
+    "representative": 22,
+    "symmetry": 5,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20361660,
+      9900
+    ],
+    "representative": 23,
+    "symmetry": 0,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20361660,
+      9920
+    ],
+    "representative": 23,
+    "symmetry": 10,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20545620,
+      10740
+    ],
+    "representative": 23,
+    "symmetry": 24,
+    "outer": "",
+    "frame": [
+      0,
+      0
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      20545620,
+      10766
+    ],
+    "representative": 23,
+    "symmetry": 34,
+    "outer": "",
+    "frame": [
+      0,
+      0
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      43545600,
+      653
+    ],
+    "representative": 4,
+    "symmetry": 21,
+    "outer": "",
+    "frame": [
+      0,
+      0
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      43545600,
+      24169
+    ],
+    "representative": 3,
+    "symmetry": 5,
+    "outer": "U2 F2 U2 F2 B2 U2 F2 D2",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      43545603,
+      24074
+    ],
+    "representative": 6,
+    "symmetry": 15,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      43545608,
+      23860
+    ],
+    "representative": 7,
+    "symmetry": 7,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      43545608,
+      24172
+    ],
+    "representative": 7,
+    "symmetry": 15,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      43548183,
+      8133
+    ],
+    "representative": 22,
+    "symmetry": 1,
+    "outer": "",
+    "frame": [
+      0,
+      0
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      44781265,
+      96
+    ],
+    "representative": 20,
+    "symmetry": 38,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      44781265,
+      23618
+    ],
+    "representative": 21,
+    "symmetry": 38,
+    "outer": "",
+    "frame": [
+      1,
+      1
+    ]
+  },
+  {
+    "depth": 3,
+    "coord": [
+      45123988,
+      838
+    ],
+    "representative": 20,
+    "symmetry": 4,
+    "outer": "",
+    "frame": []
+  },
+  {
+    "depth": 3,
+    "coord": [
+      45123988,
+      24338
+    ],
+    "representative": 21,
+    "symmetry": 4,
+    "outer": "",
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ]
+  }
+]

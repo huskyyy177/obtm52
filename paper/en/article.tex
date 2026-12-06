@@ -1,0 +1,159 @@
+\masthead{A 52-turn upper bound for the $4\times4\times4$ cube in the outer block turn metric}{4×4×4 Cube Computation Project}{6 December 2026}
+\noindent\textbf{Abstract.} We give a computer-assisted proof that every legal visible position of the $4\times4\times4$ cube, up to whole-cube rotation, can be solved in at most 52 outer block turns. We prove a 32-turn reduction bound. Centre positions and wing parity determine the initial case split. The remaining cases require a certificate for each of 223,593 distinct centre rows. For each row we pull back reachable cuts of the 24 wing slots and exhaust the perfect matchings that could miss them. The two final families contain 212,314,098 physical prefixes and leave no uncovered matching. Some earlier cases use a joint entrance and reduction word. The argument uses Byun's 16-turn stage-3 bound and the 20-turn theorem for the $3\times3\times3$ cube. The accompanying Lean development checks the composition of the bounds and selected physical words. The finite censuses and the matching search are checked by separate programs.
+\par\noindent\small\textbf{Keywords.} Rubik's Revenge, graph diameter, permutation puzzles, computer-assisted proof, perfect matching.\normalsize
+\abstractrule
+
+\section{The metric and the theorem}\label{sec:statement}
+Let $X$ be the set of reachable visible colourings of an ordinary six-colour $4\times4\times4$ cube, modulo proper whole-cube rotations. Centres of the same colour are indistinguishable. A turn of the layer nearest a face or of the two layers nearest that face costs one, through $90^\circ$, $180^\circ$ or $270^\circ$. A turn of three layers is equivalent in the quotient to a single opposite face turn. In a fixed frame we therefore use 36 turns. Write $1$ for the solved position and $G_4=\max_{x\in X}\dist(x,1)$ for God's number in this metric (OBTM).
+
+\begin{mainthm}\label{thm:main}
+Every $x\in X$ has a word of length at most 32 to a reduced position representing a legal $3\times3\times3$ cube. Consequently $G_4\le 52$.
+\end{mainthm}
+
+Write $\red$ for the reduction target. Its centres are monochromatic face blocks, the wings are paired, and the collapsed position satisfies the $3\times3\times3$ parity constraints in its own centre frame. In the stage-3 coordinates of Byun, the target is $(\mathrm{Edge3},\mathrm{Center3})=(0,0)$. Let $\E$ be the entry set for that stage, allowing a proper change of frame. We use the following external distance results. Every member of $\E$ reaches $\red$ in at most 16 of the 20 stage-3 turns, each a legal OBTM turn. The six centre target codes and the centre-frame parity convention are those of the corrected v1.1 preprint \cite[\S\S1,5--7 and endnote]{byun}. Every member of $\red$ can then be solved by at most 20 outer face turns, by the HTM diameter theorem \cite{cube20}. A three-cube face turn lifts to one outer turn and preserves reduction.
+
+Byun obtained $17+16+20=53$ \cite{byun}. To save one turn we allow the entrance and the subsequent reduction to share a budget. We first certify large families directly to $\red$. On the remaining families it suffices to enter $\E$ in 16. The final proof in Section~\ref{sec:final} applies to arbitrary corner states and to every labelling of the wings compatible with the start.
+
+\section{Centre rows and signed wing cuts}\label{sec:model}
+Number the 24 centre slots and the 24 wing slots separately from 0 to 23. A physical word acts by an old-slot to new-slot permutation on each set. Let $p\in\{0,1\}$ be the parity of the initial wing permutation relative to solved. A turn adds the parity of its wing-slot permutation to $p$ modulo two. In formulas on masks, complementation is always taken inside the named set of slots.
+
+\subsection{Which centre colours a row remembers}
+The three opposite colour pairs partition the centre slots into eight-element sets $A_0,A_1,A_2$. Write $s_i$ for the unordered split of $A_i$ into its two colours. There are $\binom84/2=35$ such splits per support. A \emph{layout} consists of the unordered supports, their three splits and $p$. A \emph{row} for axis $i$ retains the supports, the distinguished support $A_i$, its split $s_i$, and $p$. In code it is $(A,B,C,p)$, with $A=A_i$, $B$ the smaller mask of the other two supports, and $C$ the smaller half of $s_i$. The omitted half of each binary choice is determined by complement. A solution asserted for a whole row must apply with both omitted colour splits arbitrary. The counts before any spatial identification are
+\begin{equation}\label{eq:universe}
+ N_{\rm part}=\frac{2\,24!}{(8!)^3\,3!}=3{,}155{,}170{,}590,\qquad
+ N_{\rm lay}=35^3N_{\rm part}=135{,}277{,}939{,}046{,}250 .
+\end{equation}
+The factor two records $p$. The symmetries used to count layouts are separate from the free rotations used to measure word length.
+
+In the standard finishing frame, the distinguished support is the mask $\mathtt{0xff0000}$, the other canonical support is $\mathtt{0xff}$, and $p=0$. List the four-bit subsets of the low seven bits in increasing numerical order starting at index zero. The allowable $C$ masks are the entries at indices $0,9,14,23,27,28$, shifted left by 16. These are the six centre codes $0,18,28,46,54,56$. The wing-side mask in this frame is $H_0=\{0,\ldots,11\}$. Applying the 24 proper rotations to these six joint targets and normalising complements gives 18 distinct (row, cut) pairs, denoted by $\Far$. The projected first-stage target $T_1$ consists of their centre rows. Each opposite face axis at entry carries one opposite colour pair. The assignment of pairs to axes may vary \cite{byun}. The code checks that all 48 signed coordinate permutations preserve $\Far$, act evenly on wing slots and conjugate each of the 36 turns to a legal turn. Thus a certificate can be transported to another row in its orbit by conjugating its word. No reflection need be executed on the cube.
+
+\subsection{Which cuts certify an actual matching}
+The two wings of each edge colour pair determine a perfect matching $P$ of the 24 wing slots. Hence there are $M=23!!=316{,}234{,}143{,}225$ choices. A transversal selects one endpoint $u_i$ of each pair, leaving its mate $v_i$. Define $f(P,H)$ as the inversion parity of the list $(u_1,\ldots,u_{12},v_1,\ldots,v_{12})$ relative to increasing slot order. Simultaneously permuting the pairs in the two halves preserves the sign. Complementing $H$ exchanges two blocks of even size and preserves it too. Switching one endpoint reverses it. Each matching therefore has exactly $2^{12}/(2\cdot2)=1{,}024$ complementary classes of transversals of a specified sign. The entire cut universe contains $\binom{24}{12}/2=1{,}352{,}078$ classes.
+
+\begin{lemma}[Entrance test]\label{lem:pull}
+Suppose a physical word $w$ takes a starting row $x$ to the centre component of $(t,H_t)\in\Far$. If $H=w^{-1}H_t$ crosses $P$ and $f(P,H)=p$, the same word takes every compatible full start with these data into $\E$.
+\end{lemma}
+\begin{proof}
+A slot permutation adds its own parity to $f$ and to the wing parity, so these two quantities still agree at the endpoint. There the wing parity is zero and both wings of each pair lie on different sides. To see the physical sign condition, put the pairs in a common label order. Starting from the selected endpoints followed by their mates, exchanging the two wing types within a pair reverses the sign once. Thus the wing parity is $f$ plus the number of wrong-type wings on the selected side, modulo two. Equality of the two parities gives the even count required at entry. The centre component already satisfies the target codes. This is Byun's entrance test, in the rotated target frame. It involves neither the corners nor the internal splits of the two other supports.
+\end{proof}
+
+\section{How the first census leaves a finite residue}\label{sec:early}
+Let $D_i$ be the distance of the actual row for axis $i$ to $T_1$ and let $d=\min_i D_i$. The enhanced centre table has 331,292,911,950 raw rows and 6,902,491,710 spatial classes. Its range is $0,\ldots,12$. The pinned distance certificate checks the zero set, the one-step Lipschitz inequality on every directed edge and a descending neighbour at every positive label \cite{phase1}. Together these properties make a label an exact distance. Table~\ref{tab:earlier} records the local computations used before the large row enumeration.
+
+\begin{table}[htbp]\centering\small
+\caption{Certificates attached to centre rows. Costs apply to all compatible full starts in the stated family.}\label{tab:earlier}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Family & Enumeration & Destination and cost \\\midrule
+First-stage target, any matching & six normal codes & $\E$ in $\le7$ \\
+Fixed-axis distance four & 4,421 representatives & $\red$ in $\le26$ \\
+Fixed-axis distance twelve & 17,470 representatives & $\E$ in $\le16$ \\
+Listed distance-eleven detours & 24,290 representatives & $\E$ in $\le16$ \\
+Additional mixed seeds at distance three & 21 representatives & $\red$ in $\le24$ \\\bottomrule\end{tabularx}
+\end{table}
+
+The first line uses Byun's six endpoint inventories \cite[\S4.3]{byun}. For $d\le9$ this gives $d+7+16\le32$ to $\red$. If $d=10$, take six turns of a shortest ten-turn centre path. The resulting row has distance four. A ten-turn entrance word there, followed by at most 16 stage turns, suffices. For the other matchings, both alternative axes are tested on the same 24 slots for each of their $35^2$ actual split pairs. There remain 9,994 triples (fixed row and matching, with the two other splits specified). For each there is an eleven-turn entrance and a stage word of at most 15 turns. At a fixed entrance the relative wing permutation is invariant under relabelling the edge pairs. The centre rank identifies complementary halves on two axes, leaving a polarity and a parity bit to check. When the entrance changes, the verifier follows the same lift through both candidate words, ranging over $3!\,2^3$ colour frames and both parity choices. There are 9,947 triples solved at the preferred entrance and 47 using an alternative. The 31,842 distinct stage-coordinate words replay to $(0,0)$. This proves the second line and the $6+26=32$ bound. It is here that a uniform sixteen-turn entrance assertion would lose part of the proof.
+
+For $D_i=12$ or one of the listed detours with $D_i=11$, split a word at distance three. Use the 406 representatives of that shell and their 14,568 physical images. A suffix search gives valid cuts, which are pulled back by Lemma~\ref{lem:pull}. The two initial computations used 27,742,951 and 72,870,000 prefixes respectively. A matching missed by all words must retain all 1,024 legal cuts. Simultaneously switching two selected endpoints gives another legal cut of that matching. The support filter deletes a cut when no candidate assignment of the required distinct mates admits those switches. Every transversal of a genuinely missed matching survives every round. In each row fewer than 1,024 cuts remain after filtering. This suffices for both families. It leaves only the case $D_0=D_1=D_2=11$ after the $d\le10$ branch.
+To group that case, let $r$ be the distance to alignment of the three eight-slot supports on opposite face pairs with even wing parity, forgetting their internal colours. For any one support this is the minimum of its 35 \emph{virtual} split distances. Indeed, alignment is necessary at a target, and a permissible endpoint split pulls back through any alignment word to one of the 35 virtual starts. At an aligned endpoint there are $3\cdot35$ fixed-axis splits. Seven-turn searches on their ten spatial representatives give eight empty missing-matching sets and two sets of sizes 1 and 1,017. Transport these to the same physical slots and take the union over all splits separately for each axis. Each union has size 5,208 and their triple intersection is empty. Hence for every matching an axis exists on which every possible actual split has a seven-turn entrance. It follows that $r\le9$ also gives reduction within 32.
+
+The seed propagation uses the same lifting argument. A row known to reach $\red$ in $b$ gives cost $b+1$ at any neighbour. Each round reads the previous round's labels. A seed known to reach $\E$ in $a$ has reduction cost $a+16$. Among the 406 third-shell representatives, 123 have a uniform eight-turn entrance. On the fourth shell 1,891 of 4,421 have a uniform nine-turn entrance (1,052 inherited and 839 by direct search). Of 21 further third-shell rows examined across axes, 12 admit the eight-turn budget, and nine leave 1,136 matching and split triples. The latter use nine entrance turns and at most 15 stage turns, checked with 39 entrance words and 4,544 stage words. All 21 can thus be propagated with reduction cost 24. Explicit terminal rows and other proven short rows are combined with the weighted flags by union. Of 860,329,718 fixed-axis classes at distance eleven, the weighted computation already marks 852,631,885 at reduction cost 32.
+
+\begin{comp}[Initial residual census]\label{comp:first}
+After these tests every layout still requiring a certificate lies in one of 441,326 spatial orbits of support partitions with parity, comprising 2,654,588,492 layouts. Of these layouts, 680,742,604 have $r=10$ and 1,973,845,888 have $r=11$.
+\end{comp}
+\noindent To reproduce this count, enumerate an eight-slot mask $A$, half of its sixteen-slot complement as $B$ (up to complement), and both parities. Sort the three support masks, choose the lexicographically least spatial image, and give it weight $48/|\mathrm{Stab}|$. For each axis inspect all 35 actual splits and retain the unmarked entries of distance eleven. The orbit weight times the product of the three retained counts counts its remaining layouts. The coarse distance table has maximum 11. The full weighted count before exclusions agrees with \eqref{eq:universe}. The code and intermediate inventories are identified in Section~\ref{sec:check}.
+
+\section{Transporting exceptional matchings}\label{sec:transport}
+A centre flag may certify every matching even when different matchings need different paths. We now use sets of possible exceptions to combine paths that are insufficient individually. At a vertex $y$, let $B(y)$ contain every matching still possibly missing at its assigned budget. Let $e$ go from $x$ to a descending neighbour $y$ in one physical turn followed by a spatial normalisation. Write $g_e$ for the induced permutation of the wing slots, carrying matchings at $x$ into the frame of $y$.
+\begin{lemma}[Predecessor intersection]\label{lem:pred}
+If the budget at $x$ pays for the turn and the budget at each child, a valid exceptional superset at $x$ is
+\[
+ B_{\mathrm{direct}}(x)\ \cap\!\!\bigcap_{e:x\to y}g_e^{-1} B(y).
+\]
+An unknown set can be replaced by the universe of matchings. A single child bound $|B(y)|\le u$ gives the same cardinality bound at $x$.
+\end{lemma}
+\begin{proof}
+Outside the direct set a certified word already exists. Outside a pullback, the chosen turn sends that very matching to one for which a continuation exists. The spatial normalisation conjugates the continuation back to the physical frame. The action on matchings is bijective, giving the cardinality assertion.
+\end{proof}
+
+Choosing an axis with the fewest original open splits gives 946,604 row occurrences or 946,217 distinct rows. A directed graph of descending physical routes contains 58,226,702 labelled edges. At depth three we use eight-turn suffixes, at depth four nine-turn suffixes, and at depth five selected ten-turn word families. Starting at depth eleven leaves eight turns after a descent to depth three and nine after a descent to depth four. We keep explicit exception sets when small. An enumeration stopped at its 257th exception is marked unknown. An empty list is accepted only after exhausting the relevant search. The depth-eleven intersection proves 646,911 distinct rows have empty exception sets and enumerates finite nonempty lists for a further 84,908. Other-axis cardinality bounds and direct words can certify additional rows. For positive coverage of a full row only the value zero is used. One optional size bound follows by summing $(X-t)(X-t-1)\ge0$ over matchings hit by $X>0$ cuts, using the first two incidence moments and integer $t$; the computation stores these bounds separately from complete exception lists.
+
+For a partition in Computation~\ref{comp:first}, let $U_i$ be the set of splits of axis $i$ whose row is still open after these operations. Every layout left to check belongs to $U_0\times U_1\times U_2$. The wing matching is shared by the three axes. No independence of their wing tests is assumed.
+\begin{lemma}[Choice of a single axis]\label{lem:axis}
+If every row for every split of one $U_i$ is certified for all matchings and compatible completions, all remaining layouts in that partition are certified.
+\end{lemma}
+\begin{proof}
+A remaining physical start has a definite split on the chosen axis and projects to its row. Its other two splits are among that row's allowed completions. If some $U_i$ is empty, the previous certificates already cover the partition.
+\end{proof}
+
+\begin{table}[htbp]\centering\small
+\caption{Last residual inventory. Layouts include spatial orbit weights. Row occurrences are counted once per partition orbit before identifying equal rows.}\label{tab:census}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Coarse distance $r$ & Partition orbits & Row occurrences & Layouts \\\midrule
+10 & 78,007 & 105,218 & 78,077,664 \\
+11 & 57,563 & 118,473 & 260,422,200 \\\midrule
+Total & 135,570 & 223,691 & 338,499,864 \\\bottomrule\end{tabular}
+\end{table}
+
+Taking an axis with least $|U_i|$ gives Table~\ref{tab:census}. Quotienting the chosen occurrences by simultaneous centre and wing symmetries leaves 223,593 rows. Two enumerations verify the choice. The first reads the indexed predecessor bounds. The second starts at each of the 441,326 physical support representatives, deposits the 35 splits on each support, recomputes dense identifiers and checks the row's distance, parity and coverage flag. It compares the actual mask tuple for each chosen identifier against the tuple used in the word archive. Matching only the number of rows would not establish this correspondence.
+
+\section{A certificate for every remaining row}\label{sec:final}
+For a shell-three representative $z$, let $S_t(z)$ contain the cuts having a physical continuation of length at most $t$ to a joint target. A backward search from the 18 targets stores (row, cut) pairs with their distances. Enumerating a short forward word and meeting at a common row transports the target cut back to $z$. In the forward half only the order of commuting coaxial families and repeated turns of the same family are normalised. If a prefix $w$ from a required row ends at $s(z)$ for a spatial map $s$, the certified cuts at its start include
+\begin{equation}\label{eq:pullcuts}
+   w^{-1}s\bigl(S_{\min(t,\,16-|w|)}(z)\bigr).
+\end{equation}
+The verifier reconstructs these tables, applies the prefix one turn at a time, checks the physical endpoint and budget, and takes the union $K$ of \eqref{eq:pullcuts} over the archived prefixes. Any subset of valid prefixes suffices if $K$ passes the following test.
+
+\begin{lemma}[Exact matching test]\label{lem:tree}
+There is an exhaustive recursion which, given $K$ and $p$, decides whether any perfect matching misses all the cuts in $K$ of sign $p$.
+\end{lemma}
+\begin{proof}
+Use Boolean arrays $F_0,F_1$ on oriented subsets. At the root, $F_p$ contains every balanced mask whose complementary class lies outside $K$. The other plane contains every balanced mask. With $2n$ slots left let $x=2n-1$ and branch on each mate $j<x$ in the increasing slot order. For a subset $h$ on the remaining slots, lift its indices back and append either $x$ or $j$, obtaining $h_x,h_j$. To miss every orientation both lifts must pass. Set
+\begin{equation}\label{eq:tree}
+ F'_q(h)=F_{q\oplus e}(h_x)\ \wedge\ F_{q\oplus e\oplus1}(h_j),\qquad e=(n+j)\bmod 2 .
+\end{equation}
+To derive the sign, put the removed pair last in each half. The list (remaining slots in order, $x,j$) has parity $j+1$ modulo two. The endpoint selected from the removed pair crosses $n-1$ unselected old endpoints. Choosing its mate instead adds one transposition. This proves \eqref{eq:tree}. Each matching determines one mate at every level and hence one leaf. At a leaf only $F_0(\varnothing)$ is read. Induction on the number of remaining pairs now proves the assertion. With $m>0$ pairs left, a surviving matching needs $2^{m-1}$ oriented masks of each sign. A plane of smaller size can be pruned. Likewise fewer than 1,024 missing complementary classes at the root rule out an uncovered matching.
+\end{proof}
+
+\begin{comp}[Final physical replay]\label{comp:last}
+For every row in Table~\ref{tab:census}, the recursion of Lemma~\ref{lem:tree} returns no missed matching. The archive divides the distinct rows into the following two families.
+\end{comp}
+\begin{center}\small\begin{tabular}{@{}lrrrr@{}}\toprule
+Family & Suffix cap & Rows & Physical prefixes & Failed rows \\\midrule
+\code{short16} & 7 & 20,000 & 3,290,759 & 0 \\
+\code{long16} & 8 & 203,593 & 209,023,339 & 0 \\\midrule
+Total & & 223,593 & 212,314,098 & 0 \\\bottomrule\end{tabular}\end{center}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Take a legal position and its actual supports, splits, wing parity and matching. The earlier certificates already give a word of length at most 32 to $\red$, or the position projects to one of the rows in Computation~\ref{comp:last} by Lemma~\ref{lem:axis}. In the latter case its matching meets $K$ in a legal cut. Lemma~\ref{lem:pull} and \eqref{eq:pullcuts} give a word of length at most 16 to $\E$, followed by at most 16 to $\red$. Both alternatives leave at most 20 outer turns to solve the cube. This gives $32+20=52$ for every start.
+\end{proof}
+
+\section{Reproducibility and scope}\label{sec:check}
+The physical coordinates of row 3,518,962 are $(A,B,C,p)=(329479,4884592,66563,0)$. The following sixteen-turn word carries the cut $H=16573450$ to entry
+\[
+ (11,14,20,21,11,19,17,22,\;18,8,14,23,6,25,2,15).
+\]
+Numbering starts at zero. The families in increasing order are $U,R,F,D,L,B$ followed by $Uw,Rw,Fw,Dw,Lw,Bw$, with clockwise quarter turn, half turn and inverse quarter turn in each family. Keeping the original side of every mask gives $(65280,255,13056,15728895)$ for the three centre masks and the final wing cut. The word has even wing permutation. The Lean statement \code{CoarseFrontier.final_row_cut} checks these four images and the length. The matching certificate supplies the other cuts needed on the same row.
+
+\begin{table}[htbp]\centering\small
+\caption{Map from proof obligations to files in the accompanying archive. The Python entry points call the C++ kernels used by the expensive checks.}\label{tab:files}
+\begin{tabularx}{\linewidth}{@{}p{.34\linewidth}>{\raggedright\arraybackslash}X@{}}\toprule
+Proof obligation & Verifier or input \\\midrule
+Exact enhanced centre distances & \code{data/phase1_distance_check.json} and the phase-1 table \cite{phase1} \\
+Terminal rows and mixed words & \code{entrance_shells.py}, \code{terminal_layers.py}, \code{stage_rescue.py}, \code{coarse_rescue.py} \\
+Initial partitions and predecessors & \code{coarse_frontier.py}, \code{src/remaining_rows.cpp}, \code{residual_paths.py} \\
+Required physical rows & \code{partition_cover.py --census}, \code{src/partition_cover.cpp} \\
+Pullbacks and matching recursion & \code{src/return_meet.cpp}, \code{src/path_cuts.cpp}, \code{src/signed_eliminate.hpp} \\
+Composition on physical words & \code{formal/CubeBounds.lean}, \code{formal/CoarseFrontier.lean} \\\bottomrule\end{tabularx}\end{table}
+
+The archive contains the row records, physical prefixes and census inputs. Its replication guide lists the producers and their checksums. The sample and full replays both reconstruct the suffix tables. The former tests one complete row per family, the latter every final row. Reversing the 24 slots gives a second traversal order with even permutation sign. A small oracle compares the recursion with explicit orientation enumeration for two to five pairs and both parities. The archived audit records the previous replay and its suffix digests.
+
+In Lean 4.8.0, \code{CubeBounds.cover_by_remaining_rows} composes four explicit hypotheses. Every start is covered or projects to a required row, every such lift reaches entry within budget, entry reduces in 16, and reduction finishes in 20. The kernel also checks predecessor transport implications and particular words. The large centre and wing computations, the identification of the physical reduction coordinates, and the imported distance results remain part of the computer-assisted proof. Replication recorded here is local. Independent third-party verification is pending.
+
+The exact value of $G_4$ remains open. Counting three-cube residuals over bounded reductions gives certified proportions of at least $94.265728\%$, $54.965833\%$ and $22.422151\%$ for 51, 50 and 49 turns respectively (rounded down, \code{results/shorter_wave.json}). If any $D_i=12$, the \code{far15} certificate gives a 15-turn entrance on all 17,470 such rows. If all three $D_i=12$, the 268,528 layouts yield 5,599 triples of row identifiers. A set of 555 rows meets every triple and gives a 14-turn entrance, hence a 50-turn solution. See \code{joint_far.py} and \code{formal/FarRowCover.lean}. A global 51 would also have to cover every remaining start that uses the full 32-turn reduction and a 20-turn finish.
+
+\begin{thebibliography}{3}\small
+\bibitem{byun} JiwonByun. \emph{The $4\times4\times4$ Cube Can Be Solved in 53 Outer Block Turns}. Preprint and verification archives, version 1.1, 15 November 2026. \href{https://doi.org/10.5281/zenodo.24245952}{doi:10.5281/zenodo.24245952}.
+\bibitem{cube20} T. Rokicki, H. Kociemba, M. Davidson and J. Dethridge. The diameter of the Rubik's Cube group is twenty. \emph{SIAM Journal on Discrete Mathematics} \textbf{27} (2013), 1082--1105. \href{https://doi.org/10.1137/120867366}{doi:10.1137/120867366}.
+\bibitem{phase1} V. Kuznetsov (AnanasClassic). \emph{4x4x4 OBTM Upper-Bound Research}. Enhanced phase-1 distance table and independent exhaustive checker, July 2026. \href{https://github.com/AnanasClassic/4x4x4-obtm-54-research/releases/tag/proof-artifacts-v1}{Release \code{proof-artifacts-v1}}, source revision \href{https://github.com/AnanasClassic/4x4x4-obtm-54-research/tree/41a96fab5124ff66ad1d1c800e11fcd2d322b424}{\code{41a96fab5124}}.
+\end{thebibliography}

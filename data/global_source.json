@@ -1,0 +1,254 @@
+{
+  "version_doi": "10.5281/zenodo.24245952",
+  "archive_sha256": "ac1e6db92c7c119808ca92e02ddedade1ea53a111e0246591ce4be776fa9e241",
+  "layers": [
+    {
+      "d": 0,
+      "cells": 1,
+      "raw": 1
+    },
+    {
+      "d": 1,
+      "cells": 2,
+      "raw": 3
+    },
+    {
+      "d": 2,
+      "cells": 11,
+      "raw": 34
+    },
+    {
+      "d": 3,
+      "cells": 85,
+      "raw": 356
+    },
+    {
+      "d": 4,
+      "cells": 547,
+      "raw": 3568
+    },
+    {
+      "d": 5,
+      "cells": 3757,
+      "raw": 34223
+    },
+    {
+      "d": 6,
+      "cells": 29154,
+      "raw": 331445
+    },
+    {
+      "d": 7,
+      "cells": 249155,
+      "raw": 3279289
+    },
+    {
+      "d": 8,
+      "cells": 2287529,
+      "raw": 32869934
+    },
+    {
+      "d": 9,
+      "cells": 21385620,
+      "raw": 322793264
+    },
+    {
+      "d": 10,
+      "cells": 197829833,
+      "raw": 3071165269
+    },
+    {
+      "d": 11,
+      "cells": 1788075646,
+      "raw": 28175871844
+    },
+    {
+      "d": 12,
+      "cells": 14489430468,
+      "raw": 230035097211
+    },
+    {
+      "d": 13,
+      "cells": 86675095891,
+      "raw": 1381997542963
+    },
+    {
+      "d": 14,
+      "cells": 242701855493,
+      "raw": 3877591153596
+    },
+    {
+      "d": 15,
+      "cells": 94978862660,
+      "raw": 1518183963004
+    },
+    {
+      "d": 16,
+      "cells": 119610148,
+      "raw": 1909413996
+    }
+  ],
+  "sample_routes": [
+    {
+      "e": 3613436,
+      "c": 18179,
+      "source_depth": 16,
+      "cell_id_if_reported": 54673786979,
+      "word": "U F' U2 Rw2 U D' F Rw2 B' U Rw2 B' R2 D Rw2 Fw2"
+    },
+    {
+      "e": 26762695,
+      "c": 16767,
+      "source_depth": 16,
+      "cell_id_if_reported": 219078379767,
+      "word": "U R2 B D' B2 Uw2 Rw2 F2 B U' Uw2 B2 Fw2 L2 D Fw2"
+    },
+    {
+      "e": 23396470,
+      "c": 25583,
+      "source_depth": 16,
+      "cell_id_if_reported": 160253868983,
+      "word": "U R2 B2 R2 F2 D Rw2 B' Fw2 Rw2 U2 R2 B' D Uw2 Fw2"
+    },
+    {
+      "e": 28018059,
+      "c": 11497,
+      "source_depth": 16,
+      "cell_id_if_reported": 234944378497,
+      "word": "U R2 D' B Uw2 Rw2 U' L2 Rw2 B U' Rw2 B2 U2 B' Uw2"
+    },
+    {
+      "e": 28095718,
+      "c": 12431,
+      "source_depth": 16,
+      "cell_id_if_reported": 236870902631,
+      "word": "U R2 U2 F2 Uw2 Fw2 U F U B2 Rw2 F' U' Rw2 F2 Uw2"
+    },
+    {
+      "e": 30408302,
+      "c": 28920,
+      "source_depth": 16,
+      "cell_id_if_reported": 267134779320,
+      "word": "U R2 F' Rw2 U' Uw2 F2 Rw2 B2 Fw2 U2 F' Uw2 L2 D Fw2"
+    },
+    {
+      "e": 31482284,
+      "c": 718,
+      "source_depth": 16,
+      "cell_id_if_reported": 275052847318,
+      "word": "U R2 F Fw2 Uw2 Rw2 B2 D B' D Rw2 Fw2 D' B' U' Rw2"
+    },
+    {
+      "e": 32235195,
+      "c": 20417,
+      "source_depth": 16,
+      "cell_id_if_reported": 284317189217,
+      "word": "U R2 B' L2 Fw2 U' B2 Rw2 D2 B D Uw2 Rw2 B' D Rw2"
+    },
+    {
+      "e": 45977003,
+      "c": 13609,
+      "source_depth": 16,
+      "cell_id_if_reported": 327730398409,
+      "word": "U R2 U' Rw2 U F B2 Rw2 B' Rw2 D' Rw2 U2 D' F Rw2"
+    },
+    {
+      "e": 30042976,
+      "c": 24259,
+      "source_depth": 16,
+      "cell_id_if_reported": 261599636659,
+      "word": "U Rw2 Fw2 D2 Uw2 L2 U F U B2 Fw2 Rw2 B' Rw2 U' Rw2"
+    },
+    {
+      "e": 35519150,
+      "c": 8929,
+      "source_depth": 16,
+      "cell_id_if_reported": 304107640729,
+      "word": "U R2 F' Uw2 F' B' U' Fw2 U2 F' U' Rw2 D F' Rw2 Uw2"
+    },
+    {
+      "e": 48066073,
+      "c": 6937,
+      "source_depth": 16,
+      "cell_id_if_reported": 352903612537,
+      "word": "U F2 Fw2 D' B' L2 Uw2 L2 Fw2 Uw2 Rw2 D' B U' Fw2 Uw2"
+    },
+    {
+      "e": 48711281,
+      "c": 2776,
+      "source_depth": 16,
+      "cell_id_if_reported": 359225666776,
+      "word": "U R2 U2 R2 Fw2 U' B' U Uw2 Rw2 B' Rw2 D B' Rw2 Uw2"
+    },
+    {
+      "e": 50361708,
+      "c": 22098,
+      "source_depth": 16,
+      "cell_id_if_reported": 367848588498,
+      "word": "U F U2 Fw2 L2 D2 Uw2 B Rw2 Uw2 F2 D Rw2 B' D' Rw2"
+    },
+    {
+      "e": 30553502,
+      "c": 6220,
+      "source_depth": 16,
+      "cell_id_if_reported": 269057428420,
+      "word": "U F B' Uw2 B2 Fw2 Rw2 D' F' L2 Rw2 U Rw2 F' D Fw2"
+    },
+    {
+      "e": 48165403,
+      "c": 9138,
+      "source_depth": 16,
+      "cell_id_if_reported": 353707528338,
+      "word": "U R2 U' Rw2 F L2 Fw2 D' F' Rw2 Uw2 F' D' L2 Uw2 Fw2"
+    },
+    {
+      "e": 87933094,
+      "c": 20231,
+      "source_depth": 16,
+      "cell_id_if_reported": 379350866231,
+      "word": "U F R2 U' F U2 D2 Fw2 L2 D' Rw2 Uw2 F' U Fw2 Rw2"
+    },
+    {
+      "e": 48925718,
+      "c": 8246,
+      "source_depth": 16,
+      "cell_id_if_reported": 361231898846,
+      "word": "U F2 D' Fw2 U' R2 D2 Uw2 F' Uw2 B U' Uw2 B2 Uw2 Rw2"
+    },
+    {
+      "e": 155166980,
+      "c": 13078,
+      "source_depth": 15,
+      "cell_id_if_reported": null,
+      "word": "U Rw2 U' D F' Uw2 B' Uw2 L2 D' Uw2 L2 Rw2 B' Uw2"
+    },
+    {
+      "e": 212026628,
+      "c": 3454,
+      "source_depth": 15,
+      "cell_id_if_reported": null,
+      "word": "U' B U B2 Rw2 Fw2 U2 D L2 Rw2 B L2 Rw2 Uw2 Fw2"
+    },
+    {
+      "e": 89746602,
+      "c": 17683,
+      "source_depth": 15,
+      "cell_id_if_reported": null,
+      "word": "F2 U L2 Rw2 D' Fw2 U' D2 F Rw2 D F2 B' Rw2 Uw2"
+    },
+    {
+      "e": 89716713,
+      "c": 7156,
+      "source_depth": 16,
+      "cell_id_if_reported": 387182131156,
+      "word": "U R2 F' Rw2 F Rw2 F U Fw2 U L2 Uw2 Fw2 L2 U Fw2"
+    },
+    {
+      "e": 92522193,
+      "c": 18099,
+      "source_depth": 16,
+      "cell_id_if_reported": 414450289299,
+      "word": "U R2 L2 B' Fw2 U D' Uw2 F' D Rw2 D F D2 Fw2 Rw2"
+    }
+  ]
+}

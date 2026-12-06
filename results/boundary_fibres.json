@@ -1,0 +1,104 @@
+{
+  "metric": "OBTM",
+  "completely_covered_quotient_layers_at_19": [
+    1,
+    4,
+    50
+  ],
+  "subgroup_order": 19508428800,
+  "total_right_cosets": 2217093120,
+  "representatives": {
+    "R": {
+      "budget": 19,
+      "base_covered": 19508428800,
+      "extra_paths": 0,
+      "open_in_representative": 0,
+      "orbit_cosets": 4,
+      "uniform": true
+    },
+    "F R": {
+      "budget": 19,
+      "base_covered": 19508428774,
+      "extra_paths": 26,
+      "open_in_representative": 0,
+      "orbit_cosets": 16,
+      "uniform": true
+    },
+    "L' R'": {
+      "budget": 19,
+      "base_covered": 19508428800,
+      "extra_paths": 0,
+      "open_in_representative": 0,
+      "orbit_cosets": 2,
+      "uniform": true
+    },
+    "R' F2": {
+      "budget": 19,
+      "base_covered": 19508428800,
+      "extra_paths": 0,
+      "open_in_representative": 0,
+      "orbit_cosets": 8,
+      "uniform": true
+    },
+    "R' U": {
+      "budget": 19,
+      "base_covered": 19508428800,
+      "extra_paths": 0,
+      "open_in_representative": 0,
+      "orbit_cosets": 16,
+      "uniform": true
+    },
+    "R' U2": {
+      "budget": 19,
+      "base_covered": 19508428796,
+      "extra_paths": 4,
+      "open_in_representative": 0,
+      "orbit_cosets": 8,
+      "uniform": true
+    },
+    "U2 U2": {
+      "budget": 18,
+      "base_covered": 19508427448,
+      "extra_paths": 1352,
+      "open_in_representative": 0,
+      "orbit_cosets": 1,
+      "uniform": true
+    },
+    "F U F": {
+      "budget": 19,
+      "base_covered": 19508428705,
+      "extra_paths": 95,
+      "open_in_representative": 0,
+      "orbit_cosets": 16,
+      "uniform": true
+    },
+    "R U F R": {
+      "budget": 20,
+      "base_covered": 19508428533,
+      "extra_paths": 267,
+      "open_in_representative": 0,
+      "orbit_cosets": 16,
+      "uniform": true
+    },
+    "R L U2 F U' D F2 R2 B2 L U2 F' B' U R2 D F2 U R2 U": {
+      "budget": 20,
+      "base_covered": 19508391085,
+      "extra_paths": 5500,
+      "open_in_representative": 32215,
+      "orbit_cosets": 1,
+      "uniform": false
+    }
+  },
+  "complete_distinct_blocks_by_boundary_budget": {
+    "18": 1,
+    "19": 71,
+    "20": 87
+  },
+  "states_in_complete_blocks": {
+    "18": 19508428800,
+    "19": 1385098444800,
+    "20": 1697233305600
+  },
+  "global_52": "OPEN",
+  "global_51": "OPEN"
+}

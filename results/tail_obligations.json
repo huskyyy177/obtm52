@@ -1,0 +1,63 @@
+{
+  "49": {
+    "whole_cube_unsolved_by_certificate_at_most": 5741689258976929520681741389118400908365944840,
+    "cost_depth_obligations": [
+      {
+        "uniform_reduction_cost": 30,
+        "unresolved_HTM_depths": [
+          20
+        ],
+        "starts_at_most": 5519245672701737712262872583303828173691304376
+      },
+      {
+        "uniform_reduction_cost": 31,
+        "unresolved_HTM_depths": [
+          19,
+          20
+        ],
+        "starts_at_most": 3525091868660121359062073765424383508975093696
+      },
+      {
+        "uniform_reduction_cost": 32,
+        "unresolved_HTM_depths": [
+          18,
+          19,
+          20
+        ],
+        "starts_at_most": 454823719561923809803257988657670980415508000
+      }
+    ]
+  },
+  "50": {
+    "whole_cube_unsolved_by_certificate_at_most": 3333067275311238123216234221518794416550750432,
+    "cost_depth_obligations": [
+      {
+        "uniform_reduction_cost": 31,
+        "unresolved_HTM_depths": [
+          20
+        ],
+        "starts_at_most": 3304773626868863774059117315588984155193898832
+      },
+      {
+        "uniform_reduction_cost": 32,
+        "unresolved_HTM_depths": [
+          19,
+          20
+        ],
+        "starts_at_most": 452698375077989586387345632678497599522062400
+      }
+    ]
+  },
+  "51": {
+    "whole_cube_unsolved_by_certificate_at_most": 424404726635615237230228726748687338165210800,
+    "cost_depth_obligations": [
+      {
+        "uniform_reduction_cost": 32,
+        "unresolved_HTM_depths": [
+          20
+        ],
+        "starts_at_most": 424404726635615237230228726748687338165210800
+      }
+    ]
+  }
+}

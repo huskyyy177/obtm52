@@ -1,0 +1,101 @@
+{
+  "metric": "OBTM; whole-cube rotations free",
+  "published_bound_used": 53,
+  "source_version_doi": "10.5281/zenodo.24245952",
+  "local_recomputed_full_stage3_bfs": false,
+  "legal_three_cube_states_in_one_boundary_family": 43252003274489856000,
+  "upstream_routes_replayed_with_identity_and_superflip": {
+    "15": 3,
+    "16": 20
+  },
+  "targets": {
+    "53": {
+      "target": 53,
+      "sufficient_uniform_boundary_bound": 21,
+      "unresolved_stage3_layers_before_boundary_test": [],
+      "boundary_prefix_test": {
+        "boundary_budget": 21,
+        "prefix_depth": 5,
+        "branches": [],
+        "all_proved_by_prefix_test": true
+      },
+      "global_status": "SUPPORTED_USING_PUBLISHED_INPUTS"
+    },
+    "52": {
+      "target": 52,
+      "sufficient_uniform_boundary_bound": 20,
+      "unresolved_stage3_layers_before_boundary_test": [
+        {
+          "stage3_distance": 16,
+          "allowed_outer_tail": 19,
+          "saving_needed": 1,
+          "cells": 119610148,
+          "raw_coords": 1909413996
+        }
+      ],
+      "boundary_prefix_test": {
+        "boundary_budget": 20,
+        "prefix_depth": 5,
+        "branches": [
+          {
+            "residual_htm_distance": 20,
+            "prefix_length": 5,
+            "allowed_return_cost": 5,
+            "prefix_states": 574908,
+            "covered": 264,
+            "unresolved": 574644,
+            "first_unresolved": "U R U R U"
+          }
+        ],
+        "all_proved_by_prefix_test": false
+      },
+      "global_status": "UNPROVED"
+    },
+    "51": {
+      "target": 51,
+      "sufficient_uniform_boundary_bound": 19,
+      "unresolved_stage3_layers_before_boundary_test": [
+        {
+          "stage3_distance": 15,
+          "allowed_outer_tail": 19,
+          "saving_needed": 1,
+          "cells": 94978862660,
+          "raw_coords": 1518183963004
+        },
+        {
+          "stage3_distance": 16,
+          "allowed_outer_tail": 18,
+          "saving_needed": 2,
+          "cells": 119610148,
+          "raw_coords": 1909413996
+        }
+      ],
+      "boundary_prefix_test": {
+        "boundary_budget": 19,
+        "prefix_depth": 5,
+        "branches": [
+          {
+            "residual_htm_distance": 19,
+            "prefix_length": 5,
+            "allowed_return_cost": 5,
+            "prefix_states": 574908,
+            "covered": 264,
+            "unresolved": 574644,
+            "first_unresolved": "U R U R U"
+          },
+          {
+            "residual_htm_distance": 20,
+            "prefix_length": 5,
+            "allowed_return_cost": 4,
+            "prefix_states": 574908,
+            "covered": 24,
+            "unresolved": 574884,
+            "first_unresolved": "U R U R U"
+          }
+        ],
+        "all_proved_by_prefix_test": false
+      },
+      "global_status": "UNPROVED"
+    }
+  }
+}

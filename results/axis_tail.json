@@ -1,0 +1,17 @@
+{
+  "metric": "OBTM",
+  "stage": "enhanced phase 1, any of three opposite color pairs",
+  "a_orbits": 15582,
+  "dense_orbits": 6902491710,
+  "l12_orbits": 17470,
+  "l12_raw": 835104,
+  "partition_parity_keys_touching_l12": 593308,
+  "partition_parity_keys_with_three_hard_axes": 19744,
+  "unlabelled_split_triples_with_parity": 135277939046250,
+  "exactly_k_axes_at_12": [
+    135276929603402,
+    996151824,
+    13022496,
+    268528
+  ]
+}

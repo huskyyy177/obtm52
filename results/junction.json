@@ -1,0 +1,50 @@
+{
+  "metric": "OBTM",
+  "external_global_baseline": 53,
+  "global_52": "OPEN",
+  "global_51": "OPEN",
+  "exact_stage_depth16_coordinates_in_search": 32,
+  "half_turn_pairs_replayed": 5,
+  "physically_replayed_fibre_identities": 22,
+  "by_route_global_budget": {
+    "predecessor/50": 1,
+    "predecessor/51": 2,
+    "quarter_entry/51": 18,
+    "weighted_entry/52": 1
+  },
+  "global_fixed_frame_one_step_domain": {
+    "fixed_frame_total_raw_coordinates": 7041323520000,
+    "qualifying_centres": 4900,
+    "right_or_left_individually": 2370816000,
+    "both_faces": 33868800,
+    "either_face": 4707763200,
+    "other_coordinates": 7036615756800
+  },
+  "quarter_entry_experiment": {
+    "L16_cells_total_external": 119610148,
+    "published_prefix_cells": 1559689,
+    "last_prefix_cell": 38083742676,
+    "all_R_axis_uniform_in_candidate_frame": 359323,
+    "R_seam_invariant": 711,
+    "L_seam_invariant": 365,
+    "sign_queries": 2152,
+    "tail_budgets": [
+      13,
+      14
+    ],
+    "eligible_either_face": 1049,
+    "eligible_both_faces": 27,
+    "qualifying_signs_by_total_budget": {
+      "14": 28,
+      "15": 625
+    },
+    "distinct_inputs_by_total_budget": {
+      "14": 18,
+      "15": 375
+    },
+    "no_such_word_by_total_budget": {
+      "14": 1559671,
+      "15": 1559314
+    }
+  }
+}

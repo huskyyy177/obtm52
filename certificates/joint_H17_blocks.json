@@ -1,0 +1,276 @@
+{
+  "H_exception_sha256": "93e7c32cf9ef67460a7b05a316ca08a986efb4f27b1acef4992cae8265066759",
+  "word_list_sha256": "37eca9f4870559a8fff76977e5684db9804d9b23ab9f0d478c04478b8d3c32fc",
+  "blocks": [
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 0,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 1,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 2,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 3,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 4,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 5,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 6,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 7,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 8,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 9,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 10,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        28018059,
+        11497
+      ],
+      "source": 11,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        155166980,
+        13078
+      ],
+      "source": 0,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        155166980,
+        13078
+      ],
+      "source": 1,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        155166980,
+        13078
+      ],
+      "source": 2,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        155166980,
+        13078
+      ],
+      "source": 3,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        155166980,
+        13078
+      ],
+      "source": 4,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        155166980,
+        13078
+      ],
+      "source": 5,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        212026628,
+        3454
+      ],
+      "source": 2,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        212026628,
+        3454
+      ],
+      "source": 7,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        212026628,
+        3454
+      ],
+      "source": 8,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        212026628,
+        3454
+      ],
+      "source": 9,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        212026628,
+        3454
+      ],
+      "source": 10,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        212026628,
+        3454
+      ],
+      "source": 11,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        89746602,
+        17683
+      ],
+      "source": 0,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        89746602,
+        17683
+      ],
+      "source": 1,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        89746602,
+        17683
+      ],
+      "source": 2,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        89746602,
+        17683
+      ],
+      "source": 3,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        89746602,
+        17683
+      ],
+      "source": 4,
+      "witnesses": 264,
+      "open": 0
+    },
+    {
+      "coord": [
+        89746602,
+        17683
+      ],
+      "source": 5,
+      "witnesses": 264,
+      "open": 0
+    }
+  ]
+}

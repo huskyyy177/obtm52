@@ -1,0 +1,9 @@
+{
+  "blocks_attempted": 30,
+  "full_by_phase_distance": {
+    "15": 18,
+    "16": 12
+  },
+  "witnesses": 7920,
+  "open_exceptions": 0
+}

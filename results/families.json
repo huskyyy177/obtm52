@@ -1,0 +1,315 @@
+[
+  {
+    "id": "r0_a0_s7",
+    "row": 0,
+    "distinguished_axis": 0,
+    "split_rank": 7,
+    "axes": [
+      67343,
+      979008,
+      15730864
+    ],
+    "four_center_halves": [
+      525,
+      307200,
+      2099360
+    ],
+    "initial_wing_parity": 1,
+    "words_per_axis": [
+      4024,
+      0,
+      0
+    ],
+    "distinct_code_transfer_pairs": 3986,
+    "p1_distance": 12,
+    "p2_max": 4,
+    "words_sha256": "8cd86e9a9cb6ca0fa9e3f9bbfcd79bdeb95ef514c874b1e7f14f4dab7c59fe38",
+    "coverage": {
+      "signatures": 3986,
+      "balanced_cuts_mod_complement": 1352078,
+      "covered_cuts": 1068583,
+      "support_depth": 3,
+      "residual_by_round": [
+        283495,
+        494
+      ],
+      "legal_cuts_per_matching": 1024,
+      "all_matchings_certified": true
+    }
+  },
+  {
+    "id": "r5_a0_s21",
+    "row": 5,
+    "distinguished_axis": 0,
+    "split_rank": 21,
+    "axes": [
+      69173,
+      2773258,
+      13934784
+    ],
+    "four_center_halves": [
+      2580,
+      659712,
+      5505152
+    ],
+    "initial_wing_parity": 0,
+    "words_per_axis": [
+      2748,
+      0,
+      0
+    ],
+    "distinct_code_transfer_pairs": 2724,
+    "p1_distance": 12,
+    "p2_max": 4,
+    "words_sha256": "fb7ad729b4132bdede62f7a611de43fec41d813a9e27e79bf1fae85901aa1dd3",
+    "coverage": {
+      "signatures": 2724,
+      "balanced_cuts_mod_complement": 1352078,
+      "covered_cuts": 939531,
+      "support_depth": 3,
+      "residual_by_round": [
+        412547,
+        3143,
+        0
+      ],
+      "legal_cuts_per_matching": 1024,
+      "all_matchings_certified": true
+    }
+  },
+  {
+    "id": "r18846_a0_s7",
+    "row": 18846,
+    "distinguished_axis": 0,
+    "split_rank": 7,
+    "axes": [
+      3186957,
+      4853296,
+      8736962
+    ],
+    "four_center_halves": [
+      33033,
+      3616,
+      20610
+    ],
+    "initial_wing_parity": 0,
+    "words_per_axis": [
+      1758,
+      0,
+      0
+    ],
+    "distinct_code_transfer_pairs": 1734,
+    "p1_distance": 12,
+    "p2_max": 4,
+    "words_sha256": "6c875f49f789d08bebc8e9e1748e97417b0d5d632f6ff0f3b0c2d55542faca08",
+    "coverage": {
+      "signatures": 1734,
+      "balanced_cuts_mod_complement": 1352078,
+      "covered_cuts": 731628,
+      "support_depth": 4,
+      "residual_by_round": [
+        620450,
+        82779,
+        1
+      ],
+      "legal_cuts_per_matching": 1024,
+      "all_matchings_certified": true
+    }
+  },
+  {
+    "id": "r18846_a0_s9",
+    "row": 18846,
+    "distinguished_axis": 0,
+    "split_rank": 9,
+    "axes": [
+      3186957,
+      4853296,
+      8736962
+    ],
+    "four_center_halves": [
+      40965,
+      3616,
+      20610
+    ],
+    "initial_wing_parity": 0,
+    "words_per_axis": [
+      1792,
+      0,
+      0
+    ],
+    "distinct_code_transfer_pairs": 1786,
+    "p1_distance": 12,
+    "p2_max": 4,
+    "words_sha256": "eaaea04ab59d74b0b16cb580fddc78a2a4db50fb4c76ff9588162fe7a67470f1",
+    "coverage": {
+      "signatures": 1786,
+      "balanced_cuts_mod_complement": 1352078,
+      "covered_cuts": 787415,
+      "support_depth": 4,
+      "residual_by_round": [
+        564663,
+        19692,
+        0
+      ],
+      "legal_cuts_per_matching": 1024,
+      "all_matchings_certified": true
+    }
+  },
+  {
+    "id": "r18846_a0_s27",
+    "row": 18846,
+    "distinguished_axis": 0,
+    "split_rank": 27,
+    "axes": [
+      3186957,
+      4853296,
+      8736962
+    ],
+    "four_center_halves": [
+      1081356,
+      3616,
+      20610
+    ],
+    "initial_wing_parity": 0,
+    "words_per_axis": [
+      1240,
+      0,
+      0
+    ],
+    "distinct_code_transfer_pairs": 1226,
+    "p1_distance": 12,
+    "p2_max": 4,
+    "words_sha256": "e6e65dacbabe9c10138b9cff106806490979f7f2f2c23087fd9832b89ade78b4",
+    "coverage": {
+      "signatures": 1226,
+      "balanced_cuts_mod_complement": 1352078,
+      "covered_cuts": 604893,
+      "support_depth": 4,
+      "residual_by_round": [
+        747185,
+        548405,
+        131853,
+        206
+      ],
+      "legal_cuts_per_matching": 1024,
+      "all_matchings_certified": true
+    }
+  },
+  {
+    "id": "r18846_a0_s29",
+    "row": 18846,
+    "distinguished_axis": 0,
+    "split_rank": 29,
+    "axes": [
+      3186957,
+      4853296,
+      8736962
+    ],
+    "four_center_halves": [
+      1081604,
+      3616,
+      20610
+    ],
+    "initial_wing_parity": 0,
+    "words_per_axis": [
+      1944,
+      0,
+      0
+    ],
+    "distinct_code_transfer_pairs": 1936,
+    "p1_distance": 12,
+    "p2_max": 4,
+    "words_sha256": "f9b54f2a5e8f180988924b71e2190ac1599b71b757d58193cb191a27720f643c",
+    "coverage": {
+      "signatures": 1936,
+      "balanced_cuts_mod_complement": 1352078,
+      "covered_cuts": 783206,
+      "support_depth": 4,
+      "residual_by_round": [
+        568872,
+        20475,
+        0
+      ],
+      "legal_cuts_per_matching": 1024,
+      "all_matchings_certified": true
+    }
+  },
+  {
+    "id": "r18846_a0_s31",
+    "row": 18846,
+    "distinguished_axis": 0,
+    "split_rank": 31,
+    "axes": [
+      3186957,
+      4853296,
+      8736962
+    ],
+    "four_center_halves": [
+      1089537,
+      3616,
+      20610
+    ],
+    "initial_wing_parity": 0,
+    "words_per_axis": [
+      1662,
+      0,
+      0
+    ],
+    "distinct_code_transfer_pairs": 1652,
+    "p1_distance": 12,
+    "p2_max": 4,
+    "words_sha256": "31709ce30961534127d612736a48e3f0de0097d5cca35ad2f6cd69fc4af0e586",
+    "coverage": {
+      "signatures": 1652,
+      "balanced_cuts_mod_complement": 1352078,
+      "covered_cuts": 766263,
+      "support_depth": 4,
+      "residual_by_round": [
+        585815,
+        39249,
+        0
+      ],
+      "legal_cuts_per_matching": 1024,
+      "all_matchings_certified": true
+    }
+  },
+  {
+    "id": "r18846_a0_s34",
+    "row": 18846,
+    "distinguished_axis": 0,
+    "split_rank": 34,
+    "axes": [
+      3186957,
+      4853296,
+      8736962
+    ],
+    "four_center_halves": [
+      1089792,
+      3616,
+      20610
+    ],
+    "initial_wing_parity": 0,
+    "words_per_axis": [
+      1576,
+      0,
+      0
+    ],
+    "distinct_code_transfer_pairs": 1570,
+    "p1_distance": 12,
+    "p2_max": 4,
+    "words_sha256": "07e1ff81b5237060ad87d5343fc2fb5a5e7f69071a4d7890dd1ec0b20e380391",
+    "coverage": {
+      "signatures": 1570,
+      "balanced_cuts_mod_complement": 1352078,
+      "covered_cuts": 668402,
+      "support_depth": 4,
+      "residual_by_round": [
+        683676,
+        276108,
+        3060,
+        0
+      ],
+      "legal_cuts_per_matching": 1024,
+      "all_matchings_certified": true
+    }
+  }
+]

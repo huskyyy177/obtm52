@@ -1,0 +1,22 @@
+import Lake
+open Lake DSL
+package cubeBounds
+lean_lib FarRowCover
+lean_lib CoarseFrontier
+lean_lib TerminalSeed
+lean_lib MatchingCover
+lean_lib CubeGeometry
+lean_lib JunctionEntry
+lean_lib EntranceExample
+lean_lib JunctionDomain
+lean_lib JunctionGeometry
+lean_lib JunctionCertificates
+lean_lib JointRoutes
+lean_lib ShellTransport
+lean_lib ShellReturns
+lean_lib SignedH
+lean_lib JointRouteWords
+lean_lib JointRouteCertificates
+lean_lib BoundaryFibres
+lean_lib CubeExceptions
+@[default_target] lean_lib CubeBounds

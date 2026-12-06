@@ -1,0 +1,9 @@
+{
+  "tail_budget": 17,
+  "bitmap_covered": 19508427016,
+  "positive_paths": 1172,
+  "extra_move_witnesses": 40,
+  "covered": 19508428188,
+  "open": 612,
+  "complete": false
+}
