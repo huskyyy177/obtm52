@@ -1,0 +1,10 @@
+/build/
+__pycache__/
+*.pyc
+/formal/.lake/
+/certificates/partition_cover_words.gz
+/assets/*.zip
+/paper/*/*.aux
+/paper/*/*.log
+/paper/*/*.out
+/paper/*/main.pdf

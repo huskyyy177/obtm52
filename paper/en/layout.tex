@@ -1,0 +1,34 @@
+\usepackage[a4paper,inner=21mm,outer=21mm,top=21mm,bottom=22mm,headheight=15pt,headsep=9mm,footskip=12mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,booktabs,tabularx,array,enumitem,fancyhdr,xcolor,titlesec,hyperref}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=MatchLowercase]
+\setmonofont{lmmono10-regular.otf}[Scale=0.90]
+\definecolor{inkblue}{HTML}{203F58}
+\definecolor{linktone}{HTML}{275771}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=linktone,citecolor=linktone,urlcolor=linktone,bookmarksnumbered=true,pdfdisplaydoctitle=true}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\E}{E_3}
+\newcommand{\red}{\mathcal R}
+\newcommand{\Far}{\mathcal T}
+\newcommand{\dist}{\operatorname{dist}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{inkblue}\runningtitle}\fancyhead[R]{\small OBTM}\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.22pt}
+\titleformat{\section}{\large\bfseries\color{inkblue}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus .6ex minus .3ex}{0.75ex}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titlespacing*{\subsection}{0pt}{1.6ex plus .3ex minus .3ex}{.45ex}
+\newtheoremstyle{result}{.62\baselineskip plus 2pt minus 2pt}{.45\baselineskip plus 2pt minus 2pt}{\normalfont}{}{\bfseries}{.}{.55em}{}
+\theoremstyle{result}
+\setlist{nosep,leftmargin=1.8em,topsep=4pt}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.14}
+\setlength{\parindent}{1.25em}\setlength{\parskip}{1.2pt plus .55pt minus .5pt}
+\setlength{\emergencystretch}{2em}\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\widowpenalty=4000\clubpenalty=4000
+\frenchspacing
+\newcommand{\masthead}[3]{\thispagestyle{plain}\noindent{\color{inkblue}\rule{\linewidth}{.6pt}}\par\vspace{5pt}\noindent{\huge\bfseries #1\par}\vspace{8pt}\noindent #2\hfill{\small #3}\par\vspace{7pt}}
+\newcommand{\abstractrule}{\par\vspace{4pt}\noindent{\color{inkblue}\rule{\linewidth}{.3pt}}\par}
+\newcommand{\runningtitle}{A 52-turn upper bound for the $4\times4\times4$ cube}
+\newtheorem{mainthm}{Theorem}\newtheorem{lemma}{Lemma}[section]\newtheorem{comp}[lemma]{Finite computation}
+\hypersetup{pdftitle={A 52-turn upper bound for the 4×4×4 cube in the outer block turn metric},pdfauthor={4×4×4 Cube Computation Project},pdflang={en}}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\linespread{0.955}

@@ -1,0 +1,102 @@
+{
+  "pure_centre_3cycles_by_conjugacy": 4048,
+  "centre_slots": [
+    5,
+    6,
+    9,
+    10,
+    21,
+    22,
+    25,
+    26,
+    37,
+    38,
+    41,
+    42,
+    53,
+    54,
+    57,
+    58,
+    69,
+    70,
+    73,
+    74,
+    85,
+    86,
+    89,
+    90
+  ],
+  "intersection_matrix": [
+    [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      2
+    ]
+  ],
+  "component_signature_counts": [
+    1,
+    6,
+    6,
+    1,
+    6,
+    6
+  ],
+  "even_centre_relabellings": 95551488,
+  "intersection_order": 73728,
+  "stabilizer_index": 1296,
+  "cycle_word": "Rw Bw L U' Uw U' F' Rw R' F U Uw' F' R Rw' F U L' Bw' Rw'",
+  "counterexample": {
+    "base": "Rw",
+    "cycle": [
+      5,
+      6,
+      9
+    ],
+    "raw_rotations": 24,
+    "one_move_ball_with_frames": 672,
+    "nearest_hamming_distance": 2
+  }
+}

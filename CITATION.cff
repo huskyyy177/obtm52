@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Please cite the accompanying manuscript when using the proof or its computational certificates.
+type: software
+title: Proof programs and certificates for a 52-turn upper bound in OBTM
+authors:
+- name: 4×4×4 Cube Computation Project
+preferred-citation:
+  type: unpublished
+  title: A 52-turn upper bound for the 4×4×4 cube in the outer block turn metric
+  authors:
+  - name: 4×4×4 Cube Computation Project
+  year: 2026

@@ -1,0 +1,29 @@
+{
+  "coordinate": [
+    28018059,
+    11497
+  ],
+  "routes": 117,
+  "reduction_length": 16,
+  "group_order": 19508428800,
+  "representative": "R L U2 F U' D F2 R2 B2 L U2 F' B' U R2 D F2 U R2 U",
+  "tails": {
+    "19": {
+      "bridge_limit": 12,
+      "bitmap_covered": 19508428795,
+      "hole_witnesses": 5,
+      "entire_block": 19508428800,
+      "with_prefix_17": 52
+    },
+    "18": {
+      "bridge_limit": 14,
+      "bitmap_covered": 19508428799,
+      "hole_witnesses": 1,
+      "entire_block": 19508428800,
+      "with_prefix_17": 51
+    }
+  },
+  "global_52": "OPEN",
+  "global_51": "OPEN",
+  "global_50": "OPEN"
+}

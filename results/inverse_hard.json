@@ -1,0 +1,10 @@
+{
+  "canonical_outer_lift_only": true,
+  "listed_forward_positions": 142456,
+  "successful_inverse_replays_by_cost": {
+    "19": 17640,
+    "20": 124816
+  },
+  "failed_replays": 0,
+  "first_failure_outer_word": null
+}

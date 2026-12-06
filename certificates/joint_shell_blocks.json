@@ -1,0 +1,102 @@
+[
+  {
+    "outward": "Uw2 F2 R2",
+    "cap": 22,
+    "bridge_limit": 13,
+    "bitmap_covered": 19508428788,
+    "holes_sha256": "f42d4276ef8ce0a53193ac1555192b9abb3c74d39191b93ac456335e83aa3672",
+    "witnesses": [
+      {
+        "residual": "SING BD RD LU FU FD LD RU BU LF RB LB RF DBR DLB UBL ULF DRF UFR URB DFL",
+        "route": 2,
+        "tail": "U L2 D L2 U' B2 U' R2 B F' L B2 L2 D U' B L' R'"
+      },
+      {
+        "residual": "SING FD LD RU BU BD RD LU FU LB RF LF RB DFL DRF UFR URB DLB UBL ULF DBR",
+        "route": 3,
+        "tail": "U L2 D L2 U' B2 U' R2 B F' L B2 L2 D U' B L' R'"
+      },
+      {
+        "residual": "SING BD RD RU BU FD LD LU FU RF LB RB LF DBR DLB UFR URB DRF UBL ULF DFL",
+        "route": 6,
+        "tail": "U L2 D L2 U' B2 U' R2 B F' L' D' U F2 L2 F' L' R'"
+      },
+      {
+        "residual": "SING LD FD FU LU RD BD BU RU RF LB RB LF DFL DLB UFR ULF DRF UBL URB DBR",
+        "route": 6,
+        "tail": "U' B2 D' R2 D F2 U B2 L' R F' L2 F2 D U' L' B F"
+      },
+      {
+        "residual": "SING RD BD BU RU LD FD FU LU RB LF RF LB DBR DRF UBL URB DLB UFR ULF DFL",
+        "route": 6,
+        "tail": "U' B2 D' R2 D F2 U B2 L' R F D' U R2 F2 R B F"
+      },
+      {
+        "residual": "SING FD LD LU FU BD RD RU BU RB LF RF LB DFL DRF UBL ULF DLB UFR URB DBR",
+        "route": 7,
+        "tail": "U L2 D L2 U' B2 U' R2 B F' L' D' U F2 L2 F' L' R'"
+      },
+      {
+        "residual": "SING LD FD BU RU RD BD FU LU LB RF LF RB DFL DLB UBL URB DRF UFR ULF DBR",
+        "route": 0,
+        "tail": "U' B2 U' B2 U F2 D L2 B F' R' F2 R2 D U' F' L R U'"
+      },
+      {
+        "residual": "SING RD BD FU LU LD FD BU RU LF RB LB RF DBR DRF UFR ULF DLB UBL URB DFL",
+        "route": 1,
+        "tail": "U' B2 U' B2 U F2 D L2 B F' R' F2 R2 D U' F' L R U'"
+      },
+      {
+        "residual": "SING BD LU BU FU RD FD RU LD LB RB RF LF UBL ULF DRF URB UFR DFL DLB DBR",
+        "route": 4,
+        "tail": "U L2 D' U2 F2 D2 F2 L' R' F D U L' B2 D2 R' B F"
+      },
+      {
+        "residual": "SING FD BD FU RD LD RU LU BU LF RF RB LB DFL UBL DBR DRF URB DLB ULF UFR",
+        "route": 4,
+        "tail": "D U2 L2 U' B2 U2 B2 L R B' D' U' R F2 U2 L B' F'"
+      },
+      {
+        "residual": "SING LD RU LU BU FD BD FU RD RB LB LF RF UFR URB DLB ULF UBL DBR DRF DFL",
+        "route": 5,
+        "tail": "D U2 L2 U' B2 U2 B2 L R B' D' U' R F2 U2 L B' F'"
+      },
+      {
+        "residual": "SING RD FD RU LD BD LU BU FU RF LF LB RB DBR UFR DFL DLB ULF DRF URB UBL",
+        "route": 5,
+        "tail": "U L2 D' U2 F2 D2 F2 L' R' F D U L' B2 D2 R' B F"
+      }
+    ],
+    "open": []
+  },
+  {
+    "outward": "Uw2 R2 L2",
+    "cap": 22,
+    "bridge_limit": 14,
+    "bitmap_covered": 19508428796,
+    "holes_sha256": "f7ca70e5638ff6715b86d7576e24d067476ea7e97ec8ab99c60a74edece6462b",
+    "witnesses": [
+      {
+        "residual": "SING RD LU LD RU BU FD FU BD LB LF RB RF UFR URB UBL ULF DRF DBR DLB DFL",
+        "route": 8,
+        "tail": "R2 B2 U R2 U F2 D2 L2 B F' L' B2 R2 D' U F' L R'"
+      },
+      {
+        "residual": "SING LD LU RD RU BU BD FU FD RF RB LF LB UFR URB UBL ULF DLB DFL DRF DBR",
+        "route": 14,
+        "tail": "B2 L2 U B2 U R2 D2 F2 L R' F' L2 B2 D' U R' B' F"
+      },
+      {
+        "residual": "SING BD FU FD BU RU LD LU RD LB LF RB RF UFR ULF UBL URB DRF DFL DLB DBR",
+        "route": 17,
+        "tail": "F2 L2 D F2 D R2 U2 B2 L R' B' L2 F2 D U' R' B F'"
+      },
+      {
+        "residual": "SING BD BU FD FU LU LD RU RD RF RB LF LB UBL URB UFR ULF DRF DFL DLB DBR",
+        "route": 19,
+        "tail": "F2 R2 D' F2 D' L2 U2 B2 L R' B' D' U R2 F2 L' B' F"
+      }
+    ],
+    "open": []
+  }
+]

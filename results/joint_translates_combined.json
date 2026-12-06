@@ -1,0 +1,44 @@
+[
+  {
+    "stage_depth": 15,
+    "tail_budget": 17,
+    "with_prefix_17": 49,
+    "complete_distinct_entry_cosets": 24,
+    "entry_residuals": 468202291200
+  },
+  {
+    "stage_depth": 15,
+    "tail_budget": 18,
+    "with_prefix_17": 50,
+    "complete_distinct_entry_cosets": 74,
+    "entry_residuals": 1443623731200
+  },
+  {
+    "stage_depth": 15,
+    "tail_budget": 19,
+    "with_prefix_17": 51,
+    "complete_distinct_entry_cosets": 381,
+    "entry_residuals": 7432711372800
+  },
+  {
+    "stage_depth": 16,
+    "tail_budget": 17,
+    "with_prefix_17": 50,
+    "complete_distinct_entry_cosets": 218,
+    "entry_residuals": 4252837478400
+  },
+  {
+    "stage_depth": 16,
+    "tail_budget": 18,
+    "with_prefix_17": 51,
+    "complete_distinct_entry_cosets": 2107,
+    "entry_residuals": 41104259481600
+  },
+  {
+    "stage_depth": 16,
+    "tail_budget": 19,
+    "with_prefix_17": 52,
+    "complete_distinct_entry_cosets": 11324,
+    "entry_residuals": 220913447731200
+  }
+]

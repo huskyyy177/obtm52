@@ -1,0 +1,15 @@
+{
+  "template_count": 24,
+  "active": 20,
+  "empty": [
+    "Uw2 Fw2 Uw2",
+    "Uw2 Fw2 D",
+    "Uw2 Rw2 Fw2",
+    "Fw2 Rw2 U"
+  ],
+  "by_length": {
+    "3": 2,
+    "4": 108,
+    "5": 1152
+  }
+}

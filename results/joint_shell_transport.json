@@ -1,0 +1,244 @@
+[
+  {
+    "depth": 1,
+    "raw": 3,
+    "templates": [
+      {
+        "outward": "Uw2",
+        "coord": [
+          8,
+          341
+        ],
+        "raw_classes_assigned": 3
+      }
+    ]
+  },
+  {
+    "depth": 2,
+    "raw": 34,
+    "templates": [
+      {
+        "outward": "Uw2 F2",
+        "coord": [
+          3,
+          221
+        ],
+        "raw_classes_assigned": 12
+      },
+      {
+        "outward": "Uw2 Fw2",
+        "coord": [
+          5763,
+          7780
+        ],
+        "raw_classes_assigned": 6
+      },
+      {
+        "outward": "Fw2 D",
+        "coord": [
+          403200,
+          21009
+        ],
+        "raw_classes_assigned": 16
+      }
+    ]
+  },
+  {
+    "depth": 3,
+    "raw": 356,
+    "templates": [
+      {
+        "outward": "Uw2 F2 Uw2",
+        "coord": [
+          3,
+          216
+        ],
+        "raw_classes_assigned": 12
+      },
+      {
+        "outward": "Uw2 F2 R2",
+        "coord": [
+          3,
+          219
+        ],
+        "raw_classes_assigned": 12
+      },
+      {
+        "outward": "Rw2 F B",
+        "coord": [
+          3,
+          23737
+        ],
+        "raw_classes_assigned": 8
+      },
+      {
+        "outward": "Uw2 R2 L2",
+        "coord": [
+          8,
+          355
+        ],
+        "raw_classes_assigned": 3
+      },
+      {
+        "outward": "Rw2 F' B",
+        "coord": [
+          8,
+          23857
+        ],
+        "raw_classes_assigned": 8
+      },
+      {
+        "outward": "Uw2 Fw2 R2",
+        "coord": [
+          2583,
+          7778
+        ],
+        "raw_classes_assigned": 12
+      },
+      {
+        "outward": "Fw2 R2 Uw2",
+        "coord": [
+          2588,
+          12102
+        ],
+        "raw_classes_assigned": 12
+      },
+      {
+        "outward": "Uw2 F2 Fw2",
+        "coord": [
+          5768,
+          7900
+        ],
+        "raw_classes_assigned": 12
+      },
+      {
+        "outward": "Uw2 Fw2 Uw2",
+        "coord": [
+          8343,
+          11977
+        ],
+        "raw_classes_assigned": 3
+      },
+      {
+        "outward": "Uw2 Fw2 U2",
+        "coord": [
+          8343,
+          11980
+        ],
+        "raw_classes_assigned": 12
+      },
+      {
+        "outward": "Fw2 D' B'",
+        "coord": [
+          21675,
+          25215
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Rw2 U' B'",
+        "coord": [
+          21675,
+          25487
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Fw2 D' B",
+        "coord": [
+          22036,
+          25215
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Rw2 U' B",
+        "coord": [
+          22036,
+          25489
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Fw2 R2 D",
+        "coord": [
+          183960,
+          21011
+        ],
+        "raw_classes_assigned": 32
+      },
+      {
+        "outward": "Fw2 U2 D'",
+        "coord": [
+          403200,
+          21015
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Uw2 Fw2 D",
+        "coord": [
+          403203,
+          21220
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Fw2 D' Uw2",
+        "coord": [
+          403208,
+          21350
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Fw2 D R2",
+        "coord": [
+          423720,
+          21011
+        ],
+        "raw_classes_assigned": 32
+      },
+      {
+        "outward": "Rw2 U R2",
+        "coord": [
+          423720,
+          21671
+        ],
+        "raw_classes_assigned": 32
+      },
+      {
+        "outward": "Fw2 U Fw2",
+        "coord": [
+          5713200,
+          3360
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Rw2 U Bw2",
+        "coord": [
+          5713200,
+          4040
+        ],
+        "raw_classes_assigned": 16
+      },
+      {
+        "outward": "Uw2 Rw2 Fw2",
+        "coord": [
+          20145611,
+          23743
+        ],
+        "raw_classes_assigned": 6
+      },
+      {
+        "outward": "Fw2 Rw2 U",
+        "coord": [
+          20361660,
+          9900
+        ],
+        "raw_classes_assigned": 16
+      }
+    ]
+  }
+]

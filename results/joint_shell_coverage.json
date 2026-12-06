@@ -1,0 +1,485 @@
+{
+  "raw_rotation_lifts": [
+    {
+      "depth": 1,
+      "raw_coordinates": 3,
+      "extra_outer_effects": 0
+    },
+    {
+      "depth": 2,
+      "raw_coordinates": 34,
+      "extra_outer_effects": 0
+    },
+    {
+      "depth": 3,
+      "raw_coordinates": 356,
+      "extra_outer_effects": 8
+    }
+  ],
+  "raw_coordinates": 356,
+  "templates": 24,
+  "per_coset": 19508428800,
+  "representatives": [
+    {
+      "outward": "Uw2 F2 Uw2",
+      "raw_multiplicity": 12,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 14
+        }
+      }
+    },
+    {
+      "outward": "Uw2 F2 R2",
+      "raw_multiplicity": 12,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 6
+        },
+        "22": {
+          "full": 8,
+          "additional_except_at_most_264": 72
+        }
+      }
+    },
+    {
+      "outward": "Rw2 F B",
+      "raw_multiplicity": 8,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 8
+        }
+      }
+    },
+    {
+      "outward": "Uw2 R2 L2",
+      "raw_multiplicity": 3,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 6,
+          "additional_except_at_most_264": 100
+        }
+      }
+    },
+    {
+      "outward": "Rw2 F' B",
+      "raw_multiplicity": 8,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 4
+        }
+      }
+    },
+    {
+      "outward": "Uw2 Fw2 R2",
+      "raw_multiplicity": 12,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 0
+        }
+      }
+    },
+    {
+      "outward": "Fw2 R2 Uw2",
+      "raw_multiplicity": 12,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 6
+        },
+        "22": {
+          "full": 7,
+          "additional_except_at_most_264": 17
+        }
+      }
+    },
+    {
+      "outward": "Uw2 F2 Fw2",
+      "raw_multiplicity": 12,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 15
+        }
+      }
+    },
+    {
+      "outward": "Uw2 Fw2 Uw2",
+      "raw_multiplicity": 3,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 0
+        }
+      }
+    },
+    {
+      "outward": "Uw2 Fw2 U2",
+      "raw_multiplicity": 12,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 0
+        }
+      }
+    },
+    {
+      "outward": "Fw2 D' B'",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 6
+        }
+      }
+    },
+    {
+      "outward": "Rw2 U' B'",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 5
+        },
+        "22": {
+          "full": 6,
+          "additional_except_at_most_264": 9
+        }
+      }
+    },
+    {
+      "outward": "Fw2 D' B",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 5
+        }
+      }
+    },
+    {
+      "outward": "Rw2 U' B",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 5
+        },
+        "22": {
+          "full": 6,
+          "additional_except_at_most_264": 9
+        }
+      }
+    },
+    {
+      "outward": "Fw2 R2 D",
+      "raw_multiplicity": 32,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 6
+        },
+        "22": {
+          "full": 7,
+          "additional_except_at_most_264": 23
+        }
+      }
+    },
+    {
+      "outward": "Fw2 U2 D'",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 6
+        },
+        "22": {
+          "full": 7,
+          "additional_except_at_most_264": 39
+        }
+      }
+    },
+    {
+      "outward": "Uw2 Fw2 D",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 0
+        }
+      }
+    },
+    {
+      "outward": "Fw2 D' Uw2",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 2
+        }
+      }
+    },
+    {
+      "outward": "Fw2 D R2",
+      "raw_multiplicity": 32,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 6
+        }
+      }
+    },
+    {
+      "outward": "Rw2 U R2",
+      "raw_multiplicity": 32,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 4
+        }
+      }
+    },
+    {
+      "outward": "Fw2 U Fw2",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 2
+        }
+      }
+    },
+    {
+      "outward": "Rw2 U Bw2",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 2
+        }
+      }
+    },
+    {
+      "outward": "Uw2 Rw2 Fw2",
+      "raw_multiplicity": 6,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 0
+        }
+      }
+    },
+    {
+      "outward": "Fw2 Rw2 U",
+      "raw_multiplicity": 16,
+      "budgets": {
+        "20": {
+          "full": 0,
+          "additional_except_at_most_264": 1
+        },
+        "21": {
+          "full": 1,
+          "additional_except_at_most_264": 4
+        },
+        "22": {
+          "full": 5,
+          "additional_except_at_most_264": 0
+        }
+      }
+    }
+  ],
+  "totals": {
+    "20": {
+      "template_full_blocks": 0,
+      "raw_full_blocks": 0,
+      "full_residuals": 0,
+      "additional_template_near_blocks": 24,
+      "additional_raw_near_blocks": 356,
+      "certified_in_near_blocks_at_least": 6945000558816,
+      "with_prefix_17_plus_13": 50
+    },
+    "21": {
+      "template_full_blocks": 24,
+      "raw_full_blocks": 356,
+      "full_residuals": 6945000652800,
+      "additional_template_near_blocks": 106,
+      "additional_raw_near_blocks": 1600,
+      "certified_in_near_blocks_at_least": 31213485657600,
+      "with_prefix_17_plus_13": 51
+    },
+    "22": {
+      "template_full_blocks": 132,
+      "raw_full_blocks": 1971,
+      "full_residuals": 38451113164800,
+      "additional_template_near_blocks": 337,
+      "additional_raw_near_blocks": 4052,
+      "certified_in_near_blocks_at_least": 79048152427872,
+      "with_prefix_17_plus_13": 52
+    }
+  }
+}

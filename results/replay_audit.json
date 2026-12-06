@@ -1,0 +1,55 @@
+{
+  "metric": "OBTM",
+  "main_report_sha256": "29b0bc24e967a081e5d6285193da620f9a8edd06f51328da3fb937dc7f87dc46",
+  "archive_sha256": "e6dfc9aced31828dedec9d28498e4a6f27e3c80c9967bb8741b4712be69728e7",
+  "fresh_suffix_sha256": {
+    "7": "40aff56eea4f23e1f1b8f26d6e1b55dc420e0e2401e20510213777afaeabd74f",
+    "8": "cdbc57651d754bcc909c78da29b6f2e44b1bbb5f6f00d0c73428f57dde7ad588"
+  },
+  "final_physical_rows_sha256": "d68e4c2350def367cda2c03320b7ad6a0026fd7e964745f060251e5386d4ad3b",
+  "five_groups": {
+    "short16": {
+      "rows": 20000,
+      "physical_prefixes": 3290759,
+      "matching_order": "original"
+    },
+    "long16": {
+      "rows": 203593,
+      "physical_prefixes": 209023339,
+      "matching_order": "original"
+    },
+    "far15": {
+      "rows": 17470,
+      "physical_prefixes": 183399127,
+      "matching_order": "reversed"
+    },
+    "trial15": {
+      "rows": 384,
+      "physical_prefixes": 248726,
+      "matching_order": "reversed"
+    },
+    "trial14": {
+      "rows": 384,
+      "physical_prefixes": 6645325,
+      "matching_order": "reversed"
+    }
+  },
+  "three_far_reverse_rows": {
+    "joint14": 555,
+    "probe13": 7,
+    "retry13": 1
+  },
+  "maximum_partition_reverse_rows": {
+    "51": 105,
+    "50": 140,
+    "49": 164
+  },
+  "three_far_archive_sha256": "8ce4dc3e9fe712840d6821b911dcfbd34ea87145f19ce6faebae5a5cc75c7fef",
+  "maximum_partition_archive_sha256": "d1946bd54d50eacc21a74670c516d6cb7fa6c7db64ab2b01aca3a30c0b1b544f",
+  "whole_cube_report_sha256": "90c0eeeccd7089f27f8c3ccd52f543c814369041ea1abeb2ccf4113094c85cd7",
+  "formal_release": "Lean 4.8.0",
+  "passed_regression_tests": 54,
+  "paper_pages": 30,
+  "paper_sha256": "7046aa4c4625469c41a0b63946a2d5fe9a61b219cbed8ba20bf6cc7a5ed7388f",
+  "review": "Local reproduction, no third-party review."
+}

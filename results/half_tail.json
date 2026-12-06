@@ -1,0 +1,42 @@
+{
+  "subgroup_order": 663552,
+  "bfs_input_radius": 5,
+  "verified_excursion_endpoints": 213641,
+  "all_seed_histogram": {
+    "0": 1,
+    "1": 6,
+    "2": 27,
+    "3": 120,
+    "4": 519,
+    "5": 2124,
+    "6": 8188,
+    "7": 27636,
+    "8": 78644,
+    "9": 174521,
+    "10": 233504,
+    "11": 113472,
+    "12": 24766,
+    "13": 24
+  },
+  "certified_uniform_finish": 13,
+  "certificate_words": 12998,
+  "certificate_text_sha256": "9d9044fcdc4ec3c78872efa3e61854a958da0a3edad1a6634c99e984e97a7482",
+  "certificate_histogram": {
+    "0": 1,
+    "1": 6,
+    "2": 27,
+    "3": 120,
+    "4": 519,
+    "5": 1932,
+    "6": 6496,
+    "7": 20406,
+    "8": 55598,
+    "9": 117960,
+    "10": 200619,
+    "11": 197867,
+    "12": 61977,
+    "13": 24
+  },
+  "not_yet_proved_at_13": [],
+  "global_diameter_proved": false
+}

@@ -1,0 +1,745 @@
+{
+  "version": 1,
+  "metric": "OBTM",
+  "obstruction_source_doi": "10.5281/zenodo.24245953",
+  "ordinary_stage_moves": "U U2 U' R2 F F2 F' D D2 D' L2 B B2 B' Uw2 Rw2 Fw2 Dw2 Lw2 Bw2",
+  "scan": {
+    "L16_cells_total_external": 119610148,
+    "published_prefix_cells": 1559689,
+    "last_prefix_cell": 38083742676,
+    "all_R_axis_uniform_in_candidate_frame": 359323,
+    "R_seam_invariant": 711,
+    "L_seam_invariant": 365,
+    "sign_queries": 2152,
+    "tail_budgets": [
+      13,
+      14
+    ],
+    "eligible_either_face": 1049,
+    "eligible_both_faces": 27,
+    "qualifying_signs_by_total_budget": {
+      "14": 28,
+      "15": 625
+    },
+    "distinct_inputs_by_total_budget": {
+      "14": 18,
+      "15": 375
+    },
+    "no_such_word_by_total_budget": {
+      "14": 1559671,
+      "15": 1559314
+    }
+  },
+  "stage_anchors": [
+    {
+      "coord": [
+        193235,
+        19198
+      ],
+      "word": "U R2 Rw2 F' Uw2 F' D' L2 Rw2 Uw2 B' D B Fw2 D' Fw2"
+    },
+    {
+      "coord": [
+        196113,
+        18355
+      ],
+      "word": "U F Fw2 Uw2 Rw2 U B D2 Rw2 U Rw2 D' R2 Rw2 B Rw2"
+    },
+    {
+      "coord": [
+        213791,
+        9096
+      ],
+      "word": "U R2 B' Fw2 R2 Uw2 F2 D' B L2 Fw2 Rw2 U B Uw2 Rw2"
+    },
+    {
+      "coord": [
+        216308,
+        19008
+      ],
+      "word": "U R2 Rw2 F U' D2 R2 Fw2 Uw2 F D' R2 Rw2 Fw2 D' Rw2"
+    },
+    {
+      "coord": [
+        231826,
+        19198
+      ],
+      "word": "U F' Rw2 D2 Fw2 U' Rw2 F2 B D R2 U2 Rw2 F Rw2 Fw2"
+    },
+    {
+      "coord": [
+        436298,
+        19028
+      ],
+      "word": "U F2 L2 D' Uw2 Rw2 F' Fw2 R2 U B2 Rw2 F' U' Uw2 Fw2"
+    },
+    {
+      "coord": [
+        455714,
+        8928
+      ],
+      "word": "U R2 L2 F2 D2 Rw2 U F Rw2 B2 U' Rw2 D F D2 Rw2"
+    },
+    {
+      "coord": [
+        696963,
+        19117
+      ],
+      "word": "U Uw2 R2 U L2 B' R2 B Rw2 D F Fw2 D Rw2 F' Uw2"
+    },
+    {
+      "coord": [
+        700318,
+        11566
+      ],
+      "word": "U F L2 F' Rw2 B U' R2 U2 Rw2 D F' Rw2 B2 D Rw2"
+    },
+    {
+      "coord": [
+        1037453,
+        19191
+      ],
+      "word": "U R2 Rw2 F D' L2 Rw2 D2 B U L2 Rw2 Uw2 F2 U Fw2"
+    },
+    {
+      "coord": [
+        1040693,
+        19189
+      ],
+      "word": "U R2 L2 D F B2 Uw2 Fw2 D' Rw2 B' U' R2 Rw2 B' Uw2"
+    },
+    {
+      "coord": [
+        1869833,
+        11160
+      ],
+      "word": "U F B2 D2 L2 Fw2 U' Uw2 B' Fw2 Uw2 F2 U' B Fw2 Uw2"
+    },
+    {
+      "coord": [
+        1947948,
+        19126
+      ],
+      "word": "U D Rw2 U' F' Rw2 U2 R2 U B' Rw2 F' R2 B D' Rw2"
+    },
+    {
+      "coord": [
+        1975069,
+        11160
+      ],
+      "word": "U D B' Rw2 F' B' U' F' Rw2 F2 U' D Rw2 F U Rw2"
+    },
+    {
+      "coord": [
+        2068711,
+        11447
+      ],
+      "word": "U B' Rw2 D' R2 U B' Rw2 B2 U' Fw2 U' R2 B' Rw2 Fw2"
+    },
+    {
+      "coord": [
+        2292618,
+        1895
+      ],
+      "word": "U R2 F2 R2 B' L2 D' Uw2 F Uw2 B Fw2 D' B' Uw2 Fw2"
+    },
+    {
+      "coord": [
+        2300750,
+        11232
+      ],
+      "word": "U F' R2 Uw2 F' D B2 R2 Uw2 Rw2 D' Rw2 U' Rw2 B' Uw2"
+    },
+    {
+      "coord": [
+        2431483,
+        19008
+      ],
+      "word": "U R2 Rw2 F2 L2 Fw2 D2 B Uw2 F' R2 U Rw2 U Fw2 Rw2"
+    },
+    {
+      "coord": [
+        2552753,
+        28318
+      ],
+      "word": "U F D2 F2 L2 Rw2 D2 F Uw2 B2 U2 D Fw2 D' F Uw2"
+    },
+    {
+      "coord": [
+        2696753,
+        8712
+      ],
+      "word": "U R2 B' Uw2 Fw2 L2 D Rw2 F' U Fw2 Rw2 U' F L2 Uw2"
+    },
+    {
+      "coord": [
+        2697080,
+        841
+      ],
+      "word": "U F Rw2 U' B U' R2 F2 Rw2 F2 U' Uw2 B U2 Fw2 Uw2"
+    },
+    {
+      "coord": [
+        2716280,
+        23760
+      ],
+      "word": "U F B D' Rw2 F' D' R2 F B L2 Uw2 F' D' Fw2 Uw2"
+    },
+    {
+      "coord": [
+        2716883,
+        8734
+      ],
+      "word": "U F' D Rw2 D2 L2 F2 B' Rw2 U B' D2 Rw2 U F' Rw2"
+    },
+    {
+      "coord": [
+        2723757,
+        22464
+      ],
+      "word": "U F L2 Uw2 B Rw2 B2 U' Uw2 L2 B Uw2 Rw2 F' U' Rw2"
+    },
+    {
+      "coord": [
+        2776818,
+        22296
+      ],
+      "word": "U R2 Rw2 B2 U2 F2 Uw2 F' U' Uw2 F Fw2 Uw2 F' U' Fw2"
+    },
+    {
+      "coord": [
+        2845071,
+        18792
+      ],
+      "word": "U F R2 B Fw2 L2 U' F' Rw2 Fw2 D B' Uw2 F Uw2 Rw2"
+    },
+    {
+      "coord": [
+        2846499,
+        11182
+      ],
+      "word": "U D L2 D' Fw2 U Uw2 L2 F Fw2 Uw2 F U Fw2 R2 Uw2"
+    },
+    {
+      "coord": [
+        3543833,
+        18814
+      ],
+      "word": "U F' Rw2 B' R2 Rw2 U2 F' Fw2 R2 U Rw2 F' Fw2 D' Rw2"
+    },
+    {
+      "coord": [
+        4883409,
+        24880
+      ],
+      "word": "U F B Uw2 B' Rw2 D R2 Uw2 F U2 B2 Fw2 U Rw2 Uw2"
+    },
+    {
+      "coord": [
+        58260528,
+        11161
+      ],
+      "word": "U R2 Fw2 D' F Rw2 D Fw2 R2 Uw2 L2 F Rw2 F Uw2 Fw2"
+    },
+    {
+      "coord": [
+        58998423,
+        3278
+      ],
+      "word": "U F U2 B' Fw2 Rw2 B R2 Uw2 Fw2 D' F2 U2 B Fw2 Uw2"
+    },
+    {
+      "coord": [
+        82429100,
+        22361
+      ],
+      "word": "U B2 Rw2 B' U' L2 Rw2 Uw2 L2 D2 F B' D F Uw2 Fw2"
+    }
+  ],
+  "obstructions": [
+    {
+      "last_move": "R",
+      "coords": [
+        [
+          1040693,
+          19189
+        ],
+        [
+          1037453,
+          19191
+        ]
+      ],
+      "predecessor_coord": null
+    },
+    {
+      "last_move": "L'",
+      "coords": [
+        [
+          700318,
+          11566
+        ],
+        [
+          700318,
+          11566
+        ]
+      ],
+      "predecessor_coord": [
+        702833,
+        11567
+      ]
+    },
+    {
+      "last_move": "Rw",
+      "coords": [
+        [
+          696963,
+          19117
+        ],
+        [
+          58998423,
+          3278
+        ]
+      ],
+      "predecessor_coord": null
+    },
+    {
+      "last_move": "Uw",
+      "coords": [
+        [
+          193235,
+          19198
+        ],
+        [
+          196113,
+          18355
+        ]
+      ],
+      "predecessor_coord": null
+    },
+    {
+      "last_move": "Fw",
+      "coords": [
+        [
+          436298,
+          19028
+        ],
+        [
+          82429100,
+          22361
+        ]
+      ],
+      "predecessor_coord": null
+    }
+  ],
+  "identities": [
+    {
+      "id": "side_00",
+      "kind": "quarter_entry",
+      "coord": [
+        213791,
+        9096
+      ],
+      "anchor": "U R2 B' Fw2 R2 Uw2 F2 D' B L2 Fw2 Rw2 U B Uw2 Rw2",
+      "rewind": "",
+      "solution": "R B U2 F' Fw2 Uw2 F' D Rw2 F2 B D' Rw2 Fw2",
+      "outer_effect": "L2 R2 D F2 L2 U2 B2 U R2 U' F' R2 D F2 L B D2 L' F U R2 U'",
+      "rotation": [],
+      "prefix_cost": 17,
+      "cell": 1721731896,
+      "prefix_ordinal": 6374
+    },
+    {
+      "id": "side_01",
+      "kind": "quarter_entry",
+      "coord": [
+        216308,
+        19008
+      ],
+      "anchor": "U R2 Rw2 F U' D2 R2 Fw2 Uw2 F D' R2 Rw2 Fw2 D' Rw2",
+      "rewind": "",
+      "solution": "R U Rw2 U B' Rw2 D B' Rw2 D' F' Fw2 U' Fw2",
+      "outer_effect": "U' L2 D' B2 D' R2 U' L2 B2 L' F D L' B2 R2 B2 D2 L U' B'",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 1795741608,
+      "prefix_ordinal": 6696
+    },
+    {
+      "id": "side_02",
+      "kind": "quarter_entry",
+      "coord": [
+        455714,
+        8928
+      ],
+      "anchor": "U R2 L2 F2 D2 Rw2 U F Rw2 B2 U' Rw2 D F D2 Rw2",
+      "rewind": "",
+      "solution": "R D' L2 U' Rw2 D' L2 F R2 Rw2 F2 B' U' Rw2",
+      "outer_effect": "B2 D2 B2 U L2 D2 F2 D' B2 R2 B U2 R2 F2 L' B' F D' F R2 F U2",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 4977664128,
+      "prefix_ordinal": 20462
+    },
+    {
+      "id": "side_03",
+      "kind": "quarter_entry",
+      "coord": [
+        1947948,
+        19126
+      ],
+      "anchor": "U D Rw2 U' F' Rw2 U2 R2 U B' Rw2 F' R2 B D' Rw2",
+      "rewind": "",
+      "solution": "R B2 L2 F' Rw2 F U Rw2 Uw2 B2 U' F' Fw2 Uw2",
+      "outer_effect": "U' B2 R2 U' L2 B2 U' F2 D2 B2 L D2 U' R2 B R2 U2 L2 B U R'",
+      "rotation": [],
+      "prefix_cost": 17,
+      "cell": 14282362726,
+      "prefix_ordinal": 78557
+    },
+    {
+      "id": "side_04",
+      "kind": "quarter_entry",
+      "coord": [
+        2292618,
+        1895
+      ],
+      "anchor": "U R2 F2 R2 B' L2 D' Uw2 F Uw2 B Fw2 D' B' Uw2 Fw2",
+      "rewind": "",
+      "solution": "R B2 U L2 D Fw2 R2 F Rw2 U2 B' U Uw2 Fw2",
+      "outer_effect": "R2 B2 D B2 D2 R2 D' F2 D B2 L' D2 U2 F' R U2 B R2 U B' F' R'",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 19990649495,
+      "prefix_ordinal": 380707
+    },
+    {
+      "id": "side_05",
+      "kind": "quarter_entry",
+      "coord": [
+        2723757,
+        22464
+      ],
+      "anchor": "U F L2 Uw2 B Rw2 B2 U' Uw2 L2 B Uw2 Rw2 F' U' Rw2",
+      "rewind": "",
+      "solution": "R L2 D2 B2 Fw2 Rw2 B' U' Rw2 D2 F U Fw2 Rw2",
+      "outer_effect": "F2 L2 B2 L2 D B2 D2 R2 B2 U' B' U L' U R2 U2 B U F D' R2",
+      "rotation": [
+        0,
+        0
+      ],
+      "prefix_cost": 17,
+      "cell": 31480748664,
+      "prefix_ordinal": 1031098
+    },
+    {
+      "id": "side_06",
+      "kind": "quarter_entry",
+      "coord": [
+        2776818,
+        22296
+      ],
+      "anchor": "U R2 Rw2 B2 U2 F2 Uw2 F' U' Uw2 F Fw2 Uw2 F' U' Fw2",
+      "rewind": "",
+      "solution": "R' U' D2 Rw2 F' D Uw2 B' Rw2 B L2 U' Fw2 Uw2",
+      "outer_effect": "B2 R2 D2 R2 F2 U2 R2 D' R2 U R' U2 R2 F' R2 B' D' R2 F' D U'",
+      "rotation": [
+        0,
+        0
+      ],
+      "prefix_cost": 17,
+      "cell": 32448037896,
+      "prefix_ordinal": 1096526
+    },
+    {
+      "id": "side_07",
+      "kind": "quarter_entry",
+      "coord": [
+        2845071,
+        18792
+      ],
+      "anchor": "U F R2 B Fw2 L2 U' F' Rw2 Fw2 D B' Uw2 F Uw2 Rw2",
+      "rewind": "",
+      "solution": "R B' Rw2 F D' F Uw2 Fw2 U2 B Uw2 F U Rw2",
+      "outer_effect": "B2 D R2 D' U2 F2 D F2 L2 R2 F R' B2 R F D2 B2 F2 L' F' U'",
+      "rotation": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 34454672592,
+      "prefix_ordinal": 1284880
+    },
+    {
+      "id": "side_08",
+      "kind": "quarter_entry",
+      "coord": [
+        2846499,
+        11182
+      ],
+      "anchor": "U D L2 D' Fw2 U Uw2 L2 F Fw2 Uw2 F U Fw2 R2 Uw2",
+      "rewind": "",
+      "solution": "R' Uw2 B' Rw2 U2 Fw2 U Fw2 R2 F2 B' U Fw2 Uw2",
+      "outer_effect": "D2 F2 D2 B2 U F2 L2 U' R2 U2 B' U2 L U2 L' D' F2 D2 L U'",
+      "rotation": [
+        0,
+        0
+      ],
+      "prefix_cost": 17,
+      "cell": 34496648182,
+      "prefix_ordinal": 1287249
+    },
+    {
+      "id": "side_09",
+      "kind": "quarter_entry",
+      "coord": [
+        231826,
+        19198
+      ],
+      "anchor": "U F' Rw2 D2 Fw2 U' Rw2 F2 B D R2 U2 Rw2 F Rw2 Fw2",
+      "rewind": "",
+      "solution": "L' F' Rw2 U2 B2 D' F' Fw2 D Fw2 D Uw2 F Uw2",
+      "outer_effect": "F2 R2 F2 U' L2 B2 D' U' R2 B2 R' D2 U' R2 D' R2 F' L2 D' R",
+      "rotation": [],
+      "prefix_cost": 17,
+      "cell": 2170033198,
+      "prefix_ordinal": 7750
+    },
+    {
+      "id": "side_10",
+      "kind": "quarter_entry",
+      "coord": [
+        1869833,
+        11160
+      ],
+      "anchor": "U F B2 D2 L2 Fw2 U' Uw2 B' Fw2 Uw2 F2 U' B Fw2 Uw2",
+      "rewind": "",
+      "solution": "L U2 F' B2 D' Uw2 Rw2 D' Rw2 F' Uw2 B' U Rw2",
+      "outer_effect": "D U2 L2 D' B2 D2 F2 U L2 F D2 R2 D R2 F' D L D' F' U'",
+      "rotation": [],
+      "prefix_cost": 17,
+      "cell": 13035647760,
+      "prefix_ordinal": 70148
+    },
+    {
+      "id": "side_11",
+      "kind": "quarter_entry",
+      "coord": [
+        2068711,
+        11447
+      ],
+      "anchor": "U B' Rw2 D' R2 U B' Rw2 B2 U' Fw2 U' R2 B' Rw2 Fw2",
+      "rewind": "",
+      "solution": "L' F2 B' L2 Uw2 Fw2 U' Rw2 F2 U' B' Rw2 F Uw2",
+      "outer_effect": "F2 D R2 D' R2 U L2 F2 D2 L B' U L F' D L2 B F2 L' R'",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 16117326647,
+      "prefix_ordinal": 157907
+    },
+    {
+      "id": "side_12",
+      "kind": "quarter_entry",
+      "coord": [
+        2431483,
+        19008
+      ],
+      "anchor": "U R2 Rw2 F2 L2 Fw2 D2 B Uw2 F' R2 U Rw2 U Fw2 Rw2",
+      "rewind": "",
+      "solution": "L R2 U' F Fw2 D' B2 Uw2 F' Uw2 Fw2 U' F Rw2",
+      "outer_effect": "L2 D2 L2 R2 D' F2 R2 U' F2 D L B' D' L2 B' F2 L2 F U F'",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 23480593608,
+      "prefix_ordinal": 581398
+    },
+    {
+      "id": "side_13",
+      "kind": "quarter_entry",
+      "coord": [
+        2552753,
+        28318
+      ],
+      "anchor": "U F D2 F2 L2 Rw2 D2 F Uw2 B2 U2 D Fw2 D' F Uw2",
+      "rewind": "",
+      "solution": "L B D' Rw2 Uw2 R2 B Fw2 Uw2 F' D2 Rw2 D Fw2",
+      "outer_effect": "R2 U L2 U' B2 U L2 B2 U B2 F D2 R2 D U2 B2 F' D2 L' D' U'",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 27045940918,
+      "prefix_ordinal": 791849
+    },
+    {
+      "id": "side_14",
+      "kind": "quarter_entry",
+      "coord": [
+        2696753,
+        8712
+      ],
+      "anchor": "U R2 B' Uw2 Fw2 L2 D Rw2 F' U Fw2 Rw2 U' F L2 Uw2",
+      "rewind": "",
+      "solution": "L F U Uw2 Fw2 D' Fw2 R2 F' R2 D Uw2 B' Rw2",
+      "outer_effect": "R2 D F2 D2 R2 D L2 B2 D' L2 F' L D2 B' R2 F' R2 D F2 D2 R2",
+      "rotation": [],
+      "prefix_cost": 17,
+      "cell": 30686817312,
+      "prefix_ordinal": 969487
+    },
+    {
+      "id": "side_15",
+      "kind": "quarter_entry",
+      "coord": [
+        2697080,
+        841
+      ],
+      "anchor": "U F Rw2 U' B U' R2 F2 Rw2 F2 U' Uw2 B U2 Fw2 Uw2",
+      "rewind": "",
+      "solution": "L D' Rw2 U' Rw2 B' Fw2 D F B2 Rw2 U' Rw2 Fw2",
+      "outer_effect": "B2 U B2 U2 B2 U' R2 U' L2 D' L' B2 U F L' B2 L' F' L B F' U'",
+      "rotation": [],
+      "prefix_cost": 17,
+      "cell": 30696423241,
+      "prefix_ordinal": 970032
+    },
+    {
+      "id": "side_16",
+      "kind": "quarter_entry",
+      "coord": [
+        2716280,
+        23760
+      ],
+      "anchor": "U F B D' Rw2 F' D' R2 F B L2 Uw2 F' D' Fw2 Uw2",
+      "rewind": "",
+      "solution": "L' U' R2 F Uw2 B' U F2 Rw2 U B U Rw2 Uw2",
+      "outer_effect": "D2 F2 D' L2 U' R2 B2 L2 D F2 L B L R2 D2 F D L2 R U2 R'",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 31260926160,
+      "prefix_ordinal": 1010487
+    },
+    {
+      "id": "side_17",
+      "kind": "quarter_entry",
+      "coord": [
+        2716883,
+        8734
+      ],
+      "anchor": "U F' D Rw2 D2 L2 F2 B' Rw2 U B' D2 Rw2 U F' Rw2",
+      "rewind": "",
+      "solution": "L' Uw2 B Fw2 D F2 R2 Rw2 B' Fw2 Uw2 R2 U Rw2",
+      "outer_effect": "R2 B2 D U2 B2 D' R2 B2 L2 R2 B U' L2 B F' U2 B' U2 L D R2",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 17,
+      "cell": 31278639334,
+      "prefix_ordinal": 1012847
+    },
+    {
+      "id": "weighted_Rw",
+      "kind": "weighted_entry",
+      "coord": [
+        1975069,
+        11160
+      ],
+      "anchor": "U D B' Rw2 F' B' U' F' Rw2 F2 U' D Rw2 F U Rw2",
+      "rewind": "",
+      "solution": "Fw2 L2 U' F' B Rw2 U F' Fw2 Rw2 L' F D U Rw2",
+      "outer_effect": "D L2 D L2 B2 D' L2 B2 D' U L' U2 L2 D' F D2 B2 R U' B2",
+      "rotation": [
+        0,
+        0
+      ],
+      "prefix_cost": 17
+    },
+    {
+      "id": "published_pre_0",
+      "kind": "predecessor",
+      "coord": [
+        3543833,
+        18814
+      ],
+      "anchor": "U F' Rw2 B' R2 Rw2 U2 F' Fw2 R2 U Rw2 F' Fw2 D' Rw2",
+      "rewind": "L",
+      "solution": "U D B Fw2 Rw2 F L2 D Rw2 F D' Rw2 U' Fw2",
+      "outer_effect": "F2 D' U' B2 L2 B2 D' F2 D2 B2 F' L' D' B2 F U' R2 U2 B' F U2",
+      "rotation": [
+        0,
+        0
+      ],
+      "prefix_cost": 16,
+      "source_member": "data/res_y0_xLp_L4.jsonl",
+      "source_row": 74,
+      "predecessor_coord": [
+        3541318,
+        18815
+      ]
+    },
+    {
+      "id": "published_pre_1",
+      "kind": "predecessor",
+      "coord": [
+        2300750,
+        11232
+      ],
+      "anchor": "U F' R2 Uw2 F' D B2 R2 Uw2 Rw2 D' Rw2 U' Rw2 B' Uw2",
+      "rewind": "R'",
+      "solution": "U L2 Fw2 D B Fw2 U Uw2 L2 Rw2 B' Fw2 Uw2 F Rw2",
+      "outer_effect": "D' R2 U2 F2 U' B2 D L2 D2 B2 R' F' R' B' D2 F R F' L2 U2 R2",
+      "rotation": [
+        0,
+        0
+      ],
+      "prefix_cost": 16,
+      "source_member": "data/res_y0_xR_L4.jsonl",
+      "source_row": 8,
+      "predecessor_coord": [
+        2300390,
+        11233
+      ]
+    },
+    {
+      "id": "published_pre_2",
+      "kind": "predecessor",
+      "coord": [
+        4883409,
+        24880
+      ],
+      "anchor": "U F B Uw2 B' Rw2 D R2 Uw2 F U2 B2 Fw2 U Rw2 Uw2",
+      "rewind": "Fw'",
+      "solution": "Uw2 F' Uw2 Fw U' F' Rw2 U' Fw2 R2 B' Uw2 R2 U Rw2",
+      "outer_effect": "U R2 U2 L2 D R2 D' L2 D2 F U' R2 U2 R2 B2 D' B U2",
+      "rotation": [
+        1,
+        1
+      ],
+      "prefix_cost": 16,
+      "source_member": "data/res_y0_zFw_L4.jsonl",
+      "source_row": 44,
+      "predecessor_coord": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "maximum_length": 6,
+  "maximum_prefix": 3,
+  "maximum_suffix": 3,
+  "distinct_reverse_patterns": 15898,
+  "reverse_partitions": 3139,
+  "effects_beyond_anchor_ball": {
+    "Uw2 Fw2 Uw2": 48,
+    "Uw2 Fw2 D": 40,
+    "Uw2 Rw2 Fw2": 24,
+    "Fw2 Rw2 U": 27
+  }
+}

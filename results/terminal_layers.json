@@ -1,0 +1,315 @@
+{
+  "metric": "OBTM",
+  "global_52": "OPEN",
+  "global_51": "OPEN",
+  "global_50": "OPEN",
+  "stage3_plus_outer": 36,
+  "depth12": {
+    "representatives": 17470,
+    "accepted_first": 17353,
+    "accepted_retry": 117,
+    "prefixes": 27742951,
+    "maximum_final_residual_cuts": 1023
+  },
+  "depth11_detour": {
+    "representatives": 24290,
+    "accepted_first": 24289,
+    "accepted_retry": 1,
+    "prefixes": 72870000,
+    "maximum_final_residual_cuts": 1023
+  },
+  "source_depth11_total": 860329718,
+  "layouts_with_any_axis_at_12": 1009442848,
+  "three_axes_at_12": 268528,
+  "spatial_census": {
+    "short_by_depth": {
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 3270408,
+      "11": 13950096,
+      "12": 5376
+    },
+    "depth11_with_certified_axis": 1960549220
+  },
+  "lower_budget_trials": {
+    "far12": {
+      "far12/14": {
+        "tried": 20,
+        "certified": 0
+      },
+      "far12/15": {
+        "tried": 20,
+        "certified": 20
+      },
+      "far12-128/15": {
+        "tried": 128,
+        "certified": 128
+      },
+      "distinct_at_15": 147
+    },
+    "hard11": {
+      "hard11/14": {
+        "tried": 20,
+        "certified": 0
+      },
+      "hard11/15": {
+        "tried": 20,
+        "certified": 20
+      },
+      "hard11-128/15": {
+        "tried": 128,
+        "certified": 128
+      },
+      "distinct_at_15": 147
+    }
+  },
+  "three_axis_shells": [
+    {
+      "depth": 1,
+      "representatives_with_candidates": 7,
+      "worst_full_layout_missing_matchings": 346,
+      "layout_matching_triples": 72825
+    },
+    {
+      "depth": 2,
+      "representatives_with_candidates": 10,
+      "worst_full_layout_missing_matchings": 115,
+      "layout_matching_triples": 22265
+    },
+    {
+      "depth": 3,
+      "representatives_with_candidates": 37,
+      "worst_full_layout_missing_matchings": 72,
+      "layout_matching_triples": 22302
+    },
+    {
+      "depth": 4,
+      "representatives_with_candidates": 224,
+      "worst_full_layout_missing_matchings": 22,
+      "layout_matching_triples": 9994
+    }
+  ],
+  "whole_cube": [
+    {
+      "budget": 49,
+      "classes_by_minimum_depth": [
+        [
+          6,
+          34689555153,
+          316234143225,
+          0
+        ],
+        [
+          7,
+          415950145535,
+          316234143225,
+          347661128393
+        ],
+        [
+          8,
+          5043968911912,
+          213738479058,
+          46322896
+        ],
+        [
+          9,
+          43809347168238,
+          111599092800,
+          0
+        ],
+        [
+          10,
+          82572752167692,
+          26699604480,
+          0
+        ],
+        [
+          11,
+          3401230829192,
+          478517760,
+          0
+        ],
+        [
+          12,
+          268528,
+          239500800,
+          0
+        ]
+      ],
+      "at_least_states": 1438730039140242126443746559681363749896192000,
+      "at_most_unaccounted": 5962466802424659743430347414817210586103808000,
+      "fraction": [
+        51333169286753871721384,
+        264071007108238533328125
+      ],
+      "percent_lower_truncated_6": "19.439153"
+    },
+    {
+      "budget": 50,
+      "classes_by_minimum_depth": [
+        [
+          6,
+          34689555153,
+          316234143225,
+          0
+        ],
+        [
+          7,
+          415950145535,
+          316234143225,
+          415950145535
+        ],
+        [
+          8,
+          5043968911912,
+          316234143225,
+          4274342983778
+        ],
+        [
+          9,
+          43809347168238,
+          213738479058,
+          290747440
+        ],
+        [
+          10,
+          82572752167692,
+          111599092800,
+          0
+        ],
+        [
+          11,
+          3401230829192,
+          26699604480,
+          2058000
+        ],
+        [
+          12,
+          268528,
+          478517760,
+          0
+        ]
+      ],
+      "at_least_states": 3530611239978987958842334847642959532261376000,
+      "at_most_unaccounted": 3870585601585913911031759126855614803738624000,
+      "fraction": [
+        485886005365861181486722,
+        1018559598846062914265625
+      ],
+      "percent_lower_truncated_6": "47.703247"
+    },
+    {
+      "budget": 51,
+      "classes_by_minimum_depth": [
+        [
+          6,
+          34689555153,
+          316234143225,
+          0
+        ],
+        [
+          7,
+          415950145535,
+          316234143225,
+          415950145535
+        ],
+        [
+          8,
+          5043968911912,
+          316234143225,
+          5043968911912
+        ],
+        [
+          9,
+          43809347168238,
+          316234143225,
+          38971880792858
+        ],
+        [
+          10,
+          82572752167692,
+          213738479058,
+          883021344
+        ],
+        [
+          11,
+          3401230829192,
+          111599092800,
+          16008096
+        ],
+        [
+          12,
+          268528,
+          26699604480,
+          5376
+        ]
+      ],
+      "at_least_states": 5816570358141743417529405291687068729081856000,
+      "at_most_unaccounted": 1584626483423158452344688682811505606918144000,
+      "fraction": [
+        224953743220363848161,
+        286238596166945296875
+      ],
+      "percent_lower_truncated_6": "78.589591"
+    },
+    {
+      "budget": 52,
+      "classes_by_minimum_depth": [
+        [
+          6,
+          34689555153,
+          316234143225,
+          0
+        ],
+        [
+          7,
+          415950145535,
+          316234143225,
+          415950145535
+        ],
+        [
+          8,
+          5043968911912,
+          316234143225,
+          5043968911912
+        ],
+        [
+          9,
+          43809347168238,
+          316234143225,
+          43809347168238
+        ],
+        [
+          10,
+          82572752167692,
+          316234143225,
+          81442343881040
+        ],
+        [
+          11,
+          3401230829192,
+          213738479058,
+          2050702868
+        ],
+        [
+          12,
+          268528,
+          316234143225,
+          268528
+        ]
+      ],
+      "at_least_states": 7340920637923703155240577411494949010014208000,
+      "at_most_unaccounted": 60276203641198714633516563003625325985792000,
+      "fraction": [
+        181329495413947850679163,
+        182818389536472830765625
+      ],
+      "percent_lower_truncated_6": "99.185588"
+    }
+  ],
+  "independent_suffix_cuts_to_7": 5617572,
+  "three_shell_physical_endpoints": 14568,
+  "stage4_residuals_certified": true,
+  "certificate_sha256": "4157639e0689917263ab2ec43edc64e709ac3a7dc7add6a9ec17bfb8fa4432de"
+}

@@ -1,0 +1,1141 @@
+{
+  "all_visible_states": 7401196841564901869874093974498574336000000000,
+  "perfect_matchings": 316234143225,
+  "visible_completions_per_layout_and_matching": 173008013097959424000,
+  "moments": [
+    {
+      "budget": 0,
+      "layers": [
+        6
+      ],
+      "codes": [
+        {
+          "code": 0,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 18,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 28,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 46,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 54,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 56,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        }
+      ],
+      "uniform_matching_lower_bound": 239500800
+    },
+    {
+      "budget": 1,
+      "layers": [
+        6,
+        18
+      ],
+      "codes": [
+        {
+          "code": 0,
+          "cuts": 3,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 717050880
+        },
+        {
+          "code": 18,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 28,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 46,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 54,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        },
+        {
+          "code": 56,
+          "cuts": 1,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 239500800
+        }
+      ],
+      "uniform_matching_lower_bound": 239500800
+    },
+    {
+      "budget": 2,
+      "layers": [
+        6,
+        18,
+        270
+      ],
+      "codes": [
+        {
+          "code": 0,
+          "cuts": 28,
+          "intersection_by_size": [
+            0,
+            0,
+            8,
+            0,
+            72,
+            0,
+            88,
+            0,
+            162,
+            0,
+            48,
+            0,
+            0
+          ],
+          "matching_lower_bound": 6366781440
+        },
+        {
+          "code": 18,
+          "cuts": 2,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 478517760
+        },
+        {
+          "code": 28,
+          "cuts": 4,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 955100160
+        },
+        {
+          "code": 46,
+          "cuts": 2,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 478517760
+        },
+        {
+          "code": 54,
+          "cuts": 4,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 955100160
+        },
+        {
+          "code": 56,
+          "cuts": 2,
+          "intersection_by_size": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matching_lower_bound": 478517760
+        }
+      ],
+      "uniform_matching_lower_bound": 478517760
+    },
+    {
+      "budget": 3,
+      "layers": [
+        6,
+        18,
+        270,
+        3654
+      ],
+      "codes": [
+        {
+          "code": 0,
+          "cuts": 246,
+          "intersection_by_size": [
+            0,
+            0,
+            392,
+            92,
+            4579,
+            472,
+            11932,
+            680,
+            9608,
+            324,
+            2024,
+            32,
+            0
+          ],
+          "matching_lower_bound": 40193003520
+        },
+        {
+          "code": 18,
+          "cuts": 72,
+          "intersection_by_size": [
+            0,
+            0,
+            64,
+            8,
+            409,
+            32,
+            576,
+            32,
+            1043,
+            8,
+            384,
+            0,
+            0
+          ],
+          "matching_lower_bound": 14766520320
+        },
+        {
+          "code": 28,
+          "cuts": 100,
+          "intersection_by_size": [
+            0,
+            0,
+            87,
+            70,
+            698,
+            342,
+            1232,
+            418,
+            1528,
+            106,
+            469,
+            0,
+            0
+          ],
+          "matching_lower_bound": 20536104960
+        },
+        {
+          "code": 46,
+          "cuts": 78,
+          "intersection_by_size": [
+            0,
+            0,
+            68,
+            0,
+            497,
+            108,
+            660,
+            116,
+            1158,
+            0,
+            396,
+            0,
+            0
+          ],
+          "matching_lower_bound": 16025472000
+        },
+        {
+          "code": 54,
+          "cuts": 100,
+          "intersection_by_size": [
+            0,
+            0,
+            80,
+            40,
+            649,
+            336,
+            1232,
+            424,
+            1577,
+            136,
+            476,
+            0,
+            0
+          ],
+          "matching_lower_bound": 20536104960
+        },
+        {
+          "code": 56,
+          "cuts": 72,
+          "intersection_by_size": [
+            0,
+            0,
+            64,
+            4,
+            401,
+            36,
+            576,
+            28,
+            1051,
+            12,
+            384,
+            0,
+            0
+          ],
+          "matching_lower_bound": 14766520320
+        }
+      ],
+      "uniform_matching_lower_bound": 14766520320
+    },
+    {
+      "budget": 4,
+      "layers": [
+        6,
+        18,
+        270,
+        3654,
+        45646
+      ],
+      "codes": [
+        {
+          "code": 0,
+          "cuts": 1194,
+          "intersection_by_size": [
+            0,
+            45,
+            4493,
+            9160,
+            77979,
+            67875,
+            233120,
+            98845,
+            164186,
+            31176,
+            24395,
+            947,
+            0
+          ],
+          "matching_lower_bound": 96501772800
+        },
+        {
+          "code": 18,
+          "cuts": 716,
+          "intersection_by_size": [
+            0,
+            22,
+            2058,
+            3456,
+            31786,
+            21358,
+            86070,
+            28618,
+            62768,
+            9240,
+            10296,
+            298,
+            0
+          ],
+          "matching_lower_bound": 76692199680
+        },
+        {
+          "code": 28,
+          "cuts": 912,
+          "intersection_by_size": [
+            0,
+            64,
+            3072,
+            6804,
+            48289,
+            43794,
+            132108,
+            57822,
+            92087,
+            16748,
+            14124,
+            504,
+            0
+          ],
+          "matching_lower_bound": 90762232320
+        },
+        {
+          "code": 46,
+          "cuts": 914,
+          "intersection_by_size": [
+            0,
+            49,
+            2429,
+            6324,
+            43848,
+            51369,
+            127212,
+            69791,
+            85853,
+            17684,
+            12139,
+            543,
+            0
+          ],
+          "matching_lower_bound": 96405073920
+        },
+        {
+          "code": 54,
+          "cuts": 912,
+          "intersection_by_size": [
+            0,
+            27,
+            2600,
+            4780,
+            44242,
+            40321,
+            132108,
+            61295,
+            96134,
+            18772,
+            14596,
+            541,
+            0
+          ],
+          "matching_lower_bound": 90762232320
+        },
+        {
+          "code": 56,
+          "cuts": 716,
+          "intersection_by_size": [
+            0,
+            20,
+            1933,
+            2724,
+            30262,
+            19856,
+            86070,
+            30120,
+            64292,
+            9972,
+            10421,
+            300,
+            0
+          ],
+          "matching_lower_bound": 76692199680
+        }
+      ],
+      "uniform_matching_lower_bound": 76692199680
+    },
+    {
+      "budget": 5,
+      "layers": [
+        6,
+        18,
+        270,
+        3654,
+        45646,
+        632858
+      ],
+      "codes": [
+        {
+          "code": 0,
+          "cuts": 6512,
+          "intersection_by_size": [
+            0,
+            1666,
+            58134,
+            381111,
+            1673748,
+            3440927,
+            5576790,
+            4954313,
+            3523692,
+            1243561,
+            322764,
+            23110,
+            0
+          ],
+          "matching_lower_bound": 199106016686
+        },
+        {
+          "code": 18,
+          "cuts": 5062,
+          "intersection_by_size": [
+            0,
+            1121,
+            38656,
+            237675,
+            1066384,
+            2123078,
+            3444046,
+            2927386,
+            2084567,
+            683877,
+            189330,
+            13271,
+            0
+          ],
+          "matching_lower_bound": 191883325989
+        },
+        {
+          "code": 28,
+          "cuts": 5536,
+          "intersection_by_size": [
+            0,
+            1423,
+            46330,
+            288149,
+            1279783,
+            2537658,
+            4107320,
+            3501294,
+            2494881,
+            824051,
+            224286,
+            15705,
+            0
+          ],
+          "matching_lower_bound": 194395069440
+        },
+        {
+          "code": 46,
+          "cuts": 8550,
+          "intersection_by_size": [
+            0,
+            2089,
+            71209,
+            560264,
+            2715748,
+            6490621,
+            10232814,
+            9020683,
+            5384707,
+            1676168,
+            366585,
+            26087,
+            0
+          ],
+          "matching_lower_bound": 228375508800
+        },
+        {
+          "code": 54,
+          "cuts": 5536,
+          "intersection_by_size": [
+            0,
+            964,
+            38065,
+            243590,
+            1178140,
+            2440704,
+            4107320,
+            3598248,
+            2596524,
+            868610,
+            232551,
+            16164,
+            0
+          ],
+          "matching_lower_bound": 194395069440
+        },
+        {
+          "code": 56,
+          "cuts": 5062,
+          "intersection_by_size": [
+            0,
+            799,
+            31917,
+            201820,
+            986733,
+            2046211,
+            3444046,
+            3004253,
+            2164218,
+            719732,
+            196069,
+            13593,
+            0
+          ],
+          "matching_lower_bound": 191883325989
+        }
+      ],
+      "uniform_matching_lower_bound": 191883325989
+    },
+    {
+      "budget": 6,
+      "layers": [
+        6,
+        18,
+        270,
+        3654,
+        45646,
+        632858,
+        9044007
+      ],
+      "codes": [
+        {
+          "code": 0,
+          "cuts": 42942,
+          "intersection_by_size": [
+            0,
+            44021,
+            1514905,
+            14450803,
+            66514385,
+            165035101,
+            250395302,
+            234090251,
+            136450596,
+            45034597,
+            7940671,
+            515579,
+            0
+          ],
+          "matching_lower_bound": 261132894765
+        },
+        {
+          "code": 18,
+          "cuts": 43712,
+          "intersection_by_size": [
+            0,
+            37481,
+            1348057,
+            13868561,
+            68166096,
+            176708837,
+            270301090,
+            244533447,
+            133255256,
+            40226903,
+            6500093,
+            401795,
+            0
+          ],
+          "matching_lower_bound": 272371288320
+        },
+        {
+          "code": 28,
+          "cuts": 40386,
+          "intersection_by_size": [
+            0,
+            36286,
+            1256763,
+            12412988,
+            59181254,
+            149958466,
+            227549044,
+            207177446,
+            115481013,
+            35972688,
+            6078951,
+            389406,
+            0
+          ],
+          "matching_lower_bound": 267417586612
+        },
+        {
+          "code": 46,
+          "cuts": 79482,
+          "intersection_by_size": [
+            0,
+            81910,
+            3302210,
+            39158950,
+            211977713,
+            590941414,
+            925099194,
+            827295050,
+            424739530,
+            118309538,
+            16806550,
+            942362,
+            0
+          ],
+          "matching_lower_bound": 287449353426
+        },
+        {
+          "code": 54,
+          "cuts": 40386,
+          "intersection_by_size": [
+            0,
+            30049,
+            1090733,
+            11178057,
+            55731934,
+            146058827,
+            227549044,
+            211077085,
+            118930333,
+            37207619,
+            6244981,
+            395643,
+            0
+          ],
+          "matching_lower_bound": 267417586612
+        },
+        {
+          "code": 56,
+          "cuts": 43712,
+          "intersection_by_size": [
+            0,
+            31289,
+            1180950,
+            12697069,
+            65020919,
+            173282256,
+            270301090,
+            247960028,
+            136400433,
+            41398395,
+            6667200,
+            407987,
+            0
+          ],
+          "matching_lower_bound": 272371288320
+        }
+      ],
+      "uniform_matching_lower_bound": 261132894765
+    }
+  ],
+  "whole_cube_lower_bounds": [
+    {
+      "budget": 49,
+      "layout_matching_pairs_certified_at_least": 5668216791398374634231268,
+      "visible_states_certified_at_least": 980646924888323538890466392855989696069632000,
+      "visible_states_unaccounted_at_most": 6420549916676578330983627581642584639930368000,
+      "fraction_numerator": 944702798566395772371878,
+      "fraction_denominator": 7129917191922440399859375,
+      "by_depth": [
+        {
+          "phase1_min": 6,
+          "layouts": 34689555153,
+          "wing_budget": 7,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 7,
+          "layouts": 415950145535,
+          "wing_budget": 6,
+          "matching_lower_bound": 261132894765
+        },
+        {
+          "phase1_min": 8,
+          "layouts": 5043968911912,
+          "wing_budget": 5,
+          "matching_lower_bound": 191883325989
+        },
+        {
+          "phase1_min": 9,
+          "layouts": 43809347168238,
+          "wing_budget": 4,
+          "matching_lower_bound": 76692199680
+        },
+        {
+          "phase1_min": 10,
+          "layouts": 82572752167692,
+          "wing_budget": 3,
+          "matching_lower_bound": 14766520320
+        },
+        {
+          "phase1_min": 11,
+          "layouts": 3401230829192,
+          "wing_budget": 2,
+          "matching_lower_bound": 478517760
+        },
+        {
+          "phase1_min": 12,
+          "layouts": 268528,
+          "wing_budget": 1,
+          "matching_lower_bound": 239500800
+        }
+      ]
+    },
+    {
+      "budget": 50,
+      "layout_matching_pairs_certified_at_least": 16248847448423331397694142,
+      "visible_states_certified_at_least": 2811180812183568284666995541039079078494208000,
+      "visible_states_unaccounted_at_most": 4590016029381333585207098433459495257505792000,
+      "fraction_numerator": 18482704021920712559,
+      "fraction_denominator": 48660737167014328125,
+      "by_depth": [
+        {
+          "phase1_min": 6,
+          "layouts": 34689555153,
+          "wing_budget": 8,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 7,
+          "layouts": 415950145535,
+          "wing_budget": 7,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 8,
+          "layouts": 5043968911912,
+          "wing_budget": 6,
+          "matching_lower_bound": 261132894765
+        },
+        {
+          "phase1_min": 9,
+          "layouts": 43809347168238,
+          "wing_budget": 5,
+          "matching_lower_bound": 191883325989
+        },
+        {
+          "phase1_min": 10,
+          "layouts": 82572752167692,
+          "wing_budget": 4,
+          "matching_lower_bound": 76692199680
+        },
+        {
+          "phase1_min": 11,
+          "layouts": 3401230829192,
+          "wing_budget": 3,
+          "matching_lower_bound": 14766520320
+        },
+        {
+          "phase1_min": 12,
+          "layouts": 268528,
+          "wing_budget": 2,
+          "matching_lower_bound": 478517760
+        }
+      ]
+    },
+    {
+      "budget": 51,
+      "layout_matching_pairs_certified_at_least": 29282826690646650779403978,
+      "visible_states_certified_at_least": 5066163663640671572157155655955278748188672000,
+      "visible_states_unaccounted_at_most": 2335033177924230297716938318543295587811328000,
+      "fraction_numerator": 1626823705035925043300221,
+      "fraction_denominator": 2376639063974146799953125,
+      "by_depth": [
+        {
+          "phase1_min": 6,
+          "layouts": 34689555153,
+          "wing_budget": 9,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 7,
+          "layouts": 415950145535,
+          "wing_budget": 8,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 8,
+          "layouts": 5043968911912,
+          "wing_budget": 7,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 9,
+          "layouts": 43809347168238,
+          "wing_budget": 6,
+          "matching_lower_bound": 261132894765
+        },
+        {
+          "phase1_min": 10,
+          "layouts": 82572752167692,
+          "wing_budget": 5,
+          "matching_lower_bound": 191883325989
+        },
+        {
+          "phase1_min": 11,
+          "layouts": 3401230829192,
+          "wing_budget": 4,
+          "matching_lower_bound": 76692199680
+        },
+        {
+          "phase1_min": 12,
+          "layouts": 268528,
+          "wing_budget": 3,
+          "matching_lower_bound": 14766520320
+        }
+      ]
+    },
+    {
+      "budget": 52,
+      "layout_matching_pairs_certified_at_least": 37806695520774619780596858,
+      "visible_states_certified_at_least": 6540861273848739305630020144149428585889792000,
+      "visible_states_unaccounted_at_most": 860335567716162564244073830349145750110208000,
+      "fraction_numerator": 6301115920129103296766143,
+      "fraction_denominator": 7129917191922440399859375,
+      "by_depth": [
+        {
+          "phase1_min": 6,
+          "layouts": 34689555153,
+          "wing_budget": 10,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 7,
+          "layouts": 415950145535,
+          "wing_budget": 9,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 8,
+          "layouts": 5043968911912,
+          "wing_budget": 8,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 9,
+          "layouts": 43809347168238,
+          "wing_budget": 7,
+          "matching_lower_bound": 316234143225
+        },
+        {
+          "phase1_min": 10,
+          "layouts": 82572752167692,
+          "wing_budget": 6,
+          "matching_lower_bound": 261132894765
+        },
+        {
+          "phase1_min": 11,
+          "layouts": 3401230829192,
+          "wing_budget": 5,
+          "matching_lower_bound": 191883325989
+        },
+        {
+          "phase1_min": 12,
+          "layouts": 268528,
+          "wing_budget": 4,
+          "matching_lower_bound": 76692199680
+        }
+      ]
+    }
+  ]
+}
