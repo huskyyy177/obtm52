@@ -7,7 +7,7 @@ Every legal visible position of the four-layer cube, modulo whole-cube rotation,
 | English | [Read the English paper](paper/en/obtm52-en.pdf) | [Main file](paper/en/main.tex) · [Manuscript text](paper/en/article.tex) |
 | 中文 | [阅读中文论文](paper/zh/obtm52-zh.pdf) | [主文件](paper/zh/main.tex) · [论文正文](paper/zh/article.tex) |
 
-mohang Lv (Xi'an Jiaotong University). *A 52-turn upper bound for the 4×4×4 cube in the outer block turn metric*. Preprint, 6 December 2026. [Citation metadata](CITATION.cff)
+mohang Lv (Xi'an Jiaotong University). *A 52-turn upper bound for the 4×4×4 cube in the outer block turn metric(OBTM)*. Zenodo preprint, 6 December 2026. [DOI 10.5281/zenodo.24890453](https://doi.org/10.5281/zenodo.24890453) · [Citation metadata](CITATION.cff)
 
 ## Checking the result
 

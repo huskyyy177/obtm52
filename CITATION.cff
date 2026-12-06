@@ -7,10 +7,16 @@ authors:
   family-names: Lv
   affiliation: "Xi'an Jiaotong University"
 preferred-citation:
-  type: unpublished
-  title: A 52-turn upper bound for the 4×4×4 cube in the outer block turn metric
+  type: generic
+  status: preprint
+  title: A 52-turn upper bound for the 4×4×4 cube in the outer block turn metric(OBTM)
   authors:
   - given-names: mohang
     family-names: Lv
     affiliation: "Xi'an Jiaotong University"
   year: 2026
+  date-published: "2026-12-06"
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24890453"
+  url: "https://doi.org/10.5281/zenodo.24890453"
